@@ -14,6 +14,11 @@ data/raw/
 data/intermediate/
 data/processed/*
 !data/processed/feasibility/
+!data/processed/drought/
+!data/processed/land_cover/
+!data/processed/harmonization/
+data/processed/harmonization/pair_pixels.parquet
+!data/processed/benchmark/
 data/processed/feasibility/*.parquet
 !data/processed/feasibility/chirps_v3_district_monthly_precip.parquet
 !data/processed/feasibility/district_spi.parquet

@@ -1,0 +1,49 @@
+episode_id,district,mean_fraction,max_fraction,affected
+E200208,Chikkaballapura,0.853,1.0,True
+E200610,Chikkaballapura,0.547,0.956,True
+E200910,Chikkaballapura,0.47,1.0,False
+E201610,Chikkaballapura,1.0,1.0,True
+E201809,Chikkaballapura,0.998,1.0,True
+E202311,Chikkaballapura,0.924,1.0,True
+E200208,Chikmagalur,0.799,1.0,True
+E200610,Chikmagalur,0.045,0.268,False
+E200910,Chikmagalur,0.004,0.022,False
+E201610,Chikmagalur,1.0,1.0,True
+E201809,Chikmagalur,0.655,1.0,True
+E202311,Chikmagalur,0.465,0.987,False
+E200208,Chitradurga,0.734,1.0,True
+E200610,Chitradurga,0.353,0.873,False
+E200910,Chitradurga,0.019,0.116,False
+E201610,Chitradurga,1.0,1.0,True
+E201809,Chitradurga,0.714,1.0,True
+E202311,Chitradurga,0.844,1.0,True
+E200208,Kolar,0.724,1.0,True
+E200610,Kolar,0.964,1.0,True
+E200910,Kolar,0.586,1.0,True
+E201610,Kolar,0.996,1.0,True
+E201809,Kolar,0.845,1.0,True
+E202311,Kolar,0.333,1.0,False
+E200208,Uttara Kannada,0.726,1.0,True
+E200610,Uttara Kannada,0.001,0.006,False
+E200910,Uttara Kannada,0.0,0.0,False
+E201610,Uttara Kannada,0.943,1.0,True
+E201809,Uttara Kannada,0.777,1.0,True
+E202311,Uttara Kannada,0.555,1.0,True
+E200208,Shimoga,0.747,1.0,True
+E200610,Shimoga,0.026,0.059,False
+E200910,Shimoga,0.0,0.0,False
+E201610,Shimoga,1.0,1.0,True
+E201809,Shimoga,0.675,1.0,True
+E202311,Shimoga,0.675,1.0,True
+E200208,Kodagu,0.621,1.0,True
+E200610,Kodagu,0.026,0.148,False
+E200910,Kodagu,0.044,0.252,False
+E201610,Kodagu,1.0,1.0,True
+E201809,Kodagu,0.433,1.0,False
+E202311,Kodagu,0.538,1.0,True
+E200208,Tumkur,0.809,1.0,True
+E200610,Tumkur,0.393,0.989,False
+E200910,Tumkur,0.136,0.76,False
+E201610,Tumkur,1.0,1.0,True
+E201809,Tumkur,0.754,0.975,True
+E202311,Tumkur,0.636,0.949,True

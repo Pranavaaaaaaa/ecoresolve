@@ -1,0 +1,98 @@
+{
+  "artefact": "tierA_pilot_outcomes",
+  "created_utc": "2026-12-17T18:24:02+00:00",
+  "sources": [
+    {
+      "name": "pilot extraction",
+      "path": "data/intermediate/benchmark"
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (descriptive label only)",
+      "licence": "CC BY 4.0",
+      "access_date": "2026-12-17"
+    }
+  ],
+  "parameters": {
+    "primary": {
+      "data": "harm",
+      "ref_years": 8,
+      "impact_thr": -1.0,
+      "rec_thr": -0.5,
+      "persistence": 2,
+      "max_gap": 3,
+      "min_spread": 0.02,
+      "detrend": false,
+      "impact_persistence": 2
+    },
+    "variants": {
+      "primary": {},
+      "no_harmonisation": {
+        "data": "raw"
+      },
+      "baseline_expanding": {
+        "ref_years": null
+      },
+      "baseline_rolling5": {
+        "ref_years": 5
+      },
+      "baseline_detrended": {
+        "detrend": true
+      },
+      "recovery_thr_-1.0": {
+        "rec_thr": -1.0,
+        "impact_thr": -1.5
+      },
+      "recovery_thr_0.0": {
+        "rec_thr": 0.0
+      },
+      "persistence_1": {
+        "persistence": 1
+      },
+      "persistence_3": {
+        "persistence": 3
+      },
+      "spread_floor_0.05": {
+        "min_spread": 0.05
+      },
+      "impact_thr_-1.5": {
+        "impact_thr": -1.5
+      },
+      "impact_single_obs": {
+        "impact_persistence": 1
+      }
+    },
+    "thin": 2,
+    "reserved": [
+      "E202311"
+    ],
+    "months": [
+      "1994-01-01",
+      "2023-10-01"
+    ]
+  },
+  "outputs": [
+    {
+      "path": "data/processed/benchmark/pilot_outcomes_primary.parquet",
+      "sha256": "5c961e37500c9ce1112e0fe55b4423308fb799188912058e9dbaf5ac44ec6d4c"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows 11",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": "EXPLORATORY pilot. Recovery = spectral recovery of NDVI (greenness) / NDMI (moisture index)."
+}

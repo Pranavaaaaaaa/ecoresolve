@@ -9,6 +9,8 @@ from datetime import datetime, timezone
 from importlib import metadata
 from pathlib import Path
 
+REPO_ROOT = Path(__file__).resolve().parents[2]
+
 TRACKED_PACKAGES = ["numpy", "pandas", "scipy", "scikit-learn", "rasterio", "pystac-client",
                     "planetary-computer", "lifelines", "scikit-survival", "xgboost", "shapely", "pyproj"]
 
@@ -28,7 +30,16 @@ def environment() -> dict:
             vers[p] = metadata.version(p)
         except metadata.PackageNotFoundError:
             pass
-    return {"python": sys.version.split()[0], "platform": platform.platform(), "packages": vers}
+    return {"python": sys.version.split()[0], "platform": platform.system() + " " + platform.release(), "packages": vers}
+
+
+def portable_path(path: str | Path, root: Path = REPO_ROOT) -> str:
+    """Repository-relative POSIX path when inside the repo (no user names in committed manifests)."""
+    p = Path(path).resolve()
+    try:
+        return p.relative_to(root.resolve()).as_posix()
+    except ValueError:
+        return Path(path).name
 
 
 def write_manifest(out_path: str | Path, *, artefact: str, sources: list[dict], parameters: dict,
@@ -40,7 +51,7 @@ def write_manifest(out_path: str | Path, *, artefact: str, sources: list[dict], 
         "created_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "sources": sources,
         "parameters": parameters,
-        "outputs": [{"path": str(Path(o).as_posix()), "sha256": sha256_file(o)} for o in outputs
+        "outputs": [{"path": portable_path(o), "sha256": sha256_file(o)} for o in outputs
                     if Path(o).exists()],
         "environment": environment(),
         "notes": notes,

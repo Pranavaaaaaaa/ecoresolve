@@ -77,3 +77,33 @@ def spi(precip: pd.Series, scale: int, ref_start: str, ref_end: str, min_years: 
         h = np.where(x <= 0, p.p_zero, h)
         out[sel] = np.clip(stats.norm.ppf(np.clip(h, 1e-12, 1 - 1e-12)), -SPI_CLIP, SPI_CLIP)
     return out
+
+
+# ---------------------------------------------------------------------------------------------
+# Two explicit uses of SPI (strategist correction, 2026-12-17; research/spi_reference_audit.md):
+#   A. RETROSPECTIVE characterisation of drought events (any reference period; labelled as such).
+#   B. FORECAST-ORIGIN-SAFE predictors: reference statistics may only use accumulations whose end
+#      month is strictly before the forecast origin, and SPI values are returned only up to the origin.
+# ---------------------------------------------------------------------------------------------
+
+class LookAheadError(ValueError):
+    """Raised when a reference period would use information after the forecast origin."""
+
+
+def spi_origin_safe(precip: pd.Series, scale: int, origin, ref_start: str, ref_end: str,
+                    min_years: int = 20) -> pd.Series:
+    """SPI values up to and including ``origin`` using a FIXED reference that ends before the origin."""
+    origin = pd.Timestamp(origin)
+    if pd.Timestamp(ref_end) >= origin:
+        raise LookAheadError(f"reference end {ref_end} is not before forecast origin {origin.date()}")
+    return spi(precip.loc[:origin], scale, ref_start, ref_end, min_years).loc[:origin]
+
+
+def spi_rolling_origin_safe(precip: pd.Series, scale: int, origin, n_years: int = 30,
+                            min_years: int = 25) -> pd.Series:
+    """SPI up to ``origin`` with gamma parameters fitted on the ``n_years`` of accumulations that end
+    strictly before the origin month (rolling, origin-specific reference)."""
+    origin = pd.Timestamp(origin)
+    ref_end = origin - pd.DateOffset(months=1)
+    ref_start = ref_end - pd.DateOffset(years=n_years) + pd.DateOffset(months=1)
+    return spi(precip.loc[:origin], scale, str(ref_start.date()), str(ref_end.date()), min_years).loc[:origin]

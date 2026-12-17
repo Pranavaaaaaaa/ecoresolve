@@ -32,6 +32,22 @@ EXTRA_DOIS = {
     "10.1016/j.rse.2018.09.002": ("HLS (Claverie et al. 2018)", "harmonized landsat and sentinel-2"),
     "10.1002/joc.4267": ("Stagge et al. 2015 - SPI/SPEI distributions, zero-precipitation handling",
                          "candidate distributions for climatological drought indices"),
+    "10.1088/1748-9326/aec6b3": ("Jensen et al. 2026 - Landsat C2 cross-sensor harmonisation (FULL TEXT, Table 1 read)",
+                                 "cross-sensor differences in landsat collection 2"),
+    "10.1016/j.rse.2015.12.024": ("Roy et al. 2016 - Landsat ETM+/OLI characterisation (METADATA/front matter only)",
+                                  "characterization of landsat-7 to landsat-8"),
+    "10.3389/frsen.2022.856903": ("Potapov et al. 2022 - GLAD GLCLUC 2000-2020 (data descriptor; abstract + data page)",
+                                  "global 2000-2020 land cover and land use change"),
+    "10.1016/j.ecolind.2026.115683": ("Anwer et al. 2026 - root-zone moisture and recovery, Mongolian plateau (ABSTRACT)",
+                                      "root-zone moisture governs vegetation recovery"),
+    "10.1038/s43247-024-01892-9": ("Dou et al. 2024 - slower woody than canopy recovery after drought (ABSTRACT)",
+                                   "slower recovery of woody components"),
+    "10.1007/s44288-026-00810-0": ("Manjunatha et al. 2026 - PCA composite drought index, NE Dry Zone Karnataka (ABSTRACT)",
+                                   "pca-based composite drought index"),
+    "10.1007/s10661-026-16279-w": ("Kahveci & Malkocoglu 2026 - greening/moisture spectral decoupling, Kelkit (ABSTRACT)",
+                                   "topographic modulation of landsat-derived greening"),
+    "10.1007/s10668-026-08192-6": ("Valappil, Yusup & Hamza 2026 - Kerala MODIS NDMI/NDVI drought anomalies (METADATA)",
+                                   "characterizing drought patterns and vegetation response in kerala"),
 }
 
 

@@ -32,3 +32,10 @@ def test_manifest_records_hash_sources_and_environment(tmp_path):
     assert len(saved["outputs"]) == 1  # missing outputs are not silently listed
     assert saved["sources"][0]["name"] == "s" and "python" in saved["environment"]
     assert man["parameters"] == {"p": 1}
+
+
+def test_manifest_paths_are_repo_relative():
+    from ecoresolve.provenance import REPO_ROOT, portable_path
+    p = REPO_ROOT / "data" / "processed" / "x.csv"
+    assert portable_path(p) == "data/processed/x.csv"
+    assert ":" not in portable_path(p) and "Users" not in portable_path(p)

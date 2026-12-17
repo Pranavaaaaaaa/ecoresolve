@@ -1,0 +1,66 @@
+{
+  "artefact": "pilot_regional_episodes",
+  "created_utc": "2026-12-17T17:51:22+00:00",
+  "sources": [
+    {
+      "name": "CHIRPS v3.0 monthly",
+      "native_resolution": "0.05 deg",
+      "licence": "CC BY 4.0",
+      "note": "retrospective product; reference 1981-2010 used for characterisation only"
+    },
+    {
+      "name": "IMD 0.25 deg gridded rainfall",
+      "native_resolution": "0.25 deg",
+      "note": "origin-safe reference 1951-2000",
+      "access_date": "2026-12-17"
+    }
+  ],
+  "parameters": {
+    "primary": {
+      "scale": 6,
+      "cell_threshold": -1.0,
+      "area_fraction": 0.5,
+      "merge_gap": 2,
+      "min_duration": 2
+    },
+    "follow_up_max": 24,
+    "end": "2025-12-01"
+  },
+  "outputs": [
+    {
+      "path": "data/processed/drought/pilot_regional_episodes.csv",
+      "sha256": "427abe1eba72228d628da613fd6cb59be570a7f13d87f14900ca9a3373dc56fb"
+    },
+    {
+      "path": "data/processed/drought/episode_sensitivity.csv",
+      "sha256": "41d5ff3cfb023b53257d91632334bf46f07b7e95bd01f7d9b57cf6a254364c74"
+    },
+    {
+      "path": "data/processed/drought/episode_district_footprint.csv",
+      "sha256": "46d7d9c10dd3ea6c421f3447875f3dd83bc2aec11496f3d4b0dd8625d7d0bb3a"
+    },
+    {
+      "path": "data/processed/drought/imd_vs_chirps_episodes.csv",
+      "sha256": "6a3ffa17eba4f2618c97674ad4c16701c010f650e9635d4bb37f5bc65824a8a6"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows 11",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": ""
+}

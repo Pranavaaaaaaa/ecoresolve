@@ -1,0 +1,50 @@
+{
+  "artefact": "imd_rf25_monthly",
+  "created_utc": "2026-12-17T17:49:36+00:00",
+  "sources": [
+    {
+      "name": "IMD 0.25 deg gridded daily rainfall (Pai et al. 2014)",
+      "url": "https://imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "native_resolution": "0.25 deg, daily",
+      "licence": "IMD data policy (research use; not redistributed)",
+      "access_date": "2026-12-17"
+    }
+  ],
+  "parameters": {
+    "years": [
+      1951,
+      2024
+    ],
+    "bbox": [
+      74.0,
+      12.0,
+      79.0,
+      15.8
+    ]
+  },
+  "outputs": [
+    {
+      "path": "data/intermediate/imd_rf25_monthly_bbox.npz",
+      "sha256": "b2c39d87133f08e40797c860e788513251d89674695911bfda30d88ab7aa5c32"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows 11",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": "Monthly totals = sum of daily values; months with all-missing cells are NaN."
+}

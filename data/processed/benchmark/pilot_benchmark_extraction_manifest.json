@@ -1,0 +1,55 @@
+{
+  "artefact": "tierA_pilot_extraction",
+  "created_utc": "2026-12-17T18:21:50+00:00",
+  "sources": [
+    {
+      "name": "Landsat C2 L2 (Planetary Computer landsat-c2-l2)",
+      "native_resolution": "30 m",
+      "licence": "USGS public domain",
+      "access_date": "2026-12-17"
+    },
+    {
+      "name": "GLAD GLCLUC 2000-2020 v2",
+      "doi": "10.3389/frsen.2022.856903",
+      "licence": "CC BY 4.0"
+    }
+  ],
+  "parameters": {
+    "block_px": 64,
+    "seed": 20261217,
+    "min_sep_m": 8000,
+    "dates": "1994-01-01/2023-10-31",
+    "scene_cloud_max": 80,
+    "harmonisation": "jensen_p3",
+    "crs": "EPSG:32643"
+  },
+  "outputs": [
+    {
+      "path": "data/processed/benchmark/pilot_blocks.csv",
+      "sha256": "81868cf39296238ddbd923c4cf59357b97aa547535c369be93a450352d9ed2e3"
+    },
+    {
+      "path": "data/processed/benchmark/pilot_scene_inventory.csv",
+      "sha256": "895f3df5e8d64d70673d74fffc90977885296e2e28185ff87fe0abad19571ca0"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows 11",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": "Per-block caches in data/intermediate/benchmark are git-ignored and regenerable."
+}

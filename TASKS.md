@@ -26,11 +26,22 @@ Legend: [x] done (artefact exists) · [~] partial · [ ] open · (B-n) blocked, 
 - [ ] Confounder layers: Hansen GFC loss year (HTTP tiles), MODIS MCD64A1 burned area
 - [ ] (B-6) NASA Earthdata login for HLS 2013–2019 (optional if Landsat route adopted)
 
-## Phase 2 — benchmark (next executable milestone)
-- [ ] Sampling design: stratified 30 m sample within tree mask, ≥300 m spacing, per district
-- [ ] Monthly composites (median of clear obs, n_valid) for NDVI/EVI/NDMI/NBR per sample
-- [ ] Frozen-reference anomalies; event inheritance from CHIRPS cells; recovery outcomes; data card
-- [ ] H1a descriptive analysis: censoring-aware discordance distribution (KM/Turnbull)
+## Phase 2 — Tier-A historical benchmark + descriptive H1a (authorised 2026-12-17)
+- [x] Initial local git commit after the audit (`9d67b57`); not pushed
+- [x] SPI audit: retrospective vs forecast-origin-safe SPI; IMD 1951–2000 reference; tests → `research/spi_reference_audit.md`
+- [x] Regional episodes 2000–2025 + sensitivity + IMD agreement + LOREO design → `research/event_independence_report.md`
+- [x] GLCLUC 2000–2020 historical strata, transitions, survivorship → `research/historical_land_cover_audit.md`
+- [x] Landsat QA/harmonisation module + one-day pair diagnostics → `research/sensor_harmonization_report.md`
+- [x] Paired interval-censoring module + tests → `research/recovery_interval_methodology.md`
+- [x] Pilot block sample (12 blocks) + per-scene extraction 1994–2023-10 → `research/benchmark_data_card.md`
+- [x] Pilot outcomes (11 variants), placebo, synthetic gap experiment, H1a bounds → `reports/h1a_preliminary_analysis.md`
+- [x] Updated novelty assessment (4 new refs, Valappil correction, Jensen) → `research/updated_novelty_assessment.md`
+- [x] Revised protocol v0.2 → `research/revised_experimental_protocol.md`
+- [ ] Read full texts (B-3): Valappil 2026 first
+- [ ] Noise-aware latent recovery model (required before forecasting; methodology §6)
+- [ ] Hansen annual loss-year to date conversions; MODIS burned area for fire confounding
+- [ ] OSM / FSI layers for planted vs natural trees (B-8)
+- [ ] Scale the benchmark to all eligible blocks in pilot_east (after strategist review)
 
 ## Phase 3+ (not started; order per docs/master_prompt.md §23)
 - [ ] Baselines (seasonal, persistence, KM, Cox, RSF, discrete-time hazard GBM)

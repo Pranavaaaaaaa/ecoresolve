@@ -1,0 +1,60 @@
+{
+  "artefact": "harmonization_diagnostics",
+  "created_utc": "2026-12-17T17:35:59+00:00",
+  "sources": [
+    {
+      "name": "Landsat C2 L2 via Planetary Computer",
+      "identifier": "landsat-c2-l2",
+      "native_resolution": "30 m",
+      "licence": "USGS public domain",
+      "access_date": "2026-12-17"
+    },
+    {
+      "name": "Jensen et al. 2026 Table 1",
+      "doi": "10.1088/1748-9326/aec6b3"
+    }
+  ],
+  "parameters": {
+    "max_pairs_per_type": 25,
+    "workers": 6,
+    "scene_cloud_max": 40,
+    "pair_dt_days": [
+      0.5,
+      1.5
+    ],
+    "thinning": 3
+  },
+  "outputs": [
+    {
+      "path": "data/processed/harmonization/pairs.csv",
+      "sha256": "35e60494db7783c52381b5717b321b57aa50498b257447e7eeec05e29475498d"
+    },
+    {
+      "path": "data/processed/harmonization/pair_pixels.parquet",
+      "sha256": "9608300d5fe571ea2bc19a5b57095fe0d1d723f6004d03b0d40a438a5d21d287"
+    },
+    {
+      "path": "reports/harmonization/harmonization_summary.json",
+      "sha256": "a07da415fa594790dad8f69a5a15dcf7a228b0c9ef655efb9d7f6d75e38c2750"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows 11",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": "Diagnostic only; local fits not adopted."
+}

@@ -35,6 +35,21 @@ landscapes of Karnataka, India. The full original brief is in `docs/master_promp
 - Report negative results. A rejected hypothesis is documented, not engineered away.
 - Novelty claims are provisional until `research/novelty_matrix.csv` supports them.
 
+## Phase-2 rules (strategist review 2026-12-17; see DECISIONS D-009…D-016)
+- Two datasets: **Tier A** (2000–2025 Landsat 5/7/8/9 harmonised to OLI, historical predictors only) and
+  **Tier B** (modern S1/S2/Landsat, fusion only). Never put Tier-B-only features into Tier A.
+- SPI: CHIRPS 1981–2010 is for **retrospective episode definition only**. Forecast predictors use
+  `spi_origin_safe` / `spi_rolling_origin_safe` (IMD 1951–2000 reference). Forecast origin = episode end +
+  merge_gap + 2 months.
+- Regional episodes (not district events) are the temporal replicates. E202311+, Tumakuru/Chitradurga and the
+  Western Ghats are RESERVED: do not extract or inspect their recovery outcomes before the protocol freeze.
+- Cohorts come from the GLCLUC epoch ≤ onset year − 1. WorldCover 2021 is a descriptive label only. Conversion is a
+  competing outcome, never a silent exclusion. Natural vs planted trees is not identifiable: do not label it.
+- Recovery times are intervals [L, U] (U = inf if censored). Lags are reported as identification bounds with
+  denominators (P0–P3), alongside the SYNTHETIC noise-only false-positive rate and the moisture-vs-greenness asymmetry.
+- Phase boundary: no predictive modelling, fusion, optimisation, digital twin or app until the strategist authorises it.
+- Never push to a remote. Never use the gcloud credentials on this machine.
+
 ## Engineering conventions
 - Python ≥3.11, package in `src/ecoresolve`, venv in `.venv` (`.venv/Scripts/python.exe` on Windows).
 - Install: `python -m pip install -e .[survival,stac,dev]`. Tests: `python -m pytest`.

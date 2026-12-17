@@ -82,3 +82,41 @@ def test_event_right_censored_and_min_duration():
     assert ev[0].right_censored and pd.isna(ev[0].termination)
     df = events_frame(ev)
     assert {"onset", "termination", "severity"} <= set(df.columns)
+
+
+# --- forecast-origin safety (strategist correction §3) ---------------------------------------
+from ecoresolve.drought import LookAheadError, forecast_origin, spi_origin_safe, spi_rolling_origin_safe
+
+
+def test_origin_safe_rejects_reference_beyond_origin():
+    p = synthetic_precip()
+    with pytest.raises(LookAheadError):
+        spi_origin_safe(p, 6, "2005-06-01", "1981-01-01", "2010-12-01")  # 1981-2010 ref for a 2005 origin
+    s = spi_origin_safe(p, 6, "2015-06-01", "1981-01-01", "2010-12-01")
+    assert s.index.max() == pd.Timestamp("2015-06-01")
+
+
+def test_rolling_reference_cannot_see_post_origin_or_origin_month():
+    p = synthetic_precip()
+    origin = pd.Timestamp("2016-03-01")
+    base = spi_rolling_origin_safe(p, 3, origin, n_years=30)
+    p2 = p.copy()
+    p2.loc[origin + pd.DateOffset(months=1):] *= 5.0  # change the future
+    pd.testing.assert_series_equal(base, spi_rolling_origin_safe(p2, 3, origin, n_years=30))
+    assert base.index.max() == origin
+    # the reference parameters must not depend on the origin month's own accumulation
+    p3 = p.copy()
+    p3.loc[origin] *= 4.0
+    b3 = spi_rolling_origin_safe(p3, 3, origin, n_years=30)
+    pd.testing.assert_series_equal(base.loc[:origin - pd.DateOffset(months=1)],
+                                   b3.loc[:origin - pd.DateOffset(months=1)])
+
+
+def test_forecast_origin_after_confirmation_and_latency():
+    idx = [0.2, -1.2, -1.5, -1.1, 0.3, 0.5, 0.6]
+    e = extract_events(monthly(idx), end_persistence=2)[0]
+    assert e.termination == pd.Timestamp("1981-05-01")
+    assert forecast_origin(e, end_persistence=2, latency_months=1) == pd.Timestamp("1981-07-01")
+    cens = extract_events(monthly([0.5, -1.3, -1.2, -1.5]))[0]
+    with pytest.raises(ValueError):
+        forecast_origin(cens)

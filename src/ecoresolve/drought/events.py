@@ -84,3 +84,15 @@ def extract_events(index: pd.Series, onset_threshold: float = -1.0, end_threshol
 
 def events_frame(events: list[DroughtEvent]) -> pd.DataFrame:
     return pd.DataFrame([e.to_dict() for e in events])
+
+
+def forecast_origin(event: DroughtEvent, end_persistence: int = 2, latency_months: int = 1) -> pd.Timestamp:
+    """Earliest month at which a forecast can be issued for an event without look-ahead.
+
+    Termination is defined by ``end_persistence`` consecutive non-drought months, so it is only
+    *confirmed* at termination + (end_persistence - 1) months; precipitation for that month becomes
+    available after ``latency_months`` (CHIRPS final ~3rd week of the following month; IMD later).
+    """
+    if pd.isna(event.termination):
+        raise ValueError("event not terminated (right-censored): no forecast origin")
+    return event.termination + pd.DateOffset(months=end_persistence - 1 + latency_months)

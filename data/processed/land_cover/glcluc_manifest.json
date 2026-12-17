@@ -1,0 +1,70 @@
+{
+  "artefact": "glcluc_pilot_strata",
+  "created_utc": "2026-12-17T17:36:46+00:00",
+  "sources": [
+    {
+      "name": "GLAD GLCLUC 2000-2020 v2",
+      "url": "https://storage.googleapis.com/earthenginepartners-hansen/GLCLU2000-2020/v2/{year}/20N_070E.tif",
+      "doi": "10.3389/frsen.2022.856903",
+      "native_resolution": "0.00025 deg (~27 m)",
+      "licence": "CC BY 4.0",
+      "access_date": "2026-12-17"
+    }
+  ],
+  "parameters": {
+    "epochs": [
+      2000,
+      2005,
+      2010,
+      2015,
+      2020
+    ],
+    "bounds": [
+      77.34329000000001,
+      12.74375,
+      78.60879,
+      13.979809999999999
+    ],
+    "strata": [
+      "tree_tall",
+      "tree_short",
+      "shortveg_open",
+      "shortveg_dense",
+      "sparse",
+      "cropland",
+      "built",
+      "water",
+      "wetland_veg",
+      "other"
+    ]
+  },
+  "outputs": [
+    {
+      "path": "data/processed/land_cover/glcluc_strata_by_district.csv",
+      "sha256": "c2a2fd3ea755d3df4b0d837f6a72b50ac70e1e62eba85245282dcd038aca1b25"
+    },
+    {
+      "path": "data/processed/land_cover/glcluc_transitions_2000_2020.csv",
+      "sha256": "670a2cda192939b6c365980b7e203381824069c5269ac304fd2cdba2c95e2e09"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows 11",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": "Natural vs planted/orchard not identifiable; maps used as stratifier only (GLAD guidance)."
+}

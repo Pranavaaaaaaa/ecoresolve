@@ -29,3 +29,14 @@ PI confirmation (B-5c):
 Next executable milestone (no PI input needed): implement the Phase-2 sampling + monthly composite
 extraction for a small Kolar–Chikkaballapura subset with Landsat C2 L2, then compute the H1a descriptive
 discordance statistics on real data, labelled as pilot.
+
+## Phase-2 gate update (2026-12-17)
+| criterion | status |
+|---|---|
+| Independent drought episodes (2000–2025, pilot region) | 6 (CHIRPS), of which 3 are confirmed by IMD; 5 used in the pilot, 1 reserved. **Marginal**: supports episode-wise description, not broad temporal generalisation |
+| Leakage-safe predictors available | yes (IMD 1951–2000 reference; tested) |
+| Cross-sensor consistency | NDVI yes; NDMI residual −0.011 to −0.017 (documented, sensitivity-bracketed) |
+| Historical eligibility without survivorship | yes (GLCLUC epochs); natural vs planted **not identifiable** |
+| Usable paired trajectories | 9,505 woody pixel-episodes in 12 blocks × 5 episodes |
+| H1a descriptive signal | heterogeneous, two-directional, modestly above noise; **direction not robust** |
+| **Readiness for forecasting** | **Not yet.** Needs (1) a noise-aware recovery target, (2) the sensor-era NDMI check, (3) the strategist's decision on scale-up |
