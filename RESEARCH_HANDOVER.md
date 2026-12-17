@@ -179,4 +179,5 @@ All results are **exploratory pilot** results. "Recovery" always means **spectra
 
 ## 14. Git commit identifiers (local only; nothing pushed)
 - `9d67b57`: Phase 0–1 (novelty audit, feasibility pilot, core library).
-- Phase-2 commit: see `git log` (the identifier is added to this file in the follow-up commit).
+- `a286035`: Phase 2 (Tier-A pilot benchmark, origin-safe SPI, harmonisation, interval-censored H1a, all Phase-2 documents).
+- The follow-up commit records this identifier.
