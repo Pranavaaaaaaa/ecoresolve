@@ -1,0 +1,84 @@
+{
+  "artefact": "feasibility_chirps_drought",
+  "created_utc": "2026-12-17T16:13:51+00:00",
+  "sources": [
+    {
+      "name": "CHIRPS v3.0 monthly (final)",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/global/cogs/chirps-v3.0.YYYY.MM.cog",
+      "native_resolution": "0.05 deg (~5.5 km), monthly",
+      "licence": "CHC CHIRPS: public domain-like, citation requested (Funk et al.)",
+      "access_date": "2026-12-17"
+    },
+    {
+      "name": "geoBoundaries IND ADM2 simplified",
+      "identifier": "IND-ADM2-76128533",
+      "licence": "ODbL-1.0",
+      "access_date": "2026-12-17"
+    }
+  ],
+  "parameters": {
+    "bounds": [
+      73.96,
+      11.83,
+      78.69,
+      15.63
+    ],
+    "onset_threshold": -1.0,
+    "end_threshold": 0.0,
+    "end_persistence": 2,
+    "min_duration": 2,
+    "spi_reference": [
+      "1981-01-01",
+      "2010-12-01"
+    ],
+    "study_window": [
+      "2013-01-01",
+      "2025-12-01"
+    ]
+  },
+  "outputs": [
+    {
+      "path": "data/processed/feasibility/chirps_v3_district_monthly_precip.parquet",
+      "sha256": "01d8f73f0af710ee8147c3a8bbd7e5344693305d8f50135e375a6c407479c9cf"
+    },
+    {
+      "path": "data/processed/feasibility/district_drought_events_2013_2025.csv",
+      "sha256": "12de9f8ea5d5c7d4dcce11616728adbe9d57358d05d7c975bd686958388d6369"
+    },
+    {
+      "path": "data/processed/feasibility/district_spi.parquet",
+      "sha256": "16b7fa141fd62fbe4a2947fff5b218151c9ce19a7589b6e1dcdd6401f1f0af21"
+    },
+    {
+      "path": "data/processed/feasibility/regional_episodes_spi6_2013_2025.csv",
+      "sha256": "7cccf231a2c02c28fdbf680b5d9081c45c1240b7e836a8d3bb77fadbc746e61a"
+    },
+    {
+      "path": "figures/feasibility_spi_districts.png",
+      "sha256": "da4f945bb748292548aedcace05b5a96496365914a5825fe7e13e2c2352f8dfc"
+    },
+    {
+      "path": "reports/feasibility/chirps_drought_summary.json",
+      "sha256": "33a9e8912ab4ed0eba447e8c988813f4f0c12e705dbd9bd5fceccddd48a03b0a"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": "Precipitation only; SPEI (requires PET) not yet computed. District means average ~5 km cells."
+}

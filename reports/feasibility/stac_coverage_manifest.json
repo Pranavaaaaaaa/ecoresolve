@@ -1,0 +1,73 @@
+{
+  "artefact": "feasibility_stac_coverage",
+  "created_utc": "2026-12-17T16:16:44+00:00",
+  "sources": [
+    {
+      "name": "Microsoft Planetary Computer STAC",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1",
+      "access_date": "2026-12-17",
+      "collections": [
+        "landsat-c2-l2",
+        "hls2-l30",
+        "hls2-s30",
+        "sentinel-2-l2a",
+        "sentinel-1-rtc",
+        "sentinel-1-grd",
+        "modis-09A1-061",
+        "esa-worldcover v2.0.0 (2021)"
+      ],
+      "licence": "per collection (Copernicus open licence, USGS/NASA public domain, ESA WorldCover CC-BY-4.0)"
+    }
+  ],
+  "parameters": {
+    "bbox": [
+      76.02629,
+      12.74685,
+      78.58879,
+      15.03602
+    ],
+    "years": [
+      2013,
+      2025
+    ],
+    "cloud_threshold": 20,
+    "worldcover_decimation": 8
+  },
+  "outputs": [
+    {
+      "path": "data/processed/feasibility/stac_lowcloud_month_availability_2016_2025.csv",
+      "sha256": "8a240001b50446b07c9122edcae50d709b468ef5e53531d523a71379e3033e76"
+    },
+    {
+      "path": "data/processed/feasibility/stac_monthly_counts_pilot.csv",
+      "sha256": "2f6a91588f41d123e4e8f547b434aa11d845a88274e46c3e0415c85d3fbc79b7"
+    },
+    {
+      "path": "data/processed/feasibility/stac_scene_inventory_pilot.parquet",
+      "sha256": "98700215020b0e3a709d59b56d53c6ccf9452a37d606bd2bcd5a449b1e056b6a"
+    },
+    {
+      "path": "data/processed/feasibility/worldcover2021_pilot_district_fractions.csv",
+      "sha256": "23d5b8c39daec590fde40b56dabad9524f4dd915c1724c0793c6d5205d41c467"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": "Scene-level cloud cover is a tile-level proxy, not pixel-level clear-sky availability."
+}

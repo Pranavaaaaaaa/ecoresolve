@@ -1,0 +1,139 @@
+{
+  "n_scenes_total": 2736,
+  "n_errors": 1,
+  "usable_definition": "scene with >= 50 % of the 1.5 km site window clear (QA_PIXEL)",
+  "sites": {
+    "CHIK1": {
+      "periods": {
+        "2000-2012": {
+          "share_months_with_usable_obs": 0.551,
+          "usable_scenes": 136
+        },
+        "2013-2025": {
+          "share_months_with_usable_obs": 0.718,
+          "usable_scenes": 268
+        }
+      },
+      "share_by_calendar_month": {
+        "1": 0.88,
+        "2": 0.81,
+        "3": 0.88,
+        "4": 0.81,
+        "5": 0.85,
+        "6": 0.46,
+        "7": 0.12,
+        "8": 0.15,
+        "9": 0.38,
+        "10": 0.69,
+        "11": 0.73,
+        "12": 0.85
+      },
+      "longest_gap_months": 7,
+      "platform_counts": {
+        "landsat-7": 176,
+        "landsat-8": 134,
+        "landsat-5": 55,
+        "landsat-9": 39
+      }
+    },
+    "CHIT1": {
+      "periods": {
+        "2000-2012": {
+          "share_months_with_usable_obs": 0.462,
+          "usable_scenes": 91
+        },
+        "2013-2025": {
+          "share_months_with_usable_obs": 0.737,
+          "usable_scenes": 292
+        }
+      },
+      "share_by_calendar_month": {
+        "1": 0.92,
+        "2": 0.77,
+        "3": 0.92,
+        "4": 0.81,
+        "5": 0.73,
+        "6": 0.31,
+        "7": 0.08,
+        "8": 0.08,
+        "9": 0.27,
+        "10": 0.65,
+        "11": 0.81,
+        "12": 0.85
+      },
+      "longest_gap_months": 8,
+      "platform_counts": {
+        "landsat-7": 189,
+        "landsat-8": 151,
+        "landsat-9": 41,
+        "landsat-5": 2
+      }
+    },
+    "KOLA1": {
+      "periods": {
+        "2000-2012": {
+          "share_months_with_usable_obs": 0.609,
+          "usable_scenes": 154
+        },
+        "2013-2025": {
+          "share_months_with_usable_obs": 0.859,
+          "usable_scenes": 265
+        }
+      },
+      "share_by_calendar_month": {
+        "1": 0.88,
+        "2": 0.88,
+        "3": 0.88,
+        "4": 0.92,
+        "5": 0.88,
+        "6": 0.65,
+        "7": 0.42,
+        "8": 0.58,
+        "9": 0.54,
+        "10": 0.62,
+        "11": 0.65,
+        "12": 0.88
+      },
+      "longest_gap_months": 6,
+      "platform_counts": {
+        "landsat-7": 169,
+        "landsat-8": 132,
+        "landsat-5": 74,
+        "landsat-9": 44
+      }
+    },
+    "TUMK1": {
+      "periods": {
+        "2000-2012": {
+          "share_months_with_usable_obs": 0.532,
+          "usable_scenes": 129
+        },
+        "2013-2025": {
+          "share_months_with_usable_obs": 0.737,
+          "usable_scenes": 286
+        }
+      },
+      "share_by_calendar_month": {
+        "1": 0.88,
+        "2": 0.81,
+        "3": 0.88,
+        "4": 0.85,
+        "5": 0.73,
+        "6": 0.38,
+        "7": 0.23,
+        "8": 0.23,
+        "9": 0.5,
+        "10": 0.54,
+        "11": 0.73,
+        "12": 0.85
+      },
+      "longest_gap_months": 7,
+      "platform_counts": {
+        "landsat-7": 183,
+        "landsat-8": 141,
+        "landsat-5": 47,
+        "landsat-9": 44
+      }
+    }
+  }
+}

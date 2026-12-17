@@ -1,0 +1,10 @@
+{
+  "_doc": "Candidate study regions. Names follow geoBoundaries IND ADM2 (2021, ODbL-1.0) spellings. Status is updated by the feasibility analysis (reports/feasibility/).",
+  "boundary_source": "geoBoundaries gbOpen IND ADM2, boundaryID IND-ADM2-76128533, simplified geometry",
+  "regions": {
+    "pilot_east": {"districts": ["Kolar", "Chikkaballapura"], "role": "development / pilot", "status": "candidate"},
+    "pilot_central": {"districts": ["Tumkur", "Chitradurga"], "role": "development / spatial holdout", "status": "candidate"},
+    "external_western_ghats": {"districts": ["Kodagu", "Chikmagalur", "Shimoga", "Uttara Kannada"], "role": "external geographic validation (later)", "status": "candidate"}
+  },
+  "temporal_scope": {"start": "2013-01-01", "end": "2025-12-01", "spi_reference": ["1981-01-01", "2010-12-01"]}
+}

@@ -1,0 +1,25 @@
+id,theme,supplied_title,supplied_identifier
+R01,digital_twin,Digital twin forestry as an informatics framework integrating remote sensing ecosystem modelling and data assimilation,10.1007/s44564-026-00029-8
+R02,digital_twin,Digital Twins in Agriculture and Forestry: A Review,10.3390/s24103117
+R03,digital_twin,Forest Digital Twin: A New Tool for Forest Management Practices,10.1016/j.compag.2023.108416
+R04,recovery,Satellite-based evidence of recent decline in global forest recovery rate from tree mortality events,10.1038/s41477-025-01948-4
+R05,recovery,Severely disturbed forests in Central Europe retain robust recovery capacity but face resilience loss due to spatial homogenization,10.1007/s10980-025-02264-0
+R06,recovery,Components of Tree Resilience,10.1111/j.1600-0706.2011.19372.x
+R07,recovery,Soil Moisture Determines the Recovery Time of Ecosystems from Drought,10.1111/gcb.16620
+R08,recovery,Forests in a Semi-Arid Climate Die with a Memory,10.1007/s11676-026-02016-z
+R09,recovery,Antecedent Drought Exposure Weakens Vegetation Decline Without Promoting Recovery,10.1088/1748-9326/aec280
+R10,fusion,deFOREST: Fusing Optical and Radar Satellite Data for Enhanced Sensing of Tree-Cover Loss,10.1109/TGRS.2026.3689741
+R11,fusion,A Sensor Fusion Approach Using Sentinel-1 SAR Texture and Random Forest to Detect Cryptic Cardamom Agroforestry in the Western Ghats,10.1109/MIGARS72065.2026.11689470
+R12,fusion,Dynamic World: Near Real-Time Global 10 m Land Use Land Cover Mapping,10.1038/s41597-022-01307-4
+R13,fusion,Monitoring Vegetation Degradation Using Remote Sensing and Machine Learning over India,10.3389/ffgc.2024.1382557
+R14,uncertainty,Spatial-Aware Conformal Prediction for Trustworthy Hyperspectral Image Classification,ieee:10960721
+R15,uncertainty,GeoConformal Prediction,10.1080/24694452.2025.2516091
+R16,uncertainty,Cross-validation Strategies for Data with Temporal Spatial Hierarchical or Phylogenetic Structure,10.1111/ecog.02881
+R17,agroforestry,Global potential for natural regeneration in deforested tropical regions,10.1038/s41586-024-08106-4
+R18,agroforestry,Severe decline in large farmland trees in India over the past decade,10.1038/s41893-024-01356-0
+R19,agroforestry,Global priority areas for ecosystem restoration,10.1038/s41586-020-2784-9
+R20,agroforestry,Agroforestry Suitability for Planning Site-Specific Interventions Using Machine Learning Approaches,10.3390/su14095189
+R21,agroforestry,Assessing spatial suitability and climate resilience of agroforestry systems in the Indian Himalaya of Uttarakhand using remote sensing and artificial neural networks,10.1007/s44415-026-00113-9
+R22,agroforestry,AgroforesTreeAdvice,10.1007/s10457-025-01208-6
+R23,agroforestry,A Prototype Decision Support System for Tree Selection and Plantation,10.3390/f15071219
+R24,agroforestry,ISRO and NITI Aayog GROW Technical Report,url:https://www.niti.gov.in/node/1218

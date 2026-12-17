@@ -1,0 +1,71 @@
+{
+  "artefact": "feasibility_landsat_pilot",
+  "created_utc": "2026-12-17T16:55:10+00:00",
+  "sources": [
+    {
+      "name": "Landsat Collection 2 Level-2 (USGS) via Microsoft Planetary Computer",
+      "identifier": "landsat-c2-l2",
+      "native_resolution": "30 m",
+      "licence": "USGS public domain",
+      "access_date": "2026-12-17"
+    },
+    {
+      "name": "ESA WorldCover 2021 v200",
+      "native_resolution": "10 m",
+      "licence": "CC-BY-4.0",
+      "access_date": "2026-12-17"
+    }
+  ],
+  "parameters": {
+    "sites_per_district": 1,
+    "workers": 16,
+    "start": "2000-01-01",
+    "end": "2025-12-31",
+    "qa_bad_bits": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      7
+    ],
+    "scene_cloud_max": 90
+  },
+  "outputs": [
+    {
+      "path": "data/processed/feasibility/landsat_pilot_sites.csv",
+      "sha256": "1ae8293b435e96731ba8388c8caa92f5315fc5a45aa895e5a839567f9ad414fb"
+    },
+    {
+      "path": "data/processed/feasibility/landsat_pilot_scene_stats.parquet",
+      "sha256": "eaaee080f103174aed99eb6a37f2894e40948223467388700e69041b730e6f70"
+    },
+    {
+      "path": "reports/feasibility/landsat_pilot_summary.json",
+      "sha256": "6cb8083ca939c0858d9092b3d647e8ec8babb5f7ea73eb7552c5f009cfb8502b"
+    },
+    {
+      "path": "figures/feasibility_landsat_pilot.png",
+      "sha256": "c217ea4e0db2ba7ce5065de24d7f2bf14ba9f520ed78e9d83ce9fd606829921e"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": "No cross-sensor harmonisation. Site windows ~1.5 km; medians over clear pixels of all classes."
+}
