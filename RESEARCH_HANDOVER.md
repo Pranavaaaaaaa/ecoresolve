@@ -275,4 +275,4 @@ python scripts/global_design_screen.py
 - `a286035` Phase 2;
 - `4b7fbf1` Phase-2 handover id;
 - `75f9cee` Phase-2B checkpoint;
-- the final Phase-2B commit is recorded in the next commit message and below.
+- `89f250d` Phase-2B results and handover.
