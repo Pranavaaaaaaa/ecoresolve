@@ -40,3 +40,15 @@ discordance statistics on real data, labelled as pilot.
 | Usable paired trajectories | 9,505 woody pixel-episodes in 12 blocks × 5 episodes |
 | H1a descriptive signal | heterogeneous, two-directional, modestly above noise; **direction not robust** |
 | **Readiness for forecasting** | **Not yet.** Needs (1) a noise-aware recovery target, (2) the sensor-era NDMI check, (3) the strategist's decision on scale-up |
+
+## Phase-2B gate update (2026-12-19)
+| criterion | evidence | status |
+|---|---|---|
+| Independent drought episodes | Development regions: 11 CHIRPS clusters (5 in the pilot), 8 usable with ≥ 12 months of follow-up. IMD 1951–2000: 6 clusters. Rainfall N_eff ≈ 1.35 across regions (mean r 0.78) | **Improved but limited.** Expansion adds clusters (2004–05, 2011–12, 2012–13), not independent climate replicates |
+| Origin-safe predictors | IMD 1951–2000 reference precedes all origins except Central Dry E200005 (origin 2000-10) | **PASS with exception** (D-017: strict forecasts from origins ≥ 2001-01; 1901–1950 fallback) |
+| NDMI cross-sensor consistency | Jensen over-correction replicated (−0.015 TM); Jensen + offset residual ≤ 0.007, but magnitude- and era-dependent (−0.018 dry to +0.031 wet) | **Conditional.** A shifts by about 0.02–0.05 between variants; single-sensor checks agree in sign |
+| Per-pixel recovery lags | SYNTHETIC: M0 false positives 0.20, coverage 0.38; state-space coverage 0.93 but sensitivity ≤ 0.23 at 2–4 months | **FAIL**: not identifiable below about 4 months |
+| Population estimands | SYNTHETIC: unbiased only under correct latent dynamics and controlled sensor bias. M0 bounds robust but wide | **PASS (bounds); FAIL (state-space point estimates under realistic dynamics)** |
+| Drought-specific signal | REAL: joint-impact rate 30.9% in drought vs 9.8% in placebo windows | **PASS** for impact detection |
+| Drought-specific recovery asymmetry | REAL: A₂ drought ≈ placebo under every method; no moisture-later pattern | **Not detected** |
+| **Readiness for predictive modelling** | — | **Not for paired lag forecasting.** Possible for impact/recovery *occurrence* (§ RESEARCH_HANDOVER recommendation) |

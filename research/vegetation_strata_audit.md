@@ -82,11 +82,11 @@
     which are common in Kolar, Chikkaballapura and Tumakuru.
   - The category is therefore named by what is observed ("dry-season-green woody"), and **no natural-vs-planted
     label is given** (D-012).
-- **Other tree is too small to analyse** (41 pixels in 31 blocks). It is merged into tall_tree for population
-  estimands and reported separately only descriptively.
+- **Other tree is too small to analyse** (41 pixels in 31 blocks; 25 P1 pixels in drought windows). It is kept as
+  its own stratum in the tables, but is not interpreted.
 
 ## 4. Decisions
-1. Population estimands are reported for: tall_tree (with other_tree), dry_season_green_woody, probable_short_woody
+1. Population estimands are reported for: tall_tree, other_tree (not interpreted), dry_season_green_woody, probable_short_woody
    and uncertain_mixed. Each is labelled with its rule. Scrub-related results are exploratory.
 2. WorldCover disagreement is recorded per pixel (`data/intermediate/strata_v2_pixels.parquet`) and is available as
    an "agreement" covariate. It is **not** used to drop pixels: that would use a 2021 product to select a historical

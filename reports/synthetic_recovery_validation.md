@@ -53,7 +53,8 @@
   - a genuine short reversal;
   - **realistic**: φ = 0.35, NDVI–NDMI process correlation 0.9, noise sd 0.77/0.60.
     - This scenario was **added after the real-data fits** (`reports/measurement_model_comparison.md` §2). Those fits
-      gave φ ≈ 0.3–0.4 and process correlation at the 0.95 bound.
+      gave φ ≈ 0.3–0.4 and process correlation at the 0.95 bound. That was the 12 pilot blocks; across all 31
+      blocks the median φ is about 0.5, between this scenario and the base scenario (φ = 0.7).
     - It is labelled post hoc. It tests the model under conditions resembling the data, and it was not chosen to
       favour any result.
 - **Size.** About 300 pixels per scenario × lag. Model parameters are fitted once per scenario on a simulated

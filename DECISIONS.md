@@ -125,3 +125,28 @@ Only P202010 has usable baselines (the 1999 and 2000 windows lack 8-year Landsat
   seed 20261218.
 - Screened for rainfall-defined episodes, woody cover and Landsat density using metadata and coarse products only.
 - No 30 m extraction outside Karnataka until the strategist approves `research/global_benchmark_design.md`.
+
+**D-023 · 2026-12-19 · Post-hoc synthetic scenario "realistic_phi0.35_procrho0.9" added after the real state-space fits.**
+- It is labelled post hoc in code and reports.
+- It tests identifiability under the fitted dynamics. It was not chosen to favour a result, and no
+  method setting changed as a consequence.
+
+**D-024 · 2026-12-19 · Measurement-model rule outcome.**
+- The pre-specified rule selects M2: it is the simplest model with FP ≤ 0.05 and coverage ≥ 0.85.
+- Under real-data-like dynamics, M2 is attenuated and biased towards "moisture later", and M3 is uninformative.
+- Therefore:
+  - the population-level **M0 Manski bounds stay the primary reported estimand**;
+  - M2 and M3 are secondary and reported with this caveat;
+  - the rule is not rewritten.
+- A structural recovery-trajectory model is proposed for the next phase, not built in this one.
+
+**D-025 · 2026-12-19 · Vegetation strata for population estimands.**
+- Strata: tall_tree, other_tree (41 pixels, reported but not interpreted), dry_season_green_woody (pre-2013 Feb–Apr NDVI ≥ 0.5),
+  probable_short_woody (exploratory scrub) and uncertain_mixed.
+- WorldCover disagreement is recorded but never used to drop pixels.
+- See `research/vegetation_strata_audit.md`.
+
+**D-026 · 2026-12-19 · Global held-out realms unchanged after screening.**
+- Savanna, Mediterranean and boreal held-out realms have no passing candidate yet.
+- Options A and B are put to the strategist (`research/global_benchmark_design.md` §4.5) rather than
+  re-chosen by the RA.

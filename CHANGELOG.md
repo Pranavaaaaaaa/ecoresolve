@@ -52,3 +52,14 @@
 - Global design screen: RESOLVE biome × realm frame, 48 candidate 1° cells, coarse and metadata screening only (D-022).
 - Literature: 11 works added to the novelty matrix (49 total); all DOIs checked against Crossref. Ye et al. S-CCD
   year corrected to 2021.
+
+## 2026-12-19 — Phase 2B completion
+- Synthetic generator off-by-one fixed (exact −0.5 crossing); tests added; synthetic validation rerun (pre-fix
+  metrics kept in data/intermediate). Correlated process option + post-hoc "realistic" scenario (D-023).
+- Expansion extraction finished (19 blocks; 15,909 block-scene reads, 17 errors). Revised H1a analysis run on all 31
+  blocks × 6–7 variants × M0–M3 (100 FFBS draws), about 5 h on 10 cores; summary with block/cluster/pigeonhole bootstrap.
+- Vegetation strata audit on 31 blocks; Roy et al. 2016 India LULC (10.3334/ORNLDAAC/1336) identified via DataCite.
+- Global design §4 screening results and §4.5 held-out-realm consequences; decisions D-023…D-026.
+- New reports: measurement_model_comparison.md, revised_h1a_results.md; vegetation_strata_audit.md.
+- Local commits only (checkpoint 75f9cee + final); nothing pushed.
+

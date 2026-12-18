@@ -38,10 +38,25 @@ Legend: [x] done (artefact exists) · [~] partial · [ ] open · (B-n) blocked, 
 - [x] Updated novelty assessment (4 new refs, Valappil correction, Jensen) → `research/updated_novelty_assessment.md`
 - [x] Revised protocol v0.2 → `research/revised_experimental_protocol.md`
 - [ ] Read full texts (B-3): Valappil 2026 first
-- [ ] Noise-aware latent recovery model (required before forecasting; methodology §6)
+- [x] Noise-aware latent recovery model (M2/M3, Phase 2B); found misspecified under real dynamics, see D-024
 - [ ] Hansen annual loss-year to date conversions; MODIS burned area for fire confounding
 - [ ] OSM / FSI layers for planted vs natural trees (B-8)
 - [ ] Scale the benchmark to all eligible blocks in pilot_east (after strategist review)
+
+## Phase 2B — geographical expansion + measurement-aware modelling (authorised 2026-12-18)
+- [x] ACZ region roles, locks and buffers → `configs/expansion_regions.json`, `research/geographical_expansion_plan.md`
+- [x] Regional feasibility audit (CHIRPS/IMD episodes, GLCLUC, Landsat density) → `reports/expanded_region_feasibility.md`
+- [x] Event independence: clusters, N_eff, CHIRPS vs IMD, origin audit → `research/regional_event_independence_audit.md`
+- [x] Revised hypothesis → `research/revised_research_hypothesis.md`; placebo protocol → `research/placebo_protocol.md`
+- [x] NDMI harmonisation validation (L7-only vs L8-only, 4 corrections) → `research/ndmi_harmonization_validation.md`
+- [x] Expansion sample (19 blocks) + extraction; strata audit → `research/vegetation_strata_audit.md`
+- [x] Measurement models M0–M3 + SYNTHETIC validation → `reports/synthetic_recovery_validation.md`, `reports/measurement_model_comparison.md`
+- [x] Revised H1a on 31 blocks → `reports/revised_h1a_results.md`
+- [x] Literature + novelty update (11 new works) → `research/updated_novelty_assessment.md`
+- [x] Global benchmark design + 48-cell screen → `research/global_benchmark_design.md` (awaiting approval, B-14)
+- [ ] (B-13) Taluk-level ACZ boundaries; (B-6) Roy et al. 1985–2005 LULC for a plantation class
+- [ ] Structural recovery-trajectory model (proposed next phase; not authorised)
+- [ ] Full-resolution rainfall screening of undetermined global cells (needs approval of option A, §4.5)
 
 ## Phase 3+ (not started; order per docs/master_prompt.md §23)
 - [ ] Baselines (seasonal, persistence, KM, Cox, RSF, discrete-time hazard GBM)

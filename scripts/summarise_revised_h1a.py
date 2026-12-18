@@ -239,14 +239,14 @@ def fig_plot(out):
     b.axvline(0, color=MUTED, lw=1)
     b.set_xlabel("A2 (drought windows)")
     b.set_title("(b) by development region", loc="left", color=INK)
-    b.legend(frameon=False, fontsize=8, loc="lower right")
+    fig.legend(*b.get_legend_handles_labels(), frameon=False, fontsize=9, loc="lower center", ncol=3)
     for x in ax:
         x.grid(axis="x", color=GRID)
         for sp in ("top", "right"):
             x.spines[sp].set_visible(False)
     fig.suptitle("EXPLORATORY real Landsat data (development regions; Jensen + offset variant): paired recovery asymmetry",
                  x=0.01, ha="left", color=INK)
-    fig.tight_layout()
+    fig.tight_layout(rect=(0, 0.07, 1, 1))
     fig.savefig(ROOT / "figures" / "revised_h1a_asymmetry.png", dpi=150)
 
 

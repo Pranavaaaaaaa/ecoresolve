@@ -1,0 +1,66 @@
+{
+  "artefact": "tierA_benchmark_v2_outcomes",
+  "created_utc": "2026-12-18T20:48:42+00:00",
+  "sources": [
+    {
+      "name": "pilot + expansion Landsat caches",
+      "path": "data/intermediate/benchmark"
+    },
+    {
+      "name": "regional episodes",
+      "path": "data/processed/expansion/regional_episodes_by_product.csv"
+    },
+    {
+      "name": "calibration-only NDMI/NDVI offsets",
+      "path": "data/processed/harmonization_v2/local_fits_calibration_only.json"
+    }
+  ],
+  "parameters": {
+    "cfg": {
+      "impact_thr": -1.0,
+      "rec_thr": -0.5,
+      "persistence": 2,
+      "max_gap": 3,
+      "impact_persistence": 2,
+      "ref_years": 8,
+      "min_spread": 0.02
+    },
+    "variants": [
+      "jensen_offset",
+      "jensen",
+      "raw",
+      "etm_only",
+      "oli_only",
+      "etm_only_matched",
+      "oli_only_matched"
+    ],
+    "draws": 100,
+    "thin": 2,
+    "lock_end": "2023-05-01"
+  },
+  "outputs": [
+    {
+      "path": "data/processed/benchmark_v2/outcomes_v2_primary.parquet",
+      "sha256": "77d3ed93d89fecc6d75601e3399bf124b85c951ee9d26fca09633b33db14a6aa"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows 11",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": "EXPLORATORY. Spectral recovery only. Retrospective smoothing labels (M2/M3) are not forecast features."
+}

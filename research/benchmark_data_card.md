@@ -1,4 +1,54 @@
-# Data card: ECORESOLVE Tier-A pilot recovery benchmark (Kolar + Chikkaballapura), v0.1-pilot
+# Data card: ECORESOLVE Tier-A recovery benchmark: v0.1-pilot (Phase 2) and v0.2-expansion (Phase 2B)
+
+## v0.2-expansion (Phase 2B, 2026-12-19): development regions only
+- **Status:** exploratory, development regions only. It is **not** a validation set.
+  - LOCKED and never extracted: Northern Dry, Raichur, Davanagere, the Western Ghats, and all outcomes from 2023-06.
+- **Blocks:** the 12 pilot blocks plus 19 expansion blocks (X00–X18), 31 in total, each 64 × 64 px and thinned 2×.
+  - Expansion allocation by region × design stratum:
+    - Central Dry: tree 4, scrub 2, mixed 2;
+    - North-Eastern Dry: tree 3, scrub 4, mixed 2;
+    - Eastern Dry: mixed 2.
+  - Seed 20261218; ≥ 8 km separation.
+  - Approximate inclusion probabilities are in `data/processed/benchmark_v2/expansion_blocks.csv`
+    (`incl_prob_approx`).
+  - Yadgir has no eligible block.
+- **Scenes (expansion):** 15,909 block-scene reads (4,640 unique scenes), 13,600 with clear pixels, 17 read errors.
+  See `data/processed/benchmark_v2/expansion_scene_inventory.csv` (one row per block-scene
+  read, with clear-pixel counts and errors).
+- **Windows** (`reports/benchmark_v2/analysed_windows.csv`):
+  - Eastern Dry: 5 drought + 6 placebo;
+  - Central Dry: 9 + 8;
+  - North-Eastern Dry: 8 + 6.
+  - Analysis set: windows with ≥ 12 months of follow-up.
+- **Variants:**
+  - jensen_offset (primary), jensen, raw;
+  - etm_only, oli_only;
+  - etm_only_matched, oli_only_matched (sampling-matched, 2016+).
+- **Methods:**
+  - M0 and M1 on all variants;
+  - M2 and M3 (100 FFBS draws, retrospective labels only) on every variant except raw.
+- **Primary table:** `data/processed/benchmark_v2/outcomes_v2_primary.parquet` (git-ignored, regenerable).
+  - All variants: `data/intermediate/revised_h1a_outcomes.parquet` (4.44 M rows).
+  - One row per pixel × window × variant × method, with:
+    - interval bounds (D_lo, D_hi);
+    - lag classes and posterior probabilities for k = 1, 2, 3;
+    - p_impact, p_recovered, P_relapse;
+    - the stratum, the GLCLUC conversion flag and dry-season NDVI.
+- **Denominators** (drought windows):
+  - P0 144,600 woody pixel-windows with baseline;
+  - P1 44,750 with both indices impacted;
+  - P2 40,061 with both recovered;
+  - 26% of P1 have some right-censoring.
+  - Placebo: P0 115,250, P1 11,301. See `reports/benchmark_v2/denominators_by_window.csv`.
+- **Strata:** observable strata per `research/vegetation_strata_audit.md`. Natural vs planted is not labelled.
+- **Additional biases in v0.2:**
+  - tree-stratified block selection, so shares describe the sample, not the districts;
+  - state-space methods drop windows without 12 reference observations (pre-2000, ETM+-only matched);
+  - the North-Eastern Dry tree pool is small (72 blocks).
+
+---
+
+# v0.1-pilot (Phase 2), retained unchanged below
 
 **Status: EXPLORATORY PILOT.** It is not a final benchmark and is not for confirmatory inference.
 Recovery here is **spectral** recovery (NDVI, NDMI), never ecological recovery.
