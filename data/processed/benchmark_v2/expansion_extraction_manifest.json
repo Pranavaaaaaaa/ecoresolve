@@ -1,0 +1,68 @@
+{
+  "artefact": "tierA_expansion_extraction",
+  "created_utc": "2026-12-18T19:00:29+00:00",
+  "sources": [
+    {
+      "name": "Landsat C2 L2 (Planetary Computer landsat-c2-l2)",
+      "native_resolution": "30 m",
+      "licence": "USGS public domain",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "GLAD GLCLUC 2000-2020 v2",
+      "url": "https://storage.googleapis.com/earthenginepartners-hansen/GLCLU2000-2020/v2/{y}/20N_070E.tif",
+      "licence": "CC BY 4.0"
+    }
+  ],
+  "parameters": {
+    "alloc": {
+      "dev_central_dry": {
+        "tree": 4,
+        "scrub": 2,
+        "mixed": 2
+      },
+      "dev_ne_dry": {
+        "tree": 3,
+        "scrub": 4,
+        "mixed": 2
+      },
+      "dev_eastern_dry": {
+        "mixed": 2
+      }
+    },
+    "seed": 20261218,
+    "min_sep_m": 8000,
+    "dates": "1994-01-01/2023-05-31",
+    "block_px": 64,
+    "screening": "GLCLUC 2000, 240 m systematic lattice"
+  },
+  "outputs": [
+    {
+      "path": "data/processed/benchmark_v2/expansion_blocks.csv",
+      "sha256": "ebad3c5a926d08d225b5ffdd0e8eb9fdc38bcf5e6e21c55ec55309be36fcea75"
+    },
+    {
+      "path": "data/processed/benchmark_v2/expansion_scene_inventory.csv",
+      "sha256": "3396b6bfe0908f64dc5fd72365514bb35cfe62c867f09fa4a9c6e761bc622856"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows 11",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": "Locked: no data from 2023-06 onward; no blocks in held-out or external regions."
+}

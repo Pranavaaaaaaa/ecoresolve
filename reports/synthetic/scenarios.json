@@ -1,0 +1,289 @@
+[
+ {
+  "name": "base",
+  "depth": 2.5,
+  "tg_range": [
+   1,
+   10
+  ],
+  "proc_sd": 0.6,
+  "proc_phi": 0.7,
+  "noise_sd": [
+   0.55,
+   0.53
+  ],
+  "noise_ar": 0.0,
+  "noise_rho_gm": 0.0,
+  "ndmi_bias": 0.0,
+  "bias_from_rel": 0,
+  "thin": 1.0,
+  "repeat_dip": false,
+  "short_reversal": false,
+  "extra": {}
+ },
+ {
+  "name": "shallow_depth1.5",
+  "depth": 1.5,
+  "tg_range": [
+   1,
+   10
+  ],
+  "proc_sd": 0.6,
+  "proc_phi": 0.7,
+  "noise_sd": [
+   0.55,
+   0.53
+  ],
+  "noise_ar": 0.0,
+  "noise_rho_gm": 0.0,
+  "ndmi_bias": 0.0,
+  "bias_from_rel": 0,
+  "thin": 1.0,
+  "repeat_dip": false,
+  "short_reversal": false,
+  "extra": {}
+ },
+ {
+  "name": "deep_depth3.5",
+  "depth": 3.5,
+  "tg_range": [
+   1,
+   10
+  ],
+  "proc_sd": 0.6,
+  "proc_phi": 0.7,
+  "noise_sd": [
+   0.55,
+   0.53
+  ],
+  "noise_ar": 0.0,
+  "noise_rho_gm": 0.0,
+  "ndmi_bias": 0.0,
+  "bias_from_rel": 0,
+  "thin": 1.0,
+  "repeat_dip": false,
+  "short_reversal": false,
+  "extra": {}
+ },
+ {
+  "name": "slow_recovery",
+  "depth": 2.5,
+  "tg_range": [
+   6,
+   14
+  ],
+  "proc_sd": 0.6,
+  "proc_phi": 0.7,
+  "noise_sd": [
+   0.55,
+   0.53
+  ],
+  "noise_ar": 0.0,
+  "noise_rho_gm": 0.0,
+  "ndmi_bias": 0.0,
+  "bias_from_rel": 0,
+  "thin": 1.0,
+  "repeat_dip": false,
+  "short_reversal": false,
+  "extra": {}
+ },
+ {
+  "name": "noise_ar0.5",
+  "depth": 2.5,
+  "tg_range": [
+   1,
+   10
+  ],
+  "proc_sd": 0.6,
+  "proc_phi": 0.7,
+  "noise_sd": [
+   0.55,
+   0.53
+  ],
+  "noise_ar": 0.5,
+  "noise_rho_gm": 0.0,
+  "ndmi_bias": 0.0,
+  "bias_from_rel": 0,
+  "thin": 1.0,
+  "repeat_dip": false,
+  "short_reversal": false,
+  "extra": {}
+ },
+ {
+  "name": "noise_corr_gm0.5",
+  "depth": 2.5,
+  "tg_range": [
+   1,
+   10
+  ],
+  "proc_sd": 0.6,
+  "proc_phi": 0.7,
+  "noise_sd": [
+   0.55,
+   0.53
+  ],
+  "noise_ar": 0.0,
+  "noise_rho_gm": 0.5,
+  "ndmi_bias": 0.0,
+  "bias_from_rel": 0,
+  "thin": 1.0,
+  "repeat_dip": false,
+  "short_reversal": false,
+  "extra": {}
+ },
+ {
+  "name": "ndmi_sensor_bias-0.4",
+  "depth": 2.5,
+  "tg_range": [
+   1,
+   10
+  ],
+  "proc_sd": 0.6,
+  "proc_phi": 0.7,
+  "noise_sd": [
+   0.55,
+   0.53
+  ],
+  "noise_ar": 0.0,
+  "noise_rho_gm": 0.0,
+  "ndmi_bias": -0.4,
+  "bias_from_rel": 0,
+  "thin": 1.0,
+  "repeat_dip": false,
+  "short_reversal": false,
+  "extra": {}
+ },
+ {
+  "name": "half_observations",
+  "depth": 2.5,
+  "tg_range": [
+   1,
+   10
+  ],
+  "proc_sd": 0.6,
+  "proc_phi": 0.7,
+  "noise_sd": [
+   0.55,
+   0.53
+  ],
+  "noise_ar": 0.0,
+  "noise_rho_gm": 0.0,
+  "ndmi_bias": 0.0,
+  "bias_from_rel": 0,
+  "thin": 0.5,
+  "repeat_dip": false,
+  "short_reversal": false,
+  "extra": {}
+ },
+ {
+  "name": "noise_high0.8",
+  "depth": 2.5,
+  "tg_range": [
+   1,
+   10
+  ],
+  "proc_sd": 0.6,
+  "proc_phi": 0.7,
+  "noise_sd": [
+   0.8,
+   0.8
+  ],
+  "noise_ar": 0.0,
+  "noise_rho_gm": 0.0,
+  "ndmi_bias": 0.0,
+  "bias_from_rel": 0,
+  "thin": 1.0,
+  "repeat_dip": false,
+  "short_reversal": false,
+  "extra": {}
+ },
+ {
+  "name": "noise_low0.3",
+  "depth": 2.5,
+  "tg_range": [
+   1,
+   10
+  ],
+  "proc_sd": 0.6,
+  "proc_phi": 0.7,
+  "noise_sd": [
+   0.3,
+   0.3
+  ],
+  "noise_ar": 0.0,
+  "noise_rho_gm": 0.0,
+  "ndmi_bias": 0.0,
+  "bias_from_rel": 0,
+  "thin": 1.0,
+  "repeat_dip": false,
+  "short_reversal": false,
+  "extra": {}
+ },
+ {
+  "name": "repeated_disturbance",
+  "depth": 2.5,
+  "tg_range": [
+   1,
+   10
+  ],
+  "proc_sd": 0.6,
+  "proc_phi": 0.7,
+  "noise_sd": [
+   0.55,
+   0.53
+  ],
+  "noise_ar": 0.0,
+  "noise_rho_gm": 0.0,
+  "ndmi_bias": 0.0,
+  "bias_from_rel": 0,
+  "thin": 1.0,
+  "repeat_dip": true,
+  "short_reversal": false,
+  "extra": {}
+ },
+ {
+  "name": "short_reversal",
+  "depth": 2.5,
+  "tg_range": [
+   1,
+   10
+  ],
+  "proc_sd": 0.6,
+  "proc_phi": 0.7,
+  "noise_sd": [
+   0.55,
+   0.53
+  ],
+  "noise_ar": 0.0,
+  "noise_rho_gm": 0.0,
+  "ndmi_bias": 0.0,
+  "bias_from_rel": 0,
+  "thin": 1.0,
+  "repeat_dip": false,
+  "short_reversal": true,
+  "extra": {}
+ },
+ {
+  "name": "realistic_phi0.35_procrho0.9",
+  "depth": 2.5,
+  "tg_range": [
+   1,
+   10
+  ],
+  "proc_sd": 0.63,
+  "proc_phi": 0.35,
+  "proc_rho_gm": 0.9,
+  "noise_sd": [
+   0.77,
+   0.6
+  ],
+  "noise_ar": 0.0,
+  "noise_rho_gm": 0.0,
+  "ndmi_bias": 0.0,
+  "bias_from_rel": 0,
+  "thin": 1.0,
+  "repeat_dip": false,
+  "short_reversal": false,
+  "extra": {}
+ }
+]

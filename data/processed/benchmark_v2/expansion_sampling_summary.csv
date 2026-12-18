@@ -1,0 +1,8 @@
+region,stratum,frame_blocks,eligible,allocated,drawn
+dev_central_dry,tree,4675,551,4,4
+dev_central_dry,scrub,4675,219,2,2
+dev_central_dry,mixed,4675,2003,2,2
+dev_ne_dry,tree,7412,72,3,3
+dev_ne_dry,scrub,7412,966,4,4
+dev_ne_dry,mixed,7412,2024,2,2
+dev_eastern_dry,mixed,2000,1146,2,2

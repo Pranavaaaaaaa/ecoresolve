@@ -72,3 +72,56 @@ a SYNTHETIC experiment at the empirical noise level are reported alongside.
 
 **D-016 · 2026-12-17 · Placebo windows: Oct–Mar with regional dry fraction ≤ 0.15 over Oct–Sep, ≥ 12 months after the previous episode, ≥ 12 months of follow-up.**
 Only P202010 has usable baselines (the 1999 and 2000 windows lack 8-year Landsat baselines).
+
+## Phase 2B (strategist review "REVISE AND PROCEED" + global scope amendment, 2026-12-18)
+
+**D-017 · 2026-12-18 · Region roles, temporal lock and event-reporting sets (fixed before any non-pilot vegetation outcome was inspected).**
+- Development regions:
+  - Eastern Dry (Kolar, Chikkaballapura);
+  - Central Dry (Tumakuru, Chitradurga), reassigned from final test by the strategist;
+  - North-Eastern Dry (Ballari, Koppal, Kalaburagi, Yadgir).
+- Later expansion: Southern Dry (Mysuru, Chamarajanagar).
+- LOCKED final test: Northern Dry (Vijayapura, Bagalkot, Gadag), Raichur, Davanagere.
+- LOCKED external transfer: the Western Ghats.
+- Lock: every Landsat outcome from 2023-06 onward, in all regions. New extractions end 2023-05-31.
+- Rainfall-event reporting sets: consensus (CHIRPS and IMD), CHIRPS-defined (the analysis frame), CHIRPS-only
+  (sensitivity).
+- The 1951–2000 IMD reference remains origin-safe for every origin ≥ 2001-01. The single earlier development origin
+  (Central Dry E200005, origin 2000-10) is excluded from strict forecast evaluation. IMD 1901–1950 is the sensitivity
+  and fallback reference.
+- See `configs/expansion_regions.json` and `research/regional_event_independence_audit.md`.
+
+**D-018 · 2026-12-18 · NDMI/NDVI harmonisation: Jensen 2026 + calibration-only constant offset (NDMI −0.0105, NDVI +0.0040 on TM/ETM+) is the Phase-2B primary variant.**
+- Rule stated before any recovery outcome was computed: minimise the maximum |pair-mean bias| over the temporal,
+  geographic and geographic+temporal validation sets; ties go to the simpler correction.
+- Jensen, raw, ETM+-only, OLI-only and sampling-matched single-sensor variants are always reported alongside.
+- Directional NDMI-vs-NDVI claims for episodes that span sensors require single-sensor confirmation.
+- See `research/ndmi_harmonization_validation.md`.
+
+**D-019 · 2026-12-18 · Expansion sample: 19 blocks (X00–X18) stratified by GLCLUC 2000 within regions.**
+- Allocation: Central Dry tree 4 / scrub 2 / mixed 2; North-Eastern Dry tree 3 / scrub 4 / mixed 2; Eastern Dry
+  mixed 2.
+- Seed 20261218; ≥ 8 km separation including pilot blocks; approximate inclusion probabilities recorded.
+- See `research/geographical_expansion_plan.md`.
+
+**D-020 · 2026-12-18 · Measurement models: a small fixed candidate set M0 (threshold, baseline), M1 (median-3 smoothing), M2 (univariate AR(1) state-space), M3 (bivariate with correlated errors).**
+- Fitting: ML on each block × episode reference window.
+- Labels: 100 FFBS posterior draws, retrospective only.
+- Pixel classes: definite at P ≥ 0.9, ruled out at P ≤ 0.1.
+- Primary estimands are population-level: posterior-mean prevalence π⁺_k, π⁻_k and asymmetry A_k. Per-pixel lag
+  classes are secondary.
+- The Kalman filter (not the smoother) is the only state estimate allowed as a forecast feature.
+- See `research/measurement_model_methodology.md`.
+
+**D-021 · 2026-12-18 · Placebo protocol (relaxed, pre-specified) and persistent relapse rule.**
+- Placebo: season-matched, median-duration windows with regional dry fraction ≤ 0.25, isolated from real episodes,
+  ≥ 12 months of follow-up; all qualifying windows used.
+- Relapse: ≥ 2 consecutive valid observations ≤ −1 after recovery (gap ≤ 3). The original single-observation flag is
+  kept for comparison.
+- See `research/placebo_protocol.md`.
+
+**D-022 · 2026-12-18 · Global scope: design only.**
+- RESOLVE-2017 biome × realm stratified frame of 1° cells; 2 candidate cells per stratum (≥ 10 frame cells),
+  seed 20261218.
+- Screened for rainfall-defined episodes, woody cover and Landsat density using metadata and coarse products only.
+- No 30 m extraction outside Karnataka until the strategist approves `research/global_benchmark_design.md`.

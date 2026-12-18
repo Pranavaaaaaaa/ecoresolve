@@ -46,7 +46,7 @@ def fetch(year: int) -> Path:
     raise RuntimeError(f"IMD download failed for {year}")
 
 
-def monthly(path: Path, year: int):
+def monthly(path: Path, year: int, BBOX=BBOX):
     with netcdf_file(path, "r", mmap=False) as nc:
         names = {k.lower(): k for k in nc.variables}
         lat = np.array(nc.variables[names.get("lat", names.get("latitude"))][:], float)
@@ -71,22 +71,25 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--start", type=int, default=1951)
     ap.add_argument("--end", type=int, default=2024)
+    ap.add_argument("--bbox", default=",".join(map(str, BBOX)), help="lon_min,lat_min,lon_max,lat_max")
+    ap.add_argument("--out", default="imd_rf25_monthly_bbox.npz", help="file name under data/intermediate")
     a = ap.parse_args()
+    bbox = tuple(float(v) for v in a.bbox.split(","))
     RAW.mkdir(parents=True, exist_ok=True)
     stacks, lat, lon = [], None, None
     for y in range(a.start, a.end + 1):
-        m, lat, lon = monthly(fetch(y), y)
+        m, lat, lon = monthly(fetch(y), y, bbox)
         stacks.append(m)
         print(y, m.shape, float(np.nanmean(m.sum(axis=0))), flush=True)
     stack = np.concatenate(stacks)
-    out = ROOT / "data" / "intermediate" / "imd_rf25_monthly_bbox.npz"
+    out = ROOT / "data" / "intermediate" / a.out
     out.parent.mkdir(parents=True, exist_ok=True)
     np.savez_compressed(out, stack=stack, lat=lat, lon=lon, start=f"{a.start}-01-01")
-    write_manifest(ROOT / "reports" / "spi" / "imd_rainfall_manifest.json", artefact="imd_rf25_monthly",
+    write_manifest(ROOT / "reports" / "spi" / a.out.replace(".npz", "_manifest.json"), artefact="imd_rf25_monthly",
                    sources=[{"name": "IMD 0.25 deg gridded daily rainfall (Pai et al. 2014)", "url": URL,
-                             "native_resolution": "0.25 deg, daily", "licence": "IMD data policy (research use; not redistributed)",
+                             "native_resolution": "0.25 deg, daily", "licence": "No explicit licence published; cite Pai et al. 2014; site disclaimer: not to be reproduced without prior permission. Raw data NOT redistributed.",
                              "access_date": str(date.today())}],
-                   parameters={"years": [a.start, a.end], "bbox": BBOX},
+                   parameters={"years": [a.start, a.end], "bbox": bbox},
                    outputs=[out], notes="Monthly totals = sum of daily values; months with all-missing cells are NaN.")
     return 0
 

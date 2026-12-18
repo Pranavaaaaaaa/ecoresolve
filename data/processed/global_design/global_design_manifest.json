@@ -1,0 +1,69 @@
+{
+  "artefact": "global_design_screen",
+  "created_utc": "2026-12-18T18:32:03+00:00",
+  "sources": [
+    {
+      "name": "RESOLVE Ecoregions 2017",
+      "doi": "10.1093/biosci/bix014",
+      "licence": "CC BY 4.0",
+      "url": "https://storage.googleapis.com/teow2016/Ecoregions2017.zip",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "CHIRPS v3 monthly (1/8 overview)",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "name": "ESA CCI / C3S land cover 300 m (esa-cci-lc)",
+      "licence": "ESA CCI / C3S terms"
+    },
+    {
+      "name": "Landsat C2 L2 STAC metadata",
+      "licence": "USGS public domain"
+    }
+  ],
+  "parameters": {
+    "seed": 20261218,
+    "per_stratum": 2,
+    "rain_half_width_deg": 1.0,
+    "biomes": {
+      "1": "tropical_rainforest",
+      "2": "tropical_dry_forest",
+      "7": "savanna",
+      "12": "mediterranean",
+      "4": "temperate_forest",
+      "5": "temperate_forest",
+      "6": "boreal"
+    },
+    "min_stratum_cells": 10
+  },
+  "outputs": [
+    {
+      "path": "data/processed/global_design/candidate_cells_screened.csv",
+      "sha256": "07a696092264551b6cd778f4a4f4a647a06c994bfdbc2a294108e8dd6af81390"
+    },
+    {
+      "path": "data/processed/global_design/frame_strata.csv",
+      "sha256": "ed5cb83ac4c570279ea46244284b343321718176b1c0f7f2909050100cc55d0e"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows 11",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": "DESIGN SCREEN ONLY: no vegetation outcomes extracted; candidate cells are proposals awaiting approval."
+}

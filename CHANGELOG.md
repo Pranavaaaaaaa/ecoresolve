@@ -33,3 +33,22 @@
   persistence-based impact was adopted (D-012); a SYNTHETIC experiment shows measurement noise creates spurious "definite" lags.
 - Docs: SPI audit, event independence, land-cover audit, harmonisation report, interval methodology, data card,
   novelty update, revised protocol v0.2, pilot and H1a reports, RESEARCH_HANDOVER.md.
+
+## 2026-12-18 · Phase 2B (geographical expansion, measurement-aware modelling) + global scope amendment
+- Region roles and locks fixed before non-pilot outcomes were inspected (`configs/expansion_regions.json`, D-017).
+  Rainfall screening covers 8 regions and 22 districts: CHIRPS v3, plus IMD 1901–2024 with three reference periods.
+- NDMI harmonisation validation on 85 one-day ETM+/OLI pairs with calibration, temporal, geographic and
+  geographic+temporal splits. Jensen NDMI over-correction replicated; Jensen + calibration offset chosen (D-018).
+- New `recovery/statespace.py`: AR(1) univariate and bivariate Kalman filter, RTS smoother, FFBS, ML fit and
+  warm start; posterior recovery and lag summaries. New `recovery/synthetic.py` (SYNTHETIC truth) and
+  `intervals.persistent_relapse`.
+- SYNTHETIC validation: 12 scenarios × 7 lags × 4 methods.
+  - Fix before reporting: the truth generator hit the −0.5 threshold exactly at the nominal month, so floating
+    point delayed realised recovery by 1 month in about half the pixels.
+  - Metrics were always scored against realised truth; the rerun aligns nominal and realised lags.
+  - Found by the new `tests/test_synthetic.py`.
+- Expansion sample of 19 blocks (D-019). Extraction retried after transient STAC `IncompleteRead` errors; STAC and
+  GDAL HTTP timeouts added after two jobs hung with no timeout.
+- Global design screen: RESOLVE biome × realm frame, 48 candidate 1° cells, coarse and metadata screening only (D-022).
+- Literature: 11 works added to the novelty matrix (49 total); all DOIs checked against Crossref. Ye et al. S-CCD
+  year corrected to 2021.

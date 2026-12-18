@@ -1,0 +1,79 @@
+{
+  "artefact": "vegetation_strata_audit_v2",
+  "created_utc": "2026-12-18T19:02:20+00:00",
+  "sources": [
+    {
+      "name": "GLAD GLCLUC 2000-2020 v2",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "name": "ESA WorldCover 2021 v200",
+      "licence": "CC BY 4.0",
+      "note": "descriptive only"
+    },
+    {
+      "name": "ESA CCI / C3S land cover 300 m (esa-cci-lc)",
+      "licence": "ESA CCI / C3S terms",
+      "native_resolution": "300 m (nearest-resampled to 30 m: NOT fine-scale information)"
+    }
+  ],
+  "parameters": {
+    "thin": 2,
+    "dry_season_months": [
+      2,
+      3,
+      4
+    ],
+    "dry_season_years": "<=2012",
+    "ds_threshold": 0.5
+  },
+  "outputs": [
+    {
+      "path": "data/processed/strata_v2/agreement_summary.csv",
+      "sha256": "cdd36a4618fef31dba570edafa426e16b89a5ccf81c7de8e07c772119cacf7f1"
+    },
+    {
+      "path": "data/processed/strata_v2/crosstab_glcluc2000_cci2000_counts.csv",
+      "sha256": "0d6df904268c9ab0c7d10377d00ad9401a4ee211c35a4a7fff5291fddac39b71"
+    },
+    {
+      "path": "data/processed/strata_v2/crosstab_glcluc2000_cci2000_rowpct.csv",
+      "sha256": "9700b505afd9d39a4a116fb58c89481ff2b54791f67bac8422ca2b5ee34a826f"
+    },
+    {
+      "path": "data/processed/strata_v2/crosstab_glcluc2020_worldcover2021_counts.csv",
+      "sha256": "e92dd763d875ccacccd6dba616683546eb7dcec46c325531b0a84279f1f7c6b6"
+    },
+    {
+      "path": "data/processed/strata_v2/crosstab_glcluc2020_worldcover2021_rowpct.csv",
+      "sha256": "c483eb9cad05f29161e71f5b5715919289672c6588e296b698a92f5b62c4f500"
+    },
+    {
+      "path": "data/processed/strata_v2/dry_season_ndvi_by_glcluc2000.csv",
+      "sha256": "551cb9470f8bffd2e7483744dd639e1470c0de56cb0310e5b55b9273f0225868"
+    },
+    {
+      "path": "data/processed/strata_v2/proposed_strata_counts_by_region.csv",
+      "sha256": "05d6f1aa3575507b26822a3e07a1d1e73c3a99474801d21c98aab0e1e150f299"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows 11",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": "access 2026-12-19"
+}

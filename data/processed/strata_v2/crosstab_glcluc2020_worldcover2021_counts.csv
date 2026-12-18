@@ -1,0 +1,8 @@
+glcluc2020,bare,built,cropland,grassland,shrubland,tree,water
+built,205,385,526,126,246,113,2
+cropland,2,7,4889,51,267,167,0
+other,7,0,24,2,43,2,16
+shortveg_dense,68,55,4863,1028,8014,1254,4
+shortveg_open,603,19,809,430,407,2,3
+tree_short,0,0,0,0,26,11,0
+tree_tall,0,0,102,21,2872,4073,0

@@ -115,3 +115,18 @@ def test_impact_persistence_rejects_single_noisy_low_value():
     a[4] = -1.2  # now two consecutive
     r = recovery_interval(t, a, W, 9, impact_persistence=2)
     assert r.status == "recovered" and r.trough_t == -3 and r.U == -1
+
+
+def test_persistent_relapse_needs_two_consecutive_low_observations():
+    from ecoresolve.recovery.intervals import persistent_relapse
+    t = np.arange(0, 12)
+    single = np.zeros(12)
+    single[7] = -2.0  # one noisy low observation after recovery at 3
+    double = single.copy()
+    double[8] = -1.5
+    assert not persistent_relapse(t, single, 3, 11)
+    assert persistent_relapse(t, double, 3, 11)
+    assert not persistent_relapse(t, double, np.inf, 11)
+    gap = np.full(12, np.nan)
+    gap[[5, 10]] = -2.0  # two low values 5 months apart: gap > 3, not a run
+    assert not persistent_relapse(t, gap, 3, 11)

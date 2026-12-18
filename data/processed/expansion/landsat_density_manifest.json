@@ -1,0 +1,41 @@
+{
+  "artefact": "regional_feasibility_landsat_density",
+  "created_utc": "2026-12-18T18:11:10+00:00",
+  "sources": [
+    {
+      "name": "Landsat C2 L2 STAC metadata (Planetary Computer)",
+      "access_date": "2026-12-18"
+    }
+  ],
+  "parameters": {
+    "points_per_district": 12,
+    "seed": 20261218,
+    "slc_off_factor": 0.78,
+    "period": "2000-01-01/2023-05-31"
+  },
+  "outputs": [
+    {
+      "path": "data/processed/expansion/landsat_point_inventory.parquet",
+      "sha256": "ec95dd3272e2d2a84e007c2faaf7bdb816313127393d28d19b57d5c5c1e3176c"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows 11",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": "Scene metadata only (cloud-weighted expected clear observations); no pixels read."
+}

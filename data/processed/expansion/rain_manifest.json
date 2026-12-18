@@ -1,0 +1,71 @@
+{
+  "artefact": "regional_feasibility_rain",
+  "created_utc": "2026-12-18T17:37:28+00:00",
+  "sources": [
+    {
+      "name": "CHIRPS v3.0 monthly",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/global/cogs/chirps-v3.0.{y}.{m:02d}.cog",
+      "native_resolution": "0.05 deg (analysed every 2nd cell)",
+      "licence": "CC BY 4.0",
+      "access_date": "2026-12-18"
+    },
+    {
+      "name": "IMD 0.25 deg gridded rainfall (Pai et al. 2014)",
+      "native_resolution": "0.25 deg",
+      "licence": "no explicit licence; cite Pai et al. 2014; raw data not redistributed"
+    }
+  ],
+  "parameters": {
+    "rule": {
+      "scale": 6,
+      "cell_threshold": -1.0,
+      "area_fraction": 0.5,
+      "merge_gap": 2,
+      "min_duration": 2
+    },
+    "window": [
+      "2000-01-01",
+      "2025-12-01"
+    ],
+    "lock": "2023-06-01",
+    "products": [
+      "chirps_ref1981_2010",
+      "imd_ref1901_1950",
+      "imd_ref1951_2000",
+      "imd_ref1981_2010"
+    ]
+  },
+  "outputs": [
+    {
+      "path": "data/processed/expansion/regional_episodes_by_product.csv",
+      "sha256": "419eaf67b55a878093098c5283be52e9dfa23a2bbc216a276602ae7eb47dc5ba"
+    },
+    {
+      "path": "data/processed/expansion/episode_synchronisation.csv",
+      "sha256": "167c8a5c55d70f683d54367bc55610a4ea52d6becf6f460f64f8595202f3e88b"
+    },
+    {
+      "path": "data/processed/expansion/local_event_counts.csv",
+      "sha256": "be40024a0a94db274e9c46a593d1382e532f067d81420bb1c515c94786cd19d7"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows 11",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": "Retrospective drought characterisation (use A)."
+}

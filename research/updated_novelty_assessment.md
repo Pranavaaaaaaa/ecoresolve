@@ -1,4 +1,48 @@
-# Updated novelty assessment (Phase 2, §2 and §11)
+# Updated novelty assessment (Phase 2B update, 2026-12-18)
+
+The Phase-2 version is preserved verbatim in `research/updated_novelty_assessment_phase2.md`; its content follows
+§0 below. `novelty_matrix.csv` now holds **49 works** (11 added in Phase 2B). Access levels are explicit.
+
+## 0. Phase-2B additions (strategist §10) and what they change
+
+| work | DOI | access | what it establishes | consequence for ECORESOLVE |
+|---|---|---|---|---|
+| Smith et al. 2023, *Earth Syst. Dynam.* 14:173, "Reliability of resilience estimation based on multi-instrument time series" | 10.5194/esd-14-173-2023 | abstract (OA PDF not read) | Changing sensors alter noise properties. This biases AR(1)/variance resilience indicators, especially when series are aggregated across instruments | **Direct precedent for our measurement problem.** Merged Landsat series need sensor-aware treatment. The novelty is NOT "multi-sensor series are biased" |
+| Jensen et al. 2026, *Environ. Res. Lett.*, "Cross-sensor differences in Landsat Collection 2 spectral vegetation indices alter environmental inference" | 10.1088/1748-9326/aec6b3 | full text (Table 1) + abstract | Uncorrected ETM+/OLI differences change trends and the inferred climate coupling; polynomial harmonisation | The method source. Our regional validation shows its NDMI construction over-corrects by 0.011–0.015 here (`research/ndmi_harmonization_validation.md`). That finding is a small regional contribution, not a core one |
+| Khalil 2026, *Adv. Stat. Clim. Meteorol. Oceanogr.* 12:111, "Robust doubly censored Weibull modelling of NDVI-based burn-scar persistence in satellite time series" | 10.5194/ascmo-12-111-2026 | abstract | Censoring-aware (doubly censored, Turnbull-checked) lifetime modelling of satellite-index recovery already exists | **Weakens** any claim that "censoring-aware satellite recovery time" is new on its own. Paired indices, drought forcing and the measurement model remain distinct |
+| Wang & Zhang 2026, *Remote Sensing* 18:4118, "Phenological artifacts in satellite-based agricultural drought assessment…" | 10.3390/rs18234118 | abstract | Raw-NDVI recovery metrics are phenology-dominated; recovery anchored to the event minimum is mechanically linked to severity; censoring-aware Weibull half-recovery | Supports our deseasonalised, baseline-anchored design and the warning that recovery metrics can be artefacts |
+| Ye et al. 2021 (online 2020), *RSE* (S-CCD) | 10.1016/j.rse.2020.112167 | abstract | Kalman-filter state-space modelling of dense Landsat series is established (disturbance monitoring) | The state-space machinery is **not** novel. Any contribution lies in the paired, censored recovery estimand and its validation |
+| Puhm et al. 2020, *Remote Sensing* | 10.3390/rs12193135 | abstract | Structural time series + Kalman filter for forest change (Sentinel-2) | As above |
+| Zhao et al. 2019, *RSE* (BEAST) | 10.1016/j.rse.2019.04.034 | metadata only | Bayesian change-point / trend uncertainty | Related uncertainty machinery |
+| Blaschke et al. 2024, *Earth's Future* | 10.1029/2023EF004040 | abstract | Resilience inferred from a single-sensor record to avoid multi-sensor artefacts | Precedent for our single-sensor restriction of directional claims |
+| Feng et al. 2026, *Commun. Earth Environ.*; Chai et al. 2025, *Nat. Commun.* | 10.1038/s43247-026-03927-9; 10.1038/s41467-025-67173-x | abstract | Global, coarse drought-recovery durations (compound extremes; flash droughts) | Global recovery-time statistics exist at coarse resolution. A global 30 m benchmark would have to justify itself by measurement-aware paired estimands |
+| Vidya & Jeganathan 2024, *MAUSAM* 75(2) | 10.54302/mausam.v75i2.6323 | full text (PDF read: Table 1, methods) | ACZ-wise SPI drought hazard for Karnataka from IMD gridded data | Source of the district ACZ table; context, not a competitor |
+
+**Search for related measurement-error-aware / paired recovery-time work.**
+- Coverage: OpenAlex, abstracts, 2014+. Queries combined: "state space" / "Kalman" / "measurement error" /
+  "observation error", with "recovery" / "drought" / "Landsat" / "NDVI" / "NDMI" / "paired" / "bivariate" /
+  "interval censored".
+- Found: state-space disturbance monitoring (Ye 2021, Puhm 2020), multi-sensor resilience bias (Smith, Blaschke), censored
+  single-index recovery (Khalil, Wang & Zhang) and coarse global recovery times (Feng, Chai, Schwalm).
+- **No work was found that estimates paired (greenness vs moisture-index) recovery-time differences with an
+  explicit measurement model, interval censoring, and placebo/sensor controls.**
+  This is an absence in an abstract-level OpenAlex search, not a proof of novelty. Scopus/WoS/IEEE remain
+  unsearched (B-4).
+
+**Revised position.**
+- Every building block exists separately: discordance (Kahveci, Dou, Anwer, Valappil), state-space Landsat models
+  (Ye 2021, Puhm 2020), sensor-bias awareness (Smith, Jensen, Blaschke) and censored recovery-time models (Khalil, Wang & Zhang).
+- The remaining candidate contribution is their **combination into an identifiability-aware estimand**: population-level
+  paired recovery asymmetry with propagated measurement, sensor and censoring uncertainty, and placebo-calibrated
+  false-positive rates.
+- Our own synthetic results narrow the claim further. Per-pixel lags are not identifiable at Landsat noise and gap
+  levels (`reports/synthetic_recovery_validation.md`), so a "pixel-level recovery-lag forecasting" contribution
+  is not supportable.
+- The novelty claim stays **provisional and narrower** than in Phase 2.
+
+---
+
+# Phase-2 assessment (2026-12-17, unchanged below)
 
 Date: 2026-12-17. Builds on `research/literature_review.md`, `research_gap.md` and `novelty_matrix.csv` (now 38
 works). Access levels are explicit; nothing below relies on a full text that was not read.

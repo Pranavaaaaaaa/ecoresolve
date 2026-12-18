@@ -48,6 +48,19 @@ landscapes of Karnataka, India. The full original brief is in `docs/master_promp
 - Recovery times are intervals [L, U] (U = inf if censored). Lags are reported as identification bounds with
   denominators (P0–P3), alongside the SYNTHETIC noise-only false-positive rate and the moisture-vs-greenness asymmetry.
 - Phase boundary: no predictive modelling, fusion, optimisation, digital twin or app until the strategist authorises it.
+
+## Phase-2B rules (strategist review 2026-12-18; DECISIONS D-017…D-022)
+- Region roles are in `configs/expansion_regions.json`.
+  - Development: Eastern Dry, Central Dry (Tumakuru/Chitradurga), North-Eastern Dry.
+  - LOCKED: Northern Dry, Raichur, Davanagere (final test) and the Western Ghats (external transfer).
+  - Never call development-region results "validation".
+- Temporal lock: no Landsat outcome from 2023-06 onward in any region.
+- Primary data variant: Jensen + calibration offset. Directional NDMI-vs-NDVI claims need single-sensor
+  (ETM+-only / OLI-only, sampling-matched) confirmation.
+- Primary estimands are population-level (posterior prevalence and asymmetry). Per-pixel lags at < 4 months are not
+  identifiable (SYNTHETIC validation).
+- Global scope: Karnataka is the development region. No 30 m extraction elsewhere until
+  `research/global_benchmark_design.md` is approved.
 - Never push to a remote. Never use the gcloud credentials on this machine.
 
 ## Engineering conventions

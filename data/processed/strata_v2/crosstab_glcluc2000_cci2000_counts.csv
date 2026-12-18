@@ -1,0 +1,8 @@
+glcluc2000,cropland_or_mosaic_crop,grassland,mosaic_natural>50%,other,shrubland,sparse,tree
+built,798,22,0,1,0,0,10
+cropland,3811,233,27,5,0,0,123
+other,75,0,0,9,9,0,2
+shortveg_dense,12258,461,440,25,266,16,4016
+shortveg_open,1774,401,0,0,0,34,8
+tree_short,14,3,4,0,0,0,21
+tree_tall,1653,97,354,0,3,0,4771

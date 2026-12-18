@@ -1,0 +1,16 @@
+region,district,2000-12,2013-23
+dev_central_dry,Chitradurga,8.4,27.8
+dev_central_dry,Tumkur,12.1,26.1
+dev_eastern_dry,Chikkaballapura,14.1,32.0
+dev_eastern_dry,Kolar,17.0,34.0
+dev_ne_dry,Bellary,8.6,27.2
+dev_ne_dry,Gulbarga,10.5,26.0
+dev_ne_dry,Koppal,9.5,26.4
+dev_ne_dry,Yadgir,12.6,43.4
+holdout_central_dry_davanagere,Davanagere,6.6,24.0
+holdout_ne_dry_raichur,Raichur,10.3,26.4
+holdout_northern_dry,Bagalkot,11.3,27.4
+holdout_northern_dry,Bijapur,13.6,39.7
+holdout_northern_dry,Gadag,11.1,39.7
+later_southern_dry,Chamarajanagar,8.4,22.0
+later_southern_dry,Mysore,8.5,33.1

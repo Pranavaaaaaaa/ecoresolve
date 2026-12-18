@@ -1,0 +1,9 @@
+,value
+tree_tall -> WorldCover tree,0.5762591963780419
+WorldCover tree -> GLCLUC tree_tall,0.724475275702597
+shortveg_open -> WorldCover shrubland,0.17905851297844258
+WorldCover shrubland -> GLCLUC shortveg_open,0.03427368421052632
+tree_tall(2000) -> CCI tree(2000),0.6936609479499855
+shortveg_dense(2000) -> CCI cropland/mosaic(2000),0.7263470998741562
+dsg share @0.45/0.50/0.55 of woody,0.052/0.030/0.012
+pixels,31744

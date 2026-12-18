@@ -1,0 +1,31 @@
+{
+  "_doc": "Phase-2B geographical roles, fixed BEFORE any vegetation outcome outside the pilot was inspected (DECISIONS D-017). Names follow geoBoundaries IND ADM2 spellings. Agro-climatic zone (ACZ) by district follows Table 1 of Vidya & Jeganathan 2024 (MAUSAM 75(2), doi:10.54302/mausam.v75i2.6323; source given there: Karnataka Agriculture Department). Official zones are taluk-based: UAS Bangalore lists taluks only for zones 4-7, and Tumakuru taluks fall in three zones (4 Central Dry, 5 Eastern Dry, 6 Southern Dry). District-level ACZ labels are therefore approximate; no official GIS boundary was found.",
+  "acz_by_district": {
+    "Bidar": "North Eastern Transition",
+    "Gulbarga": "North Eastern Dry", "Raichur": "North Eastern Dry", "Bellary": "North Eastern Dry", "Yadgir": "North Eastern Dry", "Koppal": "North Eastern Dry",
+    "Bijapur": "Northern Dry", "Gadag": "Northern Dry", "Bagalkot": "Northern Dry",
+    "Tumkur": "Central Dry (taluks also in Eastern Dry and Southern Dry)", "Chitradurga": "Central Dry", "Davanagere": "Central Dry",
+    "Bangalore Rural": "Eastern Dry", "Bangalore": "Eastern Dry", "Kolar": "Eastern Dry", "Ramanagara": "Eastern Dry", "Chikkaballapura": "Eastern Dry",
+    "Mysore": "Southern Dry", "Kodagu": "Southern Dry (per MAUSAM table; hilly in practice)", "Chamarajanagar": "Southern Dry", "Mandya": "Southern Dry",
+    "Hassan": "Southern Transition", "Shimoga": "Southern Transition", "Chikmagalur": "Southern Transition",
+    "Dharwad": "Northern Transition", "Belgaum": "Northern Transition", "Haveri": "Northern Transition",
+    "Uttara Kannada": "Hill", "Dakshina Kannada": "Coastal", "Udupi": "Coastal"
+  },
+  "tumkur_taluk_zones_uasb": {
+    "Central Dry": ["Madhugiri", "Pavagada", "Chiknayakanhalli", "Sira"],
+    "Eastern Dry": ["Gubbi", "Tumkur", "Koratagere"],
+    "Southern Dry": ["Turuvekere", "Kunigal", "Tiptur"]
+  },
+  "regions": {
+    "dev_eastern_dry":   {"districts": ["Kolar", "Chikkaballapura"], "role": "development (pilot; outcomes already inspected)"},
+    "dev_central_dry":   {"districts": ["Tumkur", "Chitradurga"], "role": "development (reassigned from holdout by strategist 2026-12-18)"},
+    "dev_ne_dry":        {"districts": ["Bellary", "Koppal", "Gulbarga", "Yadgir"], "role": "development (new)"},
+    "later_southern_dry": {"districts": ["Mysore", "Chamarajanagar"], "role": "subsequent expansion; rainfall screening only"},
+    "holdout_northern_dry": {"districts": ["Bijapur", "Bagalkot", "Gadag"], "role": "LOCKED final test (zone transfer); rainfall/land-cover screening only, no Landsat outcomes"},
+    "holdout_ne_dry_raichur": {"districts": ["Raichur"], "role": "LOCKED final test (within-zone spatial transfer); rainfall/land-cover screening only"},
+    "holdout_central_dry_davanagere": {"districts": ["Davanagere"], "role": "LOCKED final test (within-zone spatial transfer); rainfall/land-cover screening only"},
+    "external_western_ghats": {"districts": ["Kodagu", "Chikmagalur", "Shimoga", "Uttara Kannada"], "role": "LOCKED external ecological transfer; no screening beyond rainfall"}
+  },
+  "temporal_lock": {"locked_from": "2023-06-01", "_doc": "All Landsat outcomes from 2023-06 onward are locked in every region (2023-24 drought; the 2023 episode can begin earlier outside the pilot region than its Nov-2023 pilot onset). New extractions end 2023-05-31; the pilot extraction (to 2023-10) is retained unchanged and E202311 stays reserved."},
+  "spatial_buffer_km": 10
+}

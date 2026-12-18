@@ -167,3 +167,19 @@ def prevalence_bounds(classes, denominator: int | None = None) -> dict:
     open_ = len(c) - definite - ruled
     return {"n": n, "definite": definite, "ruled_out": ruled, "open": open_,
             "lower": definite / n, "upper": (definite + open_ + (n - len(c))) / n}
+
+
+def persistent_relapse(t, anom, recovered_at: float, follow_end: int, relapse_thr: float = -1.0,
+                       persistence: int = 2, max_gap: int = 3) -> bool:
+    """Phase-2B relapse rule (replaces the single-observation flag, which the pilot showed to be noise-dominated):
+    after the confirmed recovery month ``recovered_at`` (the interval's U), a run of >= ``persistence``
+    consecutive valid observations with anomaly <= ``relapse_thr`` (gaps <= ``max_gap`` months) within follow-up."""
+    if not np.isfinite(recovered_at):
+        return False
+    t = np.asarray(t, float)
+    a = np.asarray(anom, float)
+    keep = np.isfinite(a) & (t > recovered_at) & (t <= follow_end)
+    t, a = t[keep], a[keep]
+    if len(t) < persistence:
+        return False
+    return bool(_run_members(t, a <= relapse_thr, persistence, max_gap).any())

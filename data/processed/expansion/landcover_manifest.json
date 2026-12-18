@@ -1,0 +1,41 @@
+{
+  "artefact": "regional_feasibility_landcover",
+  "created_utc": "2026-12-18T17:17:26+00:00",
+  "sources": [
+    {
+      "name": "GLAD GLCLUC 2000-2020 v2",
+      "url": "https://storage.googleapis.com/earthenginepartners-hansen/GLCLU2000-2020/v2/{y}/20N_070E.tif",
+      "native_resolution": "30 m",
+      "licence": "CC BY 4.0",
+      "access_date": "2026-12-18"
+    }
+  ],
+  "parameters": {
+    "systematic_sample_step_px": 8
+  },
+  "outputs": [
+    {
+      "path": "data/processed/expansion/glcluc_strata_by_district_karnataka.csv",
+      "sha256": "a5a3d69eaf420016b6d534fa0c75ac5c0e88ab5228c4f7f0c204c0ebcb1c4a7b"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows 11",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": ""
+}

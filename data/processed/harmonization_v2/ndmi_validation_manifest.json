@@ -1,0 +1,59 @@
+{
+  "artefact": "ndmi_harmonization_validation",
+  "created_utc": "2026-12-18T17:17:53+00:00",
+  "sources": [
+    {
+      "name": "Landsat C2 L2 via Planetary Computer",
+      "identifier": "landsat-c2-l2",
+      "access_date": "2026-12-18"
+    },
+    {
+      "name": "Jensen et al. 2026",
+      "doi": "10.1088/1748-9326/aec6b3",
+      "coefficients": {
+        "INDEX_P3": "{'ndvi': (0.0055, 1.2289, -0.3197, 0.0575), 'evi': (0.0174, 1.0812, -0.166, 0.0271), 'msavi': (0.0128, 1.1343, -0.2337, 0.014)}",
+        "BAND_P3": "{'blue': (0.0085, 0.4979, 5.4321, -20.7359), 'green': (0.0105, 0.7583, 1.2129, -2.5844), 'red': (0.0043, 0.8382, 0.7587, -1.5247), 'nir': (0.0142, 1.0444, -0.2235, 0.0833), 'swir1': (0.0249, 0.7908, 0.6207, -0.8181), 'swir2': (0.0082, 0.9638, 0.0762, -0.4148)}"
+      }
+    }
+  ],
+  "parameters": {
+    "pairs_per_region": 30,
+    "workers": 6,
+    "calibration": "Eastern+Central Dry, odd years",
+    "thinning": 3,
+    "max_px": 400
+  },
+  "outputs": [
+    {
+      "path": "data/processed/harmonization_v2/ndmi_harmonization_candidates.csv",
+      "sha256": "2a3291b579925e237eda06b7411d7184a62bb61355909a223b05d976f2bbef65"
+    },
+    {
+      "path": "data/processed/harmonization_v2/ndmi_residual_by_stratum.csv",
+      "sha256": "38beed3e20523c970aca931b1251068d611de77d11fd78f4426d762a4a561425"
+    },
+    {
+      "path": "data/processed/harmonization_v2/local_fits_calibration_only.json",
+      "sha256": "1780077bb4769681a19cb49c0b02d3903e0a80b30655093c929013ff6a4254fc"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows 11",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": "Pixel-level pair data are cached (git-ignored) in data/intermediate/harmonization_v2."
+}
