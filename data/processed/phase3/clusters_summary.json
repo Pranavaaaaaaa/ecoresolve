@@ -1,0 +1,7 @@
+{
+ "episodes": 133,
+ "clusters_within_realm": 38,
+ "clusters_global_merge": 1,
+ "cross_realm_overlapping_episode_pairs": 804,
+ "note": "climate only (SPI-6 1981-2010, retrospective event definition); no vegetation outcome used"
+}

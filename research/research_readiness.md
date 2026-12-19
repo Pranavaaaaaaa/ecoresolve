@@ -64,3 +64,16 @@ discordance statistics on real data, labelled as pilot.
 | Hindcast skill (6-month joint recovery) | Feasible target; H1 > H0 by the pre-declared rule, but flips at cluster level and mostly reflects weighting | **INCONCLUSIVE** |
 | Independent events | Karnataka 9 clusters (N_eff 1.4); global screen N_eff about 18 of 36 cells | Global design adds independence; Karnataka alone does not |
 | **Readiness for expanded recovery forecasting** | — | **Not yet justified** (RESEARCH_HANDOVER §11) |
+
+
+## Gate after Phase 3 (2026-12-19)
+| Gate | Criterion | Evidence | Verdict |
+|---|---|---|---|
+| G3.1 Locks | No held-out cell, Arnhem Land, Karnataka lock or ≥ 2023-06 outcome read | Lock tests pass; derived files are < 2023-06 | **PASS** |
+| G3.2 Pre-registration | Protocol, sample and fallback committed before labels | `f31b140`, `f44a752`, `ce70ea1`, `959dc72`, `fe4894c` | **PASS** |
+| G3.3 Forecast skill (development) | M4 beats the strongest baseline under the frozen rule | −0.0052 MAE; all four components met | **PASS (small effect)** |
+| G3.4 Robustness beyond the rule | Worst-case labels and single-sensor check | Worst-case range includes 0; OLI-only uninformative | **NOT MET** |
+| G3.5 Paper | Methods manuscript with linked numbers | Draft 1; full texts pending (B-3) | **DRAFT** |
+
+**Recommendation:** do not expand forecasting. The strategist chooses between a single frozen held-out confirmation and
+the monitoring-only fallback.

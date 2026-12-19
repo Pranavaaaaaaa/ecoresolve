@@ -223,3 +223,23 @@ Only P202010 has usable baselines (the 1999 and 2000 windows lack 8-year Landsat
   masks and noise regimes.
 - **Where recorded:** errata appended to `reports/phase2c_trajectory_scorecard.md`; the evidence table was updated in
   place, marked "corrected in Phase 3".
+
+**D-036 · 2026-12-19 · Phase-3 feasibility record and rainfall fallback (before labels).**
+- **Shortfalls and calendars.** Recorded in protocol §8 and in commits `ce70ea1`, `959dc72` and `fe4894c`:
+  - two Mediterranean cells have no tall-tree frame;
+  - boreal uses a growing-season calendar;
+  - harmonised ETM+ NDMI exceeds OLI in the Mediterranean check cell.
+- **Rainfall fallback.** The CHIRPS server was unreachable, so the 7 affected cells use ERA5 (Open-Meteo, 1981–2010
+  SPI reference). The rule was declared and committed before any label. A sensitivity on the frozen source only is
+  added.
+
+**D-037 · 2026-12-19 · Phase-3 hindcast verdict: positive by the frozen rule; small and fragile.**
+- **Frozen rule components:** all four met. M4 − M3 = −0.0052 on midpoint labels; −0.0029 / −0.0072 on lower / upper
+  labels.
+- **Caveats:**
+  - the worst-case label range is −0.0156 to +0.0055;
+  - the OLI-only check is uninformative;
+  - 84% of the skill over the intercept is observation opportunity;
+  - boreal shows no gain.
+- **Recommendation:** no forecasting expansion. Either a single frozen held-out confirmation, with a worst-case-label
+  criterion, or the monitoring-only fallback. The strategist decides (B-16).

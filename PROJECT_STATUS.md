@@ -1,4 +1,34 @@
-# Project status: 2026-12-19 (end of Phase 2C)
+# Project status: 2026-12-19 (end of Phase 3)
+
+**Phase 3 is complete and stopped at the phase boundary** (a single run plus a paper draft). The next step is the
+strategist's review of `RESEARCH_HANDOVER.md` and `reports/phase3_decision_summary.md`.
+
+## Phase 3 in brief
+**Methods paper.** `manuscripts/landsat_recovery_limits.md` (draft 1)
+- Figures and tables come from saved Phase-2C results; the provenance appendix links each number to its source file
+  and commit.
+- Wording corrections are recorded as D-035.
+
+**International development hindcast** of *new joint NDVI+NDMI spectral stress* (`reports/phase3_hindcast_results.md`)
+- **Sample.** 22 development cells in 6 biomes, 88 tall-tree blocks, 1,304 test records, 2014–2022.
+- **Frozen decision: POSITIVE by the pre-declared rule.** M4 MAE 0.146 vs 0.151 for the strongest baseline (M3);
+  gain −0.005, bootstrap 95% −0.008 to −0.002.
+- **The gain is small:**
+  - the worst-case label range includes 0;
+  - the OLI-only check is uninformative (90% of each label unresolved);
+  - 84% of the skill over an intercept comes from observation-opportunity features;
+  - boreal shows no gain.
+- **Robust to deletion:** no single synchronised cluster or cell reverses it.
+
+**Locks.** All 12 held-out cells, Arnhem Land, the Karnataka locks and outcomes from 2023-06 onward are untouched.
+
+**Data notes.**
+- The CHIRPS server became unreachable during extraction. The 7 cells without CHIRPS used a fallback that was
+  pre-declared before any label (ERA5), and a sensitivity analysis is reported.
+- Two Mediterranean cells had no tall-tree frame; this is recorded, with no substitution.
+
+---
+# Previous status: end of Phase 2C (kept for reference)
 
 **Phase 2C is complete and stopped at the phase boundary.** It covered the strategist's review: close the
 moisture-later hypothesis, reconcile, then run bounded experiments. The next step is the strategist's review of

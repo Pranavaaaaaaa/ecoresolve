@@ -1,0 +1,7 @@
+cell_id,block_id,issues,scored,mean_mid,mean_unresolved
+mediterranean|Afrotropic|+20.5|-32.5,I088,12,0,,
+mediterranean|Afrotropic|+20.5|-32.5,I089,12,0,,
+mediterranean|Neotropic|-70.5|-28.5,I092,24,0,,
+mediterranean|Neotropic|-70.5|-28.5,I093,24,0,,
+mediterranean|Neotropic|-71.5|-31.5,I090,24,0,0.125,0.08333333333333333
+mediterranean|Neotropic|-71.5|-31.5,I091,24,0,,

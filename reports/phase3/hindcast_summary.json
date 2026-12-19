@@ -1,0 +1,146 @@
+{
+ "test_periods": 18,
+ "test_records": 1304,
+ "cells_scored": 22,
+ "blocks_scored": 88,
+ "scores": {
+  "lab_lower": {
+   "M0_intercept": 0.20673,
+   "M1_climatology": 0.21354,
+   "M2a_persistence": 0.19685,
+   "M2b_observation": 0.17503,
+   "M3_rain": 0.17456,
+   "M4_full": 0.17164
+  },
+  "lab_mid": {
+   "M0_intercept": 0.18313,
+   "M1_climatology": 0.17234,
+   "M2a_persistence": 0.17323,
+   "M2b_observation": 0.15207,
+   "M3_rain": 0.15086,
+   "M4_full": 0.1457
+  },
+  "lab_upper": {
+   "M0_intercept": 0.24044,
+   "M1_climatology": 0.21945,
+   "M2a_persistence": 0.22591,
+   "M2b_observation": 0.21367,
+   "M3_rain": 0.21165,
+   "M4_full": 0.20445
+  }
+ },
+ "strongest_baseline": "M3_rain",
+ "paired_diff_M4_minus_best": {
+  "lab_lower": -0.002923863160716994,
+  "lab_mid": -0.005157233060109401,
+  "lab_upper": -0.007199835527403414
+ },
+ "worst_case_range_M4_minus_best": {
+  "max": 0.005525493212518222,
+  "min": -0.015649191900638643
+ },
+ "bootstrap95_M4_minus_best": [
+  -0.007873519676166755,
+  -0.002396000138042686
+ ],
+ "M4_minus_M2b_mid": -0.006376244089430605,
+ "unresolved_share_mean": 0.16962821390885513,
+ "era": {
+  "2014-2016": {
+   "periods": 6,
+   "M4_full": 0.14840301093145458,
+   "M3_rain": 0.15574285293964207
+  },
+  "2017-2021": {
+   "periods": 10,
+   "M4_full": 0.1432411393543067,
+   "M3_rain": 0.14713280919437619
+  },
+  "2022": {
+   "periods": 2,
+   "M4_full": 0.14986647305058814,
+   "M3_rain": 0.15480369536666272
+  }
+ },
+ "biome": {
+  "boreal": {
+   "M0_intercept": 0.12581558301051377,
+   "M1_climatology": 0.16511589998909912,
+   "M2a_persistence": 0.14305147010400676,
+   "M2b_observation": 0.12650460777588893,
+   "M3_rain": 0.12334093932917203,
+   "M4_full": 0.12376176649401208,
+   "records": 72
+  },
+  "mediterranean": {
+   "M0_intercept": 0.21899537909809844,
+   "M1_climatology": 0.20582004846537993,
+   "M2a_persistence": 0.22683963890135195,
+   "M2b_observation": 0.18235947021430704,
+   "M3_rain": 0.17991284047121126,
+   "M4_full": 0.17295604752196825,
+   "records": 344
+  },
+  "savanna": {
+   "M0_intercept": 0.18665932249491096,
+   "M1_climatology": 0.17263289648489616,
+   "M2a_persistence": 0.1814230288734711,
+   "M2b_observation": 0.14638232668811968,
+   "M3_rain": 0.1452985851710595,
+   "M4_full": 0.13730373508118443,
+   "records": 178
+  },
+  "temperate_forest": {
+   "M0_intercept": 0.1825961443745171,
+   "M1_climatology": 0.15976742553373577,
+   "M2a_persistence": 0.14976184408273088,
+   "M2b_observation": 0.15093326783917596,
+   "M3_rain": 0.15237391472746592,
+   "M4_full": 0.14893257544833916,
+   "records": 211
+  },
+  "tropical_dry_forest": {
+   "M0_intercept": 0.16182419894694547,
+   "M1_climatology": 0.16017703388329627,
+   "M2a_persistence": 0.15357764786554112,
+   "M2b_observation": 0.13996155064553134,
+   "M3_rain": 0.1372272346794863,
+   "M4_full": 0.12900722375339196,
+   "records": 175
+  },
+  "tropical_rainforest": {
+   "M0_intercept": 0.1665958590185557,
+   "M1_climatology": 0.14986173277916462,
+   "M2a_persistence": 0.14440883348665723,
+   "M2b_observation": 0.13508212097250874,
+   "M3_rain": 0.13462685336153107,
+   "M4_full": 0.1317658473448088,
+   "records": 324
+  }
+ },
+ "well_observed": {
+  "M4_full": 0.13879392581673416,
+  "M3_rain": 0.14358737055529094,
+  "records": 1171
+ },
+ "records_in_any_cluster": 540,
+ "non_event_records": 764,
+ "clusters_with_test_records": 24,
+ "rain_fallback_cells": [
+  "savanna|Neotropic|-56.5|-22.5",
+  "temperate_forest|Neotropic|-71.5|-44.5",
+  "tropical_rainforest|Indomalayan|+103.5|+20.5",
+  "tropical_rainforest|Indomalayan|+81.5|+19.5",
+  "tropical_rainforest|Neotropic|-49.5|-26.5",
+  "tropical_rainforest|Palearctic|+102.5|+25.5",
+  "tropical_rainforest|Palearctic|+110.5|+30.5"
+ ],
+ "decision_components": {
+  "M4_beats_strongest_baseline": true,
+  "negative_under_lower_mid_upper": true,
+  "negative_in_every_era_ge3_periods": true,
+  "survives_every_cluster_deletion": true
+ },
+ "decision": "ADVANCE (positive)",
+ "calibration_supported": true
+}

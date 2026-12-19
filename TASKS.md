@@ -73,3 +73,17 @@ Legend: [x] done (artefact exists) · [~] partial · [ ] open · (B-n) blocked, 
 - [ ] Baselines (seasonal, persistence, KM, Cox, RSF, discrete-time hazard GBM)
 - [ ] Fusion ablation (S1), calibration/conformal/abstention, decision analysis, agroforestry layer,
       iterative forecasting system, dashboard, manuscript
+
+## Phase 3: methods manuscript + international development hindcast (2026-12-19)
+- [x] Protocol, manifest, feature availability, cell roles and lock tests frozen before outcomes (`f31b140`)
+- [x] Block sample: 88 tall-tree + 6 descriptive blocks; shortfalls recorded (`f44a752`)
+- [x] Technical check, one cell per biome (`ce70ea1`); feasibility notes in protocol §8
+- [x] Extraction of 94 blocks (Landsat, MCD64A1 fire, rainfall; ERA5 fallback pre-declared in `959dc72`) (`fe4894c`)
+- [x] Hindcast: labels, M0–M4, forward chronology, cluster and cell deletion, sensitivities, calibration, cutoff
+      invariance
+- [x] Methods manuscript draft with figures, tables and number provenance
+- [x] Phase-2C wording errata (rule-6 margin; TM non-recovery; C1)
+- [ ] Strategist: decide on the held-out confirmatory test or the monitoring-only fallback (handover §Decisions)
+- [ ] Full texts for the manuscript's related work (B-3), author list, dataset citations
+- [ ] Re-run rainfall for the 7 fallback cells with CHIRPS once the server returns (sensitivity only; the frozen run
+      stands)

@@ -46,24 +46,28 @@ def main() -> int:
     w = 0.13
     for i, m in enumerate(C):
         ax.bar(np.arange(len(bm)) + (i - 2.5) * w, bm[m], width=w, color=C[m], label=m.replace("_", " "))
-    ax.set_xticks(range(len(bm)), [b.replace("_", " ") for b in bm.index], fontsize=7)
+    ax.set_xticks(range(len(bm)), [b.replace("_", "\n", 1).replace("_", " ") for b in bm.index], fontsize=7)
     ax.set_ylabel("MAE (midpoint)")
-    ax.legend(frameon=False, fontsize=6.5, ncol=3)
+    ax.legend(frameon=False, fontsize=6.5, ncol=6, loc="lower center", bbox_to_anchor=(0.5, 1.0))
     fig.savefig(FIG / "p3_biome_mae.png", bbox_inches="tight")
     plt.close(fig)
     # 3. cluster and cell deletion
     cd = pd.read_csv(REP / "cluster_deletion.csv")
     ce = pd.read_csv(REP / "cell_deletion.csv")
-    fig, ax = plt.subplots(1, 2, figsize=(7.0, 2.6))
+    fig, ax = plt.subplots(1, 2, figsize=(7.0, 3.0), gridspec_kw={"wspace": 0.55})
     for a, d, lab in ((ax[0], cd, "cluster"), (ax[1], ce, "cell_id")):
         y = np.arange(len(d))
         a.plot(d.delete_scored_diff, y, "o", color=C["M4_full"], ms=4, label="scored records deleted")
         a.plot(d.retrain_diff, y, "s", color=C["M3_rain"], ms=4, mfc="none", label="retrained without")
         a.axvline(0, color=INK2, lw=0.8)
         a.axvline(s["paired_diff_M4_minus_best"]["lab_mid"], color=INK, lw=0.8, ls="--")
-        a.set_yticks(y, [str(v)[:28] for v in d[lab]], fontsize=5.5)
+        ab = {"boreal": "BOR", "mediterranean": "MED", "savanna": "SAV", "temperate_forest": "TEMP", "tropical_dry_forest": "TDRY",
+              "tropical_rainforest": "TRF"}
+        names = [str(v) if lab == "cluster" else "{} {} {},{}".format(ab[v.split("|")[0]], v.split("|")[1][:4], *v.split("|")[2:])
+                 for v in d[lab]]
+        a.set_yticks(y, names, fontsize=5.5)
         a.set_xlabel(f"M4 minus {best} MAE")
-    ax[0].legend(frameon=False, fontsize=6.5)
+    ax[0].legend(frameon=False, fontsize=6.5, loc="upper center", bbox_to_anchor=(1.1, -0.18), ncol=2)
     ax[0].set_title("leave one synchronized cluster out", loc="left", fontsize=8)
     ax[1].set_title("leave one cell out", loc="left", fontsize=8)
     fig.savefig(FIG / "p3_influence.png", bbox_inches="tight")

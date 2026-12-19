@@ -84,3 +84,24 @@
   audit (`scripts/phase2c_global_rescreen.py`; D-032).
 
 - Phase-2C results committed as 2cf2726 (local only).
+
+## 2026-12-19: Phase 3 (methods manuscript + international development hindcast)
+**Commits:** `f31b140` freeze; `f44a752` sample, code and manuscript; `ce70ea1` technical check; `959dc72` fallback
+declaration; `fe4894c` extraction; plus the results commit (see `RESEARCH_HANDOVER.md`).
+
+**New code:**
+- `recovery/stress.py`: run rule, labels, calendar, issue records, cutoff-invariance tests;
+- scripts `phase3_setup`, `phase3_extract`, `phase3_hindcast`, `phase3_technical_check`, `phase3_report_tables`,
+  `phase3_figures`, `phase3_taluk_sensitivity` and `manuscript_figures`.
+
+**Extraction.** 94 blocks (Landsat C2 L2, MCD64A1, CHIRPS / ERA5).
+
+**Operational notes:**
+- Background extractors were stopped once by host memory pressure. They were restarted with fewer threads, from
+  per-block and per-month caches.
+- The CHIRPS server became unreachable, and the pre-declared ERA5 fallback was used.
+- Fire items have no single datetime, so the item start date is used.
+- Fire month labels are stored as fixed-width strings, not pickled objects.
+
+**Results.** The hindcast verdict is positive by the frozen rule but small (D-037). The methods-paper draft is written.
+Phase-2C errata are recorded (D-035).

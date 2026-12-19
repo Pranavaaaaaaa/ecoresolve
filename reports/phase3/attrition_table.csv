@@ -1,0 +1,8 @@
+biome,dev_cells,cells_with_eligible_frame,blocks_drawn,blocks_extracted,cells_calendar_observable,cells_growing_season,issues_attempted,issues_scored,scored_share,median_risk_px_scored,test_records,test_cells,test_periods
+boreal,2.0,2.0,8.0,8.0,2.0,2.0,96.0,96.0,1.0,559.5,72.0,2.0,9.0
+mediterranean,7.0,5.0,20.0,20.0,7.0,0.0,480.0,464.0,0.967,413.0,344.0,5.0,18.0
+savanna,3.0,3.0,12.0,12.0,3.0,1.0,236.0,234.0,0.992,388.5,178.0,3.0,18.0
+temperate_forest,4.0,4.0,16.0,16.0,4.0,1.0,288.0,283.0,0.983,854.0,211.0,4.0,18.0
+tropical_dry_forest,3.0,3.0,12.0,12.0,3.0,0.0,240.0,234.0,0.975,326.5,175.0,3.0,18.0
+tropical_rainforest,5.0,5.0,20.0,20.0,5.0,0.0,432.0,429.0,0.993,890.0,324.0,5.0,18.0
+TOTAL,24.0,22.0,88.0,88.0,24.0,4.0,1772.0,1740.0,0.982,511.0,1304.0,22.0,18.0

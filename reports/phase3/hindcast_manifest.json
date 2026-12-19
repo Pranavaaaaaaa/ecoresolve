@@ -1,0 +1,67 @@
+{
+  "artefact": "phase3_hindcast",
+  "created_utc": "2026-12-19T09:39:27+00:00",
+  "sources": [
+    {
+      "name": "Phase-3 records",
+      "path": "data/intermediate/phase3/records.parquet"
+    }
+  ],
+  "parameters": {
+    "manifest": "configs/phase3_manifest.json",
+    "models": [
+      "M0_intercept",
+      "M1_climatology",
+      "M2a_persistence",
+      "M2b_observation",
+      "M3_rain",
+      "M4_full"
+    ],
+    "lambda": 1.0
+  },
+  "outputs": [
+    {
+      "path": "reports/phase3/hindcast_summary.json",
+      "sha256": "b296bc30677f9456cca924a675b92b7779199a257b51d5e389dda1b35b8c0032"
+    },
+    {
+      "path": "reports/phase3/predictions_primary.csv",
+      "sha256": "d960fd1f8ea1bd49f031796a51681c53a09373568355fb09bfa9ffc047195ca2"
+    },
+    {
+      "path": "reports/phase3/sensitivity_table.csv",
+      "sha256": "490bc2c9cb451cc4ea8c2a7ce99c6277eb06002880db14333b23f3e83e7e0cb0"
+    },
+    {
+      "path": "reports/phase3/cluster_deletion.csv",
+      "sha256": "57aeabea58e15aac8b393520df2cbc4181af3c2f4cf655efb3c2a10b5fa09836"
+    },
+    {
+      "path": "reports/phase3/cell_deletion.csv",
+      "sha256": "ef400e2728265125345431b3586e29f82c28e282cef3236e68d7e49fa5297257"
+    },
+    {
+      "path": "reports/phase3/period_scores_primary.csv",
+      "sha256": "6c7cea04723200ac5d27d840b45c3b941cb04cdbb11264b8bd2bdcfe09aff852"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows 11",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": "Single frozen benchmark run on development cells; held-out cells never read."
+}
