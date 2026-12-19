@@ -1,0 +1,8 @@
+{
+ "blocks": 31,
+ "records": 744,
+ "scored": 381,
+ "median_risk_px": 77.5,
+ "mean_mid_scored": 0.22273001224560382,
+ "note": "DEBUG ONLY: code-path check on development blocks; rainfall features absent (NaN); never pooled with the international score"
+}

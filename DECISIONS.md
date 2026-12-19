@@ -214,3 +214,12 @@ Only P202010 has usable baselines (the 1999 and 2000 windows lack 8-year Landsat
 - **Models and decision rule:** fixed, with no model search.
 - **Karnataka:** debug only.
 - **Prior state:** previous commit 3c3ff0c; earlier manifests unchanged.
+
+**D-035 · 2026-12-19 · Phase-2C wording corrections (no result changed).**
+- **Trajectory rule 6:** 9/90 = 0.10 would still pass, so failure starts at 10/90 and the margin is two calls, not one.
+- **TM:** the fitted unrecovered fraction is estimable, but non-recovering blocks cannot be timed under the frozen call
+  rules.
+- **Evidence-table C1:** no universal four-month cut-off. The tested methods struggled with short lags under the sampled
+  masks and noise regimes.
+- **Where recorded:** errata appended to `reports/phase2c_trajectory_scorecard.md`; the evidence table was updated in
+  place, marked "corrected in Phase 3".

@@ -1,0 +1,69 @@
+{
+  "artefact": "phase3_block_sample",
+  "created_utc": "2026-12-19T05:20:29+00:00",
+  "sources": [
+    {
+      "name": "GLAD GLCLUC 2000 v2",
+      "url": "https://storage.googleapis.com/earthenginepartners-hansen/GLCLU2000-2020/v2/2000/<tile>.tif",
+      "licence": "CC BY 4.0",
+      "native_resolution": "30 m (read at ~240 m lattice)",
+      "access_date": "2026-12-19"
+    }
+  ],
+  "parameters": {
+    "seed": 20261220,
+    "block_px": 64,
+    "pixel_m": 30,
+    "block_m": 1920,
+    "analysis_thinning": 2,
+    "crs": "UTM zone of the cell centre (WGS84, EPSG 326xx/327xx); block grid aligned to multiples of 1920 m",
+    "frame": "all 64x64 px blocks whose four corners lie inside the 1 x 1 deg cell",
+    "screening_map": "GLAD GLCLUC 2000 v2 only, 8 x 8 systematic lattice per block (240 m)",
+    "primary_stratum": {
+      "name": "tall_tree",
+      "rule": "share of lattice points with GLCLUC 2000 class 27..48 (tree >= 5 m, terra firma) >= 0.25",
+      "max_blocks_per_cell": 4
+    },
+    "descriptive_stratum": {
+      "name": "shrub_open_descriptive",
+      "rule": "share of class 2..18 (open short vegetation) >= 0.10",
+      "cells": "only the 3 development cells with tree_infeasible_planning == true",
+      "max_blocks_per_cell": 2,
+      "use": "separate descriptive check; never substituted for tall-tree blocks; never in the primary score"
+    },
+    "order": "one numpy default_rng(seed); cells in ascending (biome, realm, lon, lat); per cell a random permutation of the eligible pool; primary stratum for all cells first, then the descriptive stratum",
+    "min_separation_m": 8000,
+    "separation_scope": "geodesic distance between block centres, against every block already chosen (all cells)",
+    "max_primary_blocks": 96,
+    "shortfall_rule": "record the shortfall; criteria never relaxed; no replacement cells"
+  },
+  "outputs": [
+    {
+      "path": "data/processed/phase3/blocks_phase3.csv",
+      "sha256": "7b831b36116214dede26ee5f4ca571d9602d75dadb989da13404ad17a8b5f0dd"
+    },
+    {
+      "path": "data/processed/phase3/frame_feasibility.csv",
+      "sha256": "c62e21c2715ba5a60bd2570e711806e89a4ecdf472eccf8a64a058a943015038"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows 11",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": "Drawn once under the frozen manifest; never redrawn. Shortfalls recorded, criteria unchanged."
+}

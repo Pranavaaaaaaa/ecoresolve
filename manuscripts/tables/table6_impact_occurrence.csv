@@ -1,0 +1,12 @@
+kind,definition,rate,n,event_min,event_max
+drought,"2B published (impact window onset..end+6, all windows)",0.3094744121715076,144600,,
+drought,fixed 8-month exposure from onset,0.2596818810511757,144600,,
+drought,"fixed 8 months, 4-8 valid obs",0.3011453430081398,117694,,
+drought,"fixed 8 months, event-balanced (mean of window rates)",0.2025798537017374,21,,
+placebo,"2B published (impact window onset..end+6, all windows)",0.098056399132321,115250,,
+placebo,fixed 8-month exposure from onset,0.0749934924078091,115250,,
+placebo,"fixed 8 months, 4-8 valid obs",0.0803820807697277,100607,,
+placebo,"fixed 8 months, event-balanced (mean of window rates)",0.0564431368310257,18,,
+placebo,"fixed 8 months, 4-8 valid obs, reweighted to drought obs-count distribution",0.0778092034072304,100607,,
+drought,"fixed 8 months, 4-8 valid obs, event-balanced",0.2171292362910397,20,0.0,0.6898788927335641
+placebo,"fixed 8 months, 4-8 valid obs, event-balanced",0.0577046938840043,18,0.0,0.5067965564114182

@@ -1,0 +1,19 @@
+analysis,excluding_ambiguous,item,value
+zone membership,False,5 Eastern Dry,16
+zone membership,False,4 Central Dry,6
+zone membership,False,3 Northern Dry,4
+zone membership,False,2 North Eastern Dry,3
+zone membership,False,1 North Eastern Transition,2
+zone membership,True,5 Eastern Dry,15
+zone membership,True,4 Central Dry,6
+zone membership,True,1 North Eastern Transition,2
+zone membership,True,2 North Eastern Dry,2
+zone membership,True,3 Northern Dry,1
+matched drought-placebo contrast M0 (event-balanced point),False,"units 99, events 13",-0.0449
+matched drought-placebo contrast M0 (event-balanced point),True,"units 77, events 13",-0.072
+matched drought-placebo contrast M2 (event-balanced point),False,"units 46, events 13",0.0177
+matched drought-placebo contrast M2 (event-balanced point),True,"units 31, events 10",-0.0821
+matched drought-placebo contrast M3 (event-balanced point),False,"units 71, events 13",-0.0205
+matched drought-placebo contrast M3 (event-balanced point),True,"units 56, events 11",-0.0316
+"pilot hindcast forward (tall tree), AE mid H0 / H1",False,block-events 22,0.286 / 0.208
+"pilot hindcast forward (tall tree), AE mid H0 / H1",True,block-events 20,0.282 / 0.207

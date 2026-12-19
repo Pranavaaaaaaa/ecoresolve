@@ -42,28 +42,29 @@ class Grid:
         return (self.x0, self.y1 - self.height * RES, self.x0 + self.width * RES, self.y1)
 
 
-def _read(href: str, grid: Grid, fill: int) -> np.ndarray:
+def _read(href: str, grid: Grid, fill: int, crs: str = TARGET_CRS) -> np.ndarray:
     with rasterio.open(pc.sign(href)) as src:
-        with WarpedVRT(src, crs=TARGET_CRS, transform=grid.transform, width=grid.width, height=grid.height,
+        with WarpedVRT(src, crs=crs, transform=grid.transform, width=grid.width, height=grid.height,
                        resampling=Resampling.nearest, src_nodata=src.nodata if src.nodata is not None else fill,
                        nodata=fill) as vrt:
             return vrt.read(1)
 
 
-def read_scene_block(item, grid: Grid, method: str = "jensen_p3") -> dict | None:
+def read_scene_block(item, grid: Grid, method: str = "jensen_p3", crs: str = TARGET_CRS) -> dict | None:
     """Return dict with masks and raw/harmonised NDVI/NDMI on the grid, or None if nothing is clear.
 
-    QA_PIXEL is read first; spectral bands are fetched only if at least one pixel is clear.
+    QA_PIXEL is read first; spectral bands are fetched only if at least one pixel is clear. ``crs`` is the grid's CRS
+    (default EPSG:32643, Karnataka); Phase 3 passes the UTM zone of each international cell.
     """
     platform = item.properties["platform"]
     with rasterio.Env(**GDAL_ENV):
-        qa = _read(item.assets["qa_pixel"].href, grid, fill=1)  # fill bit set outside the scene
+        qa = _read(item.assets["qa_pixel"].href, grid, fill=1, crs=crs)  # fill bit set outside the scene
         ok = clear_mask(qa)
         if not ok.any():
             return {"n_clear": 0}
-        rs = _read(item.assets["qa_radsat"].href, grid, fill=0)
+        rs = _read(item.assets["qa_radsat"].href, grid, fill=0, crs=crs)
         ok &= radsat_mask(rs, platform)
-        dn = {b: _read(item.assets[a].href, grid, fill=0) for b, a in
+        dn = {b: _read(item.assets[a].href, grid, fill=0, crs=crs) for b, a in
               (("red", "red"), ("nir", "nir08"), ("swir1", "swir16"))}
     sr = {b: reflectance(v) for b, v in dn.items()}
     valid = ok & np.isfinite(sr["red"]) & np.isfinite(sr["nir"]) & np.isfinite(sr["swir1"])

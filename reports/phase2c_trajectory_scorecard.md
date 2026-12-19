@@ -120,3 +120,18 @@ placebo windows are matched to a drought window as in the reconciliation.
     experiment;
   - (b) a non-recovery component;
   - (c) sensor-step handling.
+
+## Erratum (Phase 3, 2026-12-19; strategist review): the results above are unchanged
+1. **Arithmetic of rule 6.** The rule is a matched-placebo call rate ≤ 0.10 over 90 matched placebo block-windows.
+   - 8/90 = 0.089 passes, and **9/90 = 0.100 would also pass**.
+   - Failure would start at **10/90**.
+   - So §2 ("pass, barely") and §4.3 ("with one more call it would have failed") overstate how close the result was:
+     the margin is **two** calls, not one.
+2. **"TM cannot represent non-recovery" (§4.4) is imprecise.**
+   - The TM curve has a fitted unrecovered fraction r: a block whose path levels off below the recovery margin is
+     *representable*.
+   - The practical limitation is different. When T* is infinite in more than 50% of bootstrap refits, the frozen
+     rules abstain, so TM cannot *time* non-recovery or call a lag for it.
+   - The correct statement is: the fitted unrecovered fraction is estimable, but non-recovering blocks cannot be
+     timed under the frozen call rules (abstention 99–100% in S_nonrecM and S_nonrec2).
+3. **TM is not refitted.** These corrections change wording only.

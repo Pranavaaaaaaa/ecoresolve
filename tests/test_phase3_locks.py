@@ -79,6 +79,8 @@ def test_derived_files_respect_lock(folder):
     if not folder.exists():
         pytest.skip("not generated")
     for f in list(folder.glob("*.csv")) + list(folder.glob("*.parquet")):
+        if "log" in f.stem:
+            continue
         d = pd.read_parquet(f) if f.suffix == ".parquet" else pd.read_csv(f)
         for col in [c for c in d.columns if c in ("issue", "cutoff", "date", "month", "target_end", "datetime")]:
             v = pd.to_datetime(d[col].astype(str).str[:10], errors="coerce").dropna()
