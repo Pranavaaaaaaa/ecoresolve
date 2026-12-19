@@ -161,7 +161,8 @@ Full annotated report: `reports/phase7_test_report.md`.
 
 ## 9. Files and commits
 
-- **Commits (local only):** see the record line below.
+- **Commits (local only):** `b672ea4` Phase-7 boundary (app, data bundle, scripts, tests, reports, records,
+  strategist inputs); a follow-up commit records this id. Nothing pushed.
 - **Reports:** `reports/phase7_verdict.md`, `phase7_input_audit.md`, `phase7_errata_addendum.md`,
   `phase7_test_report.md`, `phase7_ui_parity.md`, `phase7_demo_script.md`; `reports/phase7/`.
 - **Code:** `app/` (server, web, data, README, e2e), `scripts/phase7_*.py`, `tests/test_phase7_app.py`, the

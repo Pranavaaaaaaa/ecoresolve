@@ -204,3 +204,4 @@ Nothing pushed.
 - Fixes found by testing: CSP-blocked inline styles (now CSSOM); a "WorldCover 2021" caveat visible at earlier stages
   (caveats are now stage-dependent); map fit, legend placement, label collisions and focus-restore panning.
 - Diagnostics ZIP `reports/phase7/phase7_diagnostics.zip` (40 members, 0 checksum failures).
+- Boundary commit `b672ea4` (local only), recorded in RESEARCH_HANDOVER.md and PROJECT_STATUS.md.

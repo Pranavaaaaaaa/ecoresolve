@@ -14,6 +14,7 @@ of `RESEARCH_HANDOVER.md` and `reports/phase7_verdict.md`.
   `reports/phase7_errata_addendum.md`.
 - **Tests.** pytest 259 passed, 1 skipped; browser 64/64 (all requests loopback, no console errors); launch 7/7.
 - **Locks.** All unchanged. No acquisition, no CHIRPS, no held-out data, nothing after 2022-12 in the app.
+- **Commit.** Boundary `b672ea4` (local only; not pushed).
 
 ---
 # Previous status: end of Phase 6 (kept for reference)
