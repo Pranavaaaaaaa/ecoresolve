@@ -1,0 +1,154 @@
+{
+ "inputs": {
+  "predictions": "reports/phase3/predictions_primary.csv",
+  "records": "data/intermediate/phase3/records.parquet"
+ },
+ "counts": {
+  "records": 1304,
+  "cells": 22,
+  "blocks": 88,
+  "periods": 18
+ },
+ "scores_full_precision": {
+  "M0_intercept": {
+   "lab_lower": 0.20672503922785215,
+   "lab_mid": 0.1831290919277625,
+   "lab_upper": 0.2404380734470296
+  },
+  "M1_climatology": {
+   "lab_lower": 0.2135354747285314,
+   "lab_mid": 0.17233550404694714,
+   "lab_upper": 0.21944907380420103
+  },
+  "M2a_persistence": {
+   "lab_lower": 0.1968539235778054,
+   "lab_mid": 0.17323366250930838,
+   "lab_upper": 0.2259070618732087
+  },
+  "M2b_observation": {
+   "lab_lower": 0.1750311221428923,
+   "lab_mid": 0.1520741554912623,
+   "lab_upper": 0.21366660399425066
+  },
+  "M3_rain": {
+   "lab_lower": 0.17456000418874584,
+   "lab_mid": 0.1508551444619411,
+   "lab_upper": 0.21164832750460047
+  },
+  "M4_full": {
+   "lab_lower": 0.17163614102802885,
+   "lab_mid": 0.1456979114018317,
+   "lab_upper": 0.20444849197719706
+  }
+ },
+ "M4_minus_M3": {
+  "lab_lower": -0.002923863160716994,
+  "lab_mid": -0.005157233060109401,
+  "lab_upper": -0.007199835527403414
+ },
+ "worst_case_M4_minus_M3": {
+  "min": -0.015649191900638647,
+  "max": 0.005525493212518223
+ },
+ "checks": {
+  "counts_match": true,
+  "scores_match_expected_6dp": true,
+  "scores_match_phase3_summary": true,
+  "label_counts_sum_to_N": true,
+  "lab_n_equals_risk_set": true,
+  "lower_upper_mid_consistent": true,
+  "weights_sum_to_one": true,
+  "weighted_sum_equals_nested_mean": true,
+  "unique_block_issue_keys": true,
+  "period_assigned_by_fourth_target_month": true,
+  "feature_cutoff_is_issue_minus_2": true,
+  "training_labels_end_by_earliest_period_cutoff": true,
+  "no_target_beyond_2022_12": true,
+  "cluster_deletion_scored_reproduced": true,
+  "cell_deletion_scored_reproduced": true
+ },
+ "coverage_totals": {
+  "scored_records": 1740.0,
+  "scored_cells": 22.0,
+  "scored_blocks": 88.0,
+  "scored_mean_unresolved_row": 0.2285843610595615,
+  "scored_unres_px": 266431.0,
+  "scored_n_px": 995708.0,
+  "scored_pooled_unresolved": 0.2675794510037079,
+  "test_records": 1304.0,
+  "test_cells": 22.0,
+  "test_blocks": 88.0,
+  "test_mean_unresolved_row": 0.16962821390885513,
+  "test_unres_px": 155519.0,
+  "test_n_px": 736992.0,
+  "test_pooled_unresolved": 0.21101857279319178
+ },
+ "calendars": {
+  "assignments_all_dev_cells": {
+   "half_years": 16,
+   "growing_season": 4,
+   "half_year_single": 4
+  },
+  "test_cells_by_calendar": {
+   "half_years": 15,
+   "growing_season": 4,
+   "half_year_single": 3
+  },
+  "cells_with_calendar_but_no_tall_tree_test_rows": [
+   "mediterranean|Afrotropic|+20.5|-32.5",
+   "mediterranean|Neotropic|-70.5|-28.5"
+  ]
+ },
+ "era_periods_as_coded": {
+  "2014-2016": [
+   "2014-H1",
+   "2014-H2",
+   "2015-H1",
+   "2015-H2",
+   "2016-H1",
+   "2016-H2"
+  ],
+  "2017-2021": [
+   "2017-H1",
+   "2017-H2",
+   "2018-H1",
+   "2018-H2",
+   "2019-H1",
+   "2019-H2",
+   "2020-H1",
+   "2020-H2",
+   "2021-H1",
+   "2021-H2"
+  ],
+  "2022": [
+   "2022-H1",
+   "2022-H2"
+  ]
+ },
+ "rainfall_sources_by_stratum": {
+  "shrub_open_descriptive": {
+   "CHIRPS v3 native 0.05 deg": 6,
+   "ERA5 Open-Meteo era5": 0,
+   "ERA5 Open-Meteo era5 (pre-declared CHIRPS-outage fallback)": 0
+  },
+  "tall_tree": {
+   "CHIRPS v3 native 0.05 deg": 52,
+   "ERA5 Open-Meteo era5": 8,
+   "ERA5 Open-Meteo era5 (pre-declared CHIRPS-outage fallback)": 28
+  }
+ },
+ "observation_model_share": {
+  "numerator_M0_minus_M2b": 0.031054936436500202,
+  "denominator_M0_minus_M4": 0.03743118052593081,
+  "share": 0.8296542080735765,
+  "note": "descriptive share of the intercept-to-M4 improvement reached by M2b; not a causal attribution"
+ },
+ "completeness_decomposition_unres_le_5pct": {
+  "rows_in": 739,
+  "weight_in": 0.5694444444444444,
+  "contribution_in": -0.004736700288645982,
+  "contribution_out": -0.0004205327714633982,
+  "total": -0.00515723306010938,
+  "note": "RETROSPECTIVE diagnostic: follow-up completeness is unknown at issue; not for eligibility, fitting, subgroup claims or decisions"
+ }
+}
