@@ -47,3 +47,5 @@ literature/search_results/fwd_*.json
 *.log
 literature/search_results/corpus.jsonl
 literature/pdfs/
+# Phase 6 small state/evidence tables (SQLite stores stay in data/intermediate/phase6/)
+!data/processed/phase6/

@@ -1,0 +1,409 @@
+{
+ "phase": "6",
+ "status": "FROZEN before any Phase-6 comparison, monitoring summary or replanning result",
+ "nature": "retrospective, exploratory historical replay; not an operational digital twin; no novelty or independent-confirmation claim",
+ "scope": {
+  "allowed_blocks": [
+   "B00",
+   "B01",
+   "B02",
+   "B03",
+   "B04",
+   "B05",
+   "B06",
+   "B07",
+   "B08",
+   "B09",
+   "B10",
+   "B11",
+   "X00",
+   "X01",
+   "X02",
+   "X03",
+   "X04",
+   "X05",
+   "X06",
+   "X07",
+   "X08",
+   "X09",
+   "X10",
+   "X11",
+   "X12",
+   "X13",
+   "X14",
+   "X15",
+   "X16",
+   "X17",
+   "X18",
+   "SET"
+  ],
+  "outcome_end": "2022-12-31",
+  "note": "31 development footprints; 'SET' = set-level planning records on the frozen 27-block universe"
+ },
+ "frozen_from_phase5": {
+  "footprints": 31,
+  "eligible_ids": "27 (per_block_design.csv eligible)",
+  "support": "common 120 m support, ties unknown, >= 0.90 rule",
+  "frozen_shortlist_sha256": "86ad8e90e8a8a36be3e5de3ef8cfce86d4d275a2d6e378a436c5666d5c139fee",
+  "no_eligibility_redesign": true
+ },
+ "stages": [
+  {
+   "stage_id": "S00_archive",
+   "ord": 0,
+   "label": "historical archive (before the replay window)",
+   "anchor": null,
+   "convention": "retrospective labels whose follow-up ended before 2020-01; computed in 2026 from the archive"
+  },
+  {
+   "stage_id": "M2020-01",
+   "ord": 1,
+   "label": "end of 2020-01",
+   "anchor": "2020-01-31",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2020-02",
+   "ord": 2,
+   "label": "end of 2020-02",
+   "anchor": "2020-02-29",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2020-03",
+   "ord": 3,
+   "label": "end of 2020-03",
+   "anchor": "2020-03-31",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2020-04",
+   "ord": 4,
+   "label": "end of 2020-04",
+   "anchor": "2020-04-30",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2020-05",
+   "ord": 5,
+   "label": "end of 2020-05",
+   "anchor": "2020-05-31",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2020-06",
+   "ord": 6,
+   "label": "end of 2020-06",
+   "anchor": "2020-06-30",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2020-07",
+   "ord": 7,
+   "label": "end of 2020-07",
+   "anchor": "2020-07-31",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2020-08",
+   "ord": 8,
+   "label": "end of 2020-08",
+   "anchor": "2020-08-31",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2020-09",
+   "ord": 9,
+   "label": "end of 2020-09",
+   "anchor": "2020-09-30",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2020-10",
+   "ord": 10,
+   "label": "end of 2020-10",
+   "anchor": "2020-10-31",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2020-11",
+   "ord": 11,
+   "label": "end of 2020-11",
+   "anchor": "2020-11-30",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2020-12",
+   "ord": 12,
+   "label": "end of 2020-12",
+   "anchor": "2020-12-31",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2021-01",
+   "ord": 13,
+   "label": "end of 2021-01",
+   "anchor": "2021-01-31",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2021-02",
+   "ord": 14,
+   "label": "end of 2021-02",
+   "anchor": "2021-02-28",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2021-03",
+   "ord": 15,
+   "label": "end of 2021-03",
+   "anchor": "2021-03-31",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2021-04",
+   "ord": 16,
+   "label": "end of 2021-04",
+   "anchor": "2021-04-30",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2021-05",
+   "ord": 17,
+   "label": "end of 2021-05",
+   "anchor": "2021-05-31",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2021-06",
+   "ord": 18,
+   "label": "end of 2021-06",
+   "anchor": "2021-06-30",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2021-07",
+   "ord": 19,
+   "label": "end of 2021-07",
+   "anchor": "2021-07-31",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2021-08",
+   "ord": 20,
+   "label": "end of 2021-08",
+   "anchor": "2021-08-31",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2021-09",
+   "ord": 21,
+   "label": "end of 2021-09",
+   "anchor": "2021-09-30",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2021-10",
+   "ord": 22,
+   "label": "end of 2021-10",
+   "anchor": "2021-10-31",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2021-11",
+   "ord": 23,
+   "label": "end of 2021-11",
+   "anchor": "2021-11-30",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2021-12",
+   "ord": 24,
+   "label": "end of 2021-12",
+   "anchor": "2021-12-31",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2022-01",
+   "ord": 25,
+   "label": "end of 2022-01",
+   "anchor": "2022-01-31",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2022-02",
+   "ord": 26,
+   "label": "end of 2022-02",
+   "anchor": "2022-02-28",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2022-03",
+   "ord": 27,
+   "label": "end of 2022-03",
+   "anchor": "2022-03-31",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2022-04",
+   "ord": 28,
+   "label": "end of 2022-04",
+   "anchor": "2022-04-30",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2022-05",
+   "ord": 29,
+   "label": "end of 2022-05",
+   "anchor": "2022-05-31",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2022-06",
+   "ord": 30,
+   "label": "end of 2022-06",
+   "anchor": "2022-06-30",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2022-07",
+   "ord": 31,
+   "label": "end of 2022-07",
+   "anchor": "2022-07-31",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2022-08",
+   "ord": 32,
+   "label": "end of 2022-08",
+   "anchor": "2022-08-31",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2022-09",
+   "ord": 33,
+   "label": "end of 2022-09",
+   "anchor": "2022-09-30",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2022-10",
+   "ord": 34,
+   "label": "end of 2022-10",
+   "anchor": "2022-10-31",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2022-11",
+   "ord": 35,
+   "label": "end of 2022-11",
+   "anchor": "2022-11-30",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "M2022-12",
+   "ord": 36,
+   "label": "end of 2022-12",
+   "anchor": "2022-12-31",
+   "convention": "replay convention: Landsat composites for the month become visible at month end; the real release lag is unknown"
+  },
+  {
+   "stage_id": "A_design_maps",
+   "ord": 37,
+   "label": "Stage A: GLCLUC 2020 and WorldCover 2020 v100 in hand",
+   "anchor": null,
+   "convention": "explicit replay stage; product release dates not verified; placed after the monitoring window so no 2020-dated view contains a map merely labelled 2020"
+  },
+  {
+   "stage_id": "B_wc2021",
+   "ord": 38,
+   "label": "Stage B: WorldCover 2021 v200 revealed",
+   "anchor": null,
+   "convention": "explicit replay stage; release date not verified"
+  }
+ ],
+ "part_A": {
+  "enumeration": "independent exact enumeration (integer cross-multiplication; ecoresolve.planning.regret_bounds.exact_minimax) of all C(27,5) sets from per_block_design.csv pixel counts",
+  "interval_regret": "exact box extremes: min = selected at U, others at L; max = selected at L, others at U; top-k denominator recomputed on the same vector; zero denominators flagged",
+  "scope": [
+   "main",
+   "taluk_rerun"
+  ],
+  "rules": [
+   "minimax",
+   "glcluc_only_60m",
+   "wc2020_only_60m",
+   "mean_normalised"
+  ],
+  "budgets": [
+   3,
+   5,
+   8
+  ],
+  "radii": [
+   60,
+   120
+  ],
+  "dominance": "equal k, shared completion: first never worse iff sum_{A\\B} L >= sum_{B\\A} U",
+  "identification": "2021 top-k identified iff min lower count inside > max upper count outside (strict)",
+  "rounding": "percent, 4 decimals, for comparison with the strategist audit CSV only; rankings use exact rationals"
+ },
+ "monitoring": {
+  "blocks": "all 31 development footprints",
+  "months": "2020-01..2022-12",
+  "cohort": "GLCLUC 2015 codes 27-48 (trees >= 5 m) on the full 64x64 grid",
+  "inputs": "cached QA-masked Landsat C2 L2 NDVI/NDMI, Jensen published harmonisation (cache bands 0,1); no local offset; no smoothing",
+  "validity": "pixel valid in a month if both monthly median composites are finite",
+  "min_n": 10,
+  "reference": "episode_baseline with fixed origin 2020-01, ref_years 8 (2012-2019), calendar-month pooling, ref_min_n 4, min_spread 0.02, no exclusion",
+  "history_start": "2011-01-01",
+  "cutoff": "2023-01-01 (no scene on or after this date enters any computation)",
+  "outputs": [
+   "n_valid (support = n_cohort)",
+   "n_scenes",
+   "ndvi_median [p25,p75]",
+   "ndmi_median [p25,p75]",
+   "z_ndvi_median",
+   "z_ndmi_median",
+   "months_since_last_reportable"
+  ],
+  "use": "monitoring context only; never a selection input; not farm management evidence"
+ },
+ "retrospective_labels": {
+  "source": "data/processed/phase5/monitoring_context_k5.csv (37 rows: 10 reported, 27 suppressed)",
+  "stage": "S00_archive if follow-up ended before 2020-01, else the month of follow-up end",
+  "label": "RETROSPECTIVE"
+ },
+ "part_C": {
+  "universe": "27 eligible blocks",
+  "k": 5,
+  "stage_A": "reproduce the plan from stage-A map evidence only (exact enumeration); assert no 2021 field enters",
+  "stage_B": "111 candidate sets (frozen list + every single replacement); six losses = 4 exact design regrets + 2 conservative 2021 maximum regrets",
+  "ranking": [
+   "largest of six losses",
+   "fewer swaps",
+   "lower mean of six losses",
+   "sorted block ids"
+  ],
+  "also_reported": [
+   "2021-only top five if identified",
+   "latest-map choice and its original-map cost"
+  ],
+  "no_tuning": "no change of weights, budgets, scenarios or exclusions",
+  "sandbox": {
+   "constraint": "X05 unavailable (SYNTHETIC mock constraint), then retracted; exact restoration required",
+   "field": "one SYNTHETIC field observation in the sandbox only; denominators stay the 27-block benchmark"
+  }
+ },
+ "part_D": {
+  "shortlist_groups": "B03, X17 eastern; X05, X06, X07 central",
+  "ambiguous_taluk": [
+   "B01",
+   "X11",
+   "X12",
+   "X15",
+   "X16"
+  ]
+ },
+ "network": "none"
+}
