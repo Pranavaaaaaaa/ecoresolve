@@ -203,4 +203,4 @@ include.
 - `python -m pytest`
 
 **Git (local only, never pushed):** `87d4a7a` (§1) → `9fe4866` (freeze) → `d5da4b4` (draw and coverage disposition) →
-`17fbc63` (Option 1 records, draft 2, literature) → FINAL_COMMITS.
+`17fbc63` (Option 1 records, draft 2, literature) → `00d6c67` (incomplete rainfall sensitivity, ZIP, handover, records) → the commit recording this id.
