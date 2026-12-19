@@ -1,0 +1,154 @@
+{
+ "TM": {
+  "method": "TM",
+  "rules": {
+   "1 false alarm <= 0.10 in S0, S_uneq, S_delay, S_linear, S_recur": {
+    "S0": 0.01,
+    "S_uneq": 0.007,
+    "S_delay": 0.03,
+    "S_linear": 0.017,
+    "S_recur": 0.05
+   },
+   "2 sensitivity >= 0.50 (Sp4, Sm4) and >= 0.25 (Sp2, Sm2)": {
+    "Sp4": 0.663,
+    "Sm4": 0.647,
+    "Sp2": 0.351,
+    "Sm2": 0.288
+   },
+   "3 coverage >= 0.80 (core)": {
+    "S0": 1.0,
+    "Sp2": 0.996,
+    "Sm2": 0.972,
+    "Sp4": 0.958,
+    "Sm4": 0.933,
+    "S_uneq": 1.0
+   },
+   "4 abstention <= 0.40 (core)": {
+    "S0": 0.173,
+    "Sp2": 0.25,
+    "Sm2": 0.273,
+    "Sp4": 0.273,
+    "Sm4": 0.297,
+    "S_uneq": 0.133
+   },
+   "5 |bias| <= 1 month (core)": {
+    "S0": 0.058,
+    "Sp2": -0.327,
+    "Sm2": 0.211,
+    "Sp4": -0.509,
+    "Sm4": 0.317,
+    "S_uneq": 0.043
+   },
+   "6 real matched-placebo call rate <= 0.10": 0.08888888888888889
+  },
+  "passed": {
+   "1": true,
+   "2": true,
+   "3": true,
+   "4": true,
+   "5": true,
+   "6": true
+  },
+  "verdict": "ACCEPTED for a future phase"
+ },
+ "C0": {
+  "method": "C0",
+  "rules": {
+   "1 false alarm <= 0.10 in S0, S_uneq, S_delay, S_linear, S_recur": {
+    "S0": 0.123,
+    "S_uneq": 0.137,
+    "S_delay": 0.127,
+    "S_linear": 0.107,
+    "S_recur": 0.137
+   },
+   "2 sensitivity >= 0.50 (Sp4, Sm4) and >= 0.25 (Sp2, Sm2)": {
+    "Sp4": 0.31,
+    "Sm4": 0.327,
+    "Sp2": 0.168,
+    "Sm2": 0.209
+   },
+   "3 coverage >= 0.80 (core)": {
+    "S0": 0.714,
+    "Sp2": 0.398,
+    "Sm2": 0.32,
+    "Sp4": 0.245,
+    "Sm4": 0.22,
+    "S_uneq": 0.695
+   },
+   "4 abstention <= 0.40 (core)": {
+    "S0": 0.15,
+    "Sp2": 0.13,
+    "Sm2": 0.133,
+    "Sp4": 0.19,
+    "Sm4": 0.167,
+    "S_uneq": 0.16
+   },
+   "5 |bias| <= 1 month (core)": {
+    "S0": -0.109,
+    "Sp2": -0.62,
+    "Sm2": 0.619,
+    "Sp4": -1.142,
+    "Sm4": 1.074,
+    "S_uneq": 0.103
+   },
+   "6 real matched-placebo call rate <= 0.10": 0.022222222222222223
+  },
+  "passed": {
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": true,
+   "5": false,
+   "6": true
+  },
+  "verdict": "FAILED (archived)"
+ },
+ "real": {
+  "drought": {
+   "blocks": 139,
+   "TM_abstain": 0.7410071942446043,
+   "TM_call_rate": 0.02877697841726619,
+   "TM_moisture_later": 0,
+   "TM_greenness_later": 4,
+   "C0_abstain": 0.6618705035971223,
+   "C0_call_rate": 0.06474820143884892,
+   "TM_abstain_reasons": {
+    "abstain_small_deficit": 98,
+    "ok": 36,
+    "abstain_wide": 4,
+    "abstain_infinite": 1
+   }
+  },
+  "placebo_all": {
+   "blocks": 158,
+   "TM_abstain": 0.8924050632911392,
+   "TM_call_rate": 0.05063291139240506,
+   "TM_moisture_later": 0,
+   "TM_greenness_later": 8,
+   "C0_abstain": 0.9113924050632911,
+   "C0_call_rate": 0.0189873417721519,
+   "TM_abstain_reasons": {
+    "abstain_small_deficit": 128,
+    "ok": 17,
+    "abstain_wide": 6,
+    "abstain_infinite": 5,
+    "abstain_fit_failed": 2
+   }
+  },
+  "placebo_matched": {
+   "blocks": 90,
+   "TM_abstain": 0.8222222222222222,
+   "TM_call_rate": 0.08888888888888889,
+   "TM_moisture_later": 0,
+   "TM_greenness_later": 8,
+   "C0_abstain": 0.8555555555555555,
+   "C0_call_rate": 0.022222222222222223,
+   "TM_abstain_reasons": {
+    "abstain_small_deficit": 68,
+    "ok": 16,
+    "abstain_infinite": 5,
+    "abstain_wide": 1
+   }
+  }
+ }
+}

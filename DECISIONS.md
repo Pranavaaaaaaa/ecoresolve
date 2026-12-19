@@ -160,3 +160,47 @@ Only P202010 has usable baselines (the 1999 and 2000 windows lack 8-year Landsat
   clusters; 4 forward-chain test clusters.
 - One trajectory-model family, one fitting pass, with acceptance and failure rules fixed in protocol §3.3.
 - Global: Option A, as chosen by the strategist.
+
+**D-028 · 2026-12-19 · Denominator labels corrected; estimates unchanged.**
+- The Phase-2B `right_censored_any` was counted over P0 rows and all windows. It is renamed, and
+  `censored_any_within_P1` (= P1 − P2) is added.
+- M0 recomputed with full interval fields reproduces Phase 2B row for row.
+- Wording corrected:
+  - "false-positive rate" is not the share of false calls (the false-discovery proportion is reported separately);
+  - "false disturbance" becomes "impact flags in non-drought windows".
+
+**D-029 · 2026-12-19 · One follow-up clock per purpose.**
+- Retrospective description uses t0 = end + 1.
+- Forecasting uses issue = end + 4 (IMD).
+- The "8 vs 9 clusters" difference was the audit's end + 2 clock (E201508).
+- Placebo P199807 uses a post-onset cohort map (2000). It is flagged and excluded from any confirmatory use.
+
+**D-030 · 2026-12-19 · Hindcast verdict: inconclusive.**
+- By the pre-declared rule, H1 > H0 is stable.
+- But a post-hoc cluster-level deletion flips the tall-tree ordering, and a pixel-weighted historical rate recovers
+  most of H1's advantage.
+- No claim of skill. The sensor-era confound in the base rate is recorded.
+
+**D-031 · 2026-12-19 · Zone mapping.**
+- Blocks were mapped to official agro-climatic zones (Revenue/KSNDMC Table 1 × geoBoundaries ADM3), using
+  parent-taluk crosswalks for post-2018 taluks (flagged uncertain).
+- Development group names are historical IDs, not zones.
+- Northern Dry, NE Dry and Central Dry share zones with locked districts, so no independent zone-transfer claim is
+  possible for those zones.
+- X11 is inside the 10 km buffer of Raichur (4.9 km): Raichur pixels within 10 km of X11 are excluded from final
+  testing.
+
+**D-032 · 2026-12-19 · Global Option A completion.**
+- The 17 undetermined cells were re-screened (native CHIRPS 0.05° → 0.25°; ERA5 via Open-Meteo for boreal); all pass.
+- Original outcomes are retained as columns, and the data source is flagged per cell.
+- Holdout realms unchanged.
+
+**D-033 · 2026-12-19 · Trajectory experiment verdict.**
+- The frozen rules accept TM for a future phase; C0 fails and is archived.
+- TM is **not** carried into forecasting:
+  - its simulator amplitude (2.5 z) far exceeds real block-mean deficits (0.9 z NDVI, 0.5 z NDMI), so 74% of real
+    drought block-windows abstain;
+  - the real placebo rule passed by a margin of one call;
+  - no moisture-later call was made, and greenness-later calls are not drought-specific.
+- Any further TM work needs a new, separately frozen simulator calibrated to real amplitudes and cross-correlations.
+- Evidence: `reports/phase2c_trajectory_scorecard.md`.

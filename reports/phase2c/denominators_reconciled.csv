@@ -1,0 +1,5 @@
+kind,scope,windows,rows,P0,impacted_G,impacted_M,P1,converted_next_epoch_P0,converted_next_epoch_P1,both_recovered,G_recovered_M_censored,G_censored_M_recovered,both_censored,P2_both_recovered,censored_any_within_P1,censored_any_over_P0_(2B_field),sum_states_equals_P1
+drought,all_windows,22,219136,144600,71271,54349,44750,4048,1150,40061,581,1311,2797,40061,4689,11760,True
+drought,analysis_windows,14,150528,112432,61942,48275,40907,3209,1063,39064,445,757,641,39064,1843,3258,True
+placebo,all_windows,20,206848,115250,19440,20154,11301,2297,221,9647,398,502,754,9647,1654,3479,True
+placebo,analysis_windows,20,206848,115250,19440,20154,11301,2297,221,9647,398,502,754,9647,1654,3479,True

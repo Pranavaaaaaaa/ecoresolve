@@ -1,0 +1,38 @@
+{
+ "consistency_with_phase2b": {
+  "rows_recomputed": 425984,
+  "rows_phase2b": 425984,
+  "only_in_one": 0,
+  "baseline_ok_rows_compared": 324576,
+  "status_mismatch": 0,
+  "lag_bound_mismatch": 0
+ },
+ "unique_records": true,
+ "unique_records_phase2b_all_methods": true,
+ "common_sample": {
+  "M0_P1_pixelwindows": 52208,
+  "M2_P1": 23283,
+  "M3_P1": 36718,
+  "pixelwindows_all_three_methods": 227682,
+  "P1_under_all_three": 18440,
+  "M0_rows_without_M2_or_M3_window": 0
+ },
+ "m0_interval_checks_real": {
+  "G_recovered": 49554,
+  "G_zero_width_share": 0.6574444040844332,
+  "G_width_median": 0.0,
+  "G_width_p90": 4.0,
+  "G_width_gt3_share": 0.13223957702708156,
+  "G_negative_width": 0,
+  "M_recovered": 49970,
+  "M_zero_width_share": 0.6535121072643586,
+  "M_width_median": 0.0,
+  "M_width_p90": 4.0,
+  "M_width_gt3_share": 0.12441464878927357,
+  "M_negative_width": 0
+ },
+ "valid_obs_exposure8_median": {
+  "drought": 6.0,
+  "placebo": 6.0
+ }
+}

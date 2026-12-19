@@ -54,9 +54,20 @@ Legend: [x] done (artefact exists) · [~] partial · [ ] open · (B-n) blocked, 
 - [x] Revised H1a on 31 blocks → `reports/revised_h1a_results.md`
 - [x] Literature + novelty update (11 new works) → `research/updated_novelty_assessment.md`
 - [x] Global benchmark design + 48-cell screen → `research/global_benchmark_design.md` (awaiting approval, B-14)
-- [ ] (B-13) Taluk-level ACZ boundaries; (B-6) Roy et al. 1985–2005 LULC for a plantation class
-- [ ] Structural recovery-trajectory model (proposed next phase; not authorised)
-- [ ] Full-resolution rainfall screening of undetermined global cells (needs approval of option A, §4.5)
+- [~] (B-13) Taluk-level ACZ mapping done from Revenue/KSNDMC Table 1 (Phase 2C); official polygons pending. (B-6) Roy et al. 1985–2005 LULC for a plantation class
+- [x] Bounded recovery-trajectory experiment (Phase 2C, one frozen pass) → `reports/phase2c_trajectory_scorecard.md`
+- [x] Full-resolution rainfall screening of the 17 undetermined global cells (Option A, Phase 2C)
+
+## Phase 2C — reconciliation + bounded experiments (authorised 2026-12-19)
+- [x] Frozen protocol + split manifest before modelling (`research/phase2c_protocol.md`, `configs/phase2c_split_manifest.json`; commit 109b103)
+- [x] Lock-integrity audit (metadata only) → `reports/phase2c/lock_*.csv`
+- [x] §1 reconciliation → `reports/phase2c_reconciliation.md`, `research/phase2c_data_dictionary.md`
+- [x] Conditional hindcast (preconditions, forward chain, LOCO) → `reports/phase2c_hindcast_pilot.md`
+- [x] Trajectory experiment scorecard + real placebo check → `reports/phase2c_trajectory_scorecard.md`
+- [x] Global Option A re-screen + planning audit → `research/global_benchmark_design.md` §4.6
+- [x] Taluk / zone crosswalk → `reports/phase2c/block_taluk_zone.csv`
+- [x] Methods-paper claim/evidence/limitation table → `research/methods_paper_evidence_table.md`
+- [ ] Decide (strategist): methods paper vs impact-occurrence forecasting vs stop (RESEARCH_HANDOVER §11)
 
 ## Phase 3+ (not started; order per docs/master_prompt.md §23)
 - [ ] Baselines (seasonal, persistence, KM, Cox, RSF, discrete-time hazard GBM)

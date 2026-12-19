@@ -1,0 +1,23 @@
+stratum,region,episode_id,P0_stratum_pixels,baseline_ok,lost: not impacted in both indices before issue,lost: joint recovery already confirmed before issue,lost: competing change (next-epoch cropland/built),lost: no observation before issue,joint_n,joint_confirmed,joint_unresolved,joint_non_recovery
+mixed_shortveg_dense,dev_central_dry,E200305,5272,5272,5143.0,0.0,3.0,1.0,125,58,37,30
+mixed_shortveg_dense,dev_central_dry,E200610,5208,5208,4605.0,12.0,3.0,0.0,588,435,34,119
+mixed_shortveg_dense,dev_central_dry,E201611,4913,4913,2194.0,476.0,119.0,0.0,2124,1876,0,248
+mixed_shortveg_dense,dev_eastern_dry,E200210,8677,8677,4292.0,312.0,110.0,0.0,3963,2904,260,799
+mixed_shortveg_dense,dev_eastern_dry,E201701,7984,7984,7581.0,6.0,29.0,0.0,368,295,8,65
+mixed_shortveg_dense,dev_eastern_dry,E201811,7984,7984,4680.0,358.0,119.0,0.0,2827,2708,0,119
+mixed_shortveg_dense,dev_ne_dry,E200106,3533,2601,2566.0,0.0,0.0,0.0,35,4,1,30
+mixed_shortveg_dense,dev_ne_dry,E200411,3533,798,641.0,0.0,5.0,0.0,152,105,5,42
+mixed_shortveg_dense,dev_ne_dry,E200608,3468,1016,969.0,0.0,1.0,0.0,46,21,6,19
+mixed_shortveg_dense,dev_ne_dry,E201612,3301,3301,3001.0,10.0,25.0,0.0,265,238,0,27
+mixed_shortveg_dense,dev_ne_dry,E201810,3301,3301,2826.0,68.0,22.0,0.0,385,367,1,17
+tall_tree,dev_central_dry,E200305,1519,1519,1477.0,0.0,0.0,0.0,42,16,21,5
+tall_tree,dev_central_dry,E200610,1548,1548,1131.0,3.0,0.0,0.0,414,321,38,55
+tall_tree,dev_central_dry,E201611,1568,1568,766.0,324.0,0.0,0.0,478,460,0,18
+tall_tree,dev_eastern_dry,E200210,3652,3652,684.0,221.0,1.0,0.0,2746,1646,330,770
+tall_tree,dev_eastern_dry,E201701,3516,3516,3337.0,0.0,0.0,0.0,179,151,17,11
+tall_tree,dev_eastern_dry,E201811,3516,3516,1309.0,535.0,0.0,0.0,1672,1406,1,265
+tall_tree,dev_ne_dry,E200106,1707,1394,1341.0,0.0,0.0,0.0,53,0,1,52
+tall_tree,dev_ne_dry,E200411,1707,1008,307.0,1.0,0.0,0.0,700,440,123,137
+tall_tree,dev_ne_dry,E200608,1706,964,766.0,0.0,0.0,0.0,198,84,0,114
+tall_tree,dev_ne_dry,E201612,1712,1712,1691.0,2.0,0.0,0.0,19,15,0,4
+tall_tree,dev_ne_dry,E201810,1712,1712,677.0,14.0,7.0,0.0,1014,1012,0,2

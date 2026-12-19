@@ -1,0 +1,78 @@
+{
+  "artefact": "global_screening_phase2c_optionA",
+  "created_utc": "2026-12-19T03:42:19+00:00",
+  "sources": [
+    {
+      "name": "CHIRPS v3 monthly COGs (native 0.05 deg)",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/global/cogs/chirps-v3.0.2000.01.cog",
+      "licence": "CC BY 4.0",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "ERA5 daily precipitation via Open-Meteo archive API (model era5)",
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "licence": "ERA5: Copernicus licence; Open-Meteo data CC BY 4.0",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "ESA CCI LC 2000 / MODIS MCD64A1 / Landsat STAC metadata (Planetary Computer)",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "RESOLVE Ecoregions 2017",
+      "licence": "CC BY 4.0"
+    }
+  ],
+  "parameters": {
+    "original_draw_seed": 20261218,
+    "stage2_rules": "a: >=3 episodes fu12; b: woody2000 >= 0.15; c: clear >= 8/yr; d: low-obs run <= 5 (boreal 7)",
+    "holdout_realms": {
+      "tropical_rainforest": "Australasia",
+      "savanna": "Australasia",
+      "mediterranean": "Australasia",
+      "temperate_forest": "Nearctic",
+      "boreal": "Nearctic",
+      "tropical_dry_forest": "Neotropic"
+    },
+    "counts_original": {
+      "pass": 19,
+      "undetermined": 17,
+      "fail": 12
+    },
+    "counts_phase2c": {
+      "pass": 36,
+      "fail": 12
+    },
+    "changed": 17,
+    "planning_cells": 36
+  },
+  "outputs": [
+    {
+      "path": "data/processed/global_design/phase2c_rescreen.csv",
+      "sha256": "17201543d011c8f38f871ba3f8b6488b9cdf573f8b33b3ba7a27b7cd378f2966"
+    },
+    {
+      "path": "data/processed/global_design/phase2c_planning_audit.csv",
+      "sha256": "3f11b8b81d0d4032e9103344f44b18ce896ddbfd7e904fa7d3da08ffd9936685"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows 11",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": "SCREENING ONLY (retrospective rainfall; not origin-safe features). No 30 m vegetation extraction outside Karnataka."
+}

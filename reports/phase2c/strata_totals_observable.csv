@@ -1,0 +1,11 @@
+kind,obs_stratum,P0,P1
+drought,dry_season_green_woody,5677,2790
+drought,other_tree,349,118
+drought,probable_short_woody,10008,1299
+drought,tall_tree,25013,12073
+drought,uncertain_mixed,71385,24627
+placebo,dry_season_green_woody,6071,1071
+placebo,other_tree,356,49
+placebo,probable_short_woody,9961,209
+placebo,tall_tree,26065,3159
+placebo,uncertain_mixed,72797,6813

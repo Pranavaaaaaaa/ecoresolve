@@ -63,3 +63,22 @@
 - New reports: measurement_model_comparison.md, revised_h1a_results.md; vegetation_strata_audit.md.
 - Local commits only (checkpoint 75f9cee + final); nothing pushed.
 
+
+## 2026-12-19 — Phase 2C (strategist review: close the moisture-later hypothesis; reconcile; bounded experiments)
+- Protocol and split manifest frozen **before** modelling (commit 109b103; D-027). Mysore and Chamarajanagar are
+  locked. Metadata-only lock audit: 0 blocks inside locked footprints; X11 lies 4.9 km from Raichur (buffer breach,
+  recorded in the exposure register); 2 inspected-value exposures in development footprints (Phase-1 site stats,
+  Phase-2 one-day pairs).
+- §1 reconciliation (`scripts/phase2c_reconcile.py`): M0 reproduced row for row; denominator labels corrected (D-028);
+  endpoint × horizon tables; cluster clock (D-029); cohort and baseline audit; methods on a common sample; matched
+  drought − placebo contrast (≈ 0 for every method); impact contrast at equal exposure (21.7% vs 5.8%,
+  event-balanced); FPR vs false-discovery proportion.
+- New tested modules: `recovery/endpoints.py` and `recovery/trajectory.py`; new tests in `tests/test_endpoints.py` and
+  `tests/test_trajectory.py`.
+- Conditional hindcast (`scripts/phase2c_hindcast.py`): all preconditions pass, including a full-pipeline cutoff
+  rebuild (22,109/22,109 identical); verdict inconclusive (D-030).
+- Bounded trajectory experiment (`scripts/phase2c_trajectory_experiment.py`): 14 frozen scenarios × 5 repetitions × 60
+  blocks on real masks, then one real-data pass.
+- Taluk/zone mapping (`scripts/phase2c_taluk_mapping.py`; Revenue/KSNDMC Table 1; D-031).
+- Global Option A: 17 undetermined cells re-screened (native CHIRPS; ERA5 via Open-Meteo for boreal) plus a planning
+  audit (`scripts/phase2c_global_rescreen.py`; D-032).

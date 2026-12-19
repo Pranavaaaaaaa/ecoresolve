@@ -1,0 +1,3 @@
+kind,P0_eligible_woody_baseline,P1_impacted_both,P2_both_recovered,right_censored_any
+drought,144600,44750,40061,11760
+placebo,115250,11301,9647,3479

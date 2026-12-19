@@ -1,0 +1,6 @@
+agro_climatic_zone,development_blocks,blocks,locked_districts_in_same_zone,independent_zone_transfer_possible
+1 North Eastern Transition,2,"X08,X09",none,True
+2 North Eastern Dry,3,"X13,X14,X15",Raichur (holdout_ne_dry_raichur),False
+3 Northern Dry,4,"X10,X11,X12,X16",Bijapur (holdout_northern_dry); Bagalkot (holdout_northern_dry); Gadag (holdout_northern_dry); Raichur (holdout_ne_dry_raichur); Davanagere (holdout_central_dry_davanagere),False
+4 Central Dry,6,"X01,X02,X03,X04,X05,X07",Davanagere (holdout_central_dry_davanagere); Chikmagalur (external_western_ghats),False
+5 Eastern Dry,16,"B00,B01,B02,B03,B04,B05,B06,B07,B08,B09,B10,B11,X00,X06,X17,X18",none,True

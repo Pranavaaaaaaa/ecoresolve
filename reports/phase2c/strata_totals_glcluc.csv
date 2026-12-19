@@ -1,0 +1,15 @@
+kind,stratum,rows,baseline_ok,P1
+drought,built,4731,4418,1006
+drought,cropland,23055,22060,5209
+drought,other,412,355,69
+drought,shortveg_dense,78563,71385,24627
+drought,shortveg_open,10657,10008,1299
+drought,tree_short,397,358,119
+drought,tree_tall,32713,30681,14862
+placebo,built,6324,4458,304
+placebo,cropland,29545,23058,2225
+placebo,other,539,313,11
+placebo,shortveg_dense,111514,72797,6813
+placebo,shortveg_open,14006,9961,209
+placebo,tree_short,514,366,49
+placebo,tree_tall,44406,32126,4230

@@ -1,0 +1,8 @@
+{
+ "n_cells": 36,
+ "bretherton_neff": 17.991823605396323,
+ "mean_abs_pairwise_r": 0.12508176238729674,
+ "max_pairwise_r": 0.9355893205513854,
+ "mean_r_same_realm": 0.08749721096579618,
+ "mean_r_different_realm": -0.00693415351603589
+}

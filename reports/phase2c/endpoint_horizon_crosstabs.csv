@@ -1,0 +1,93 @@
+kind,h,table,G,M,n
+drought,3,G x M,not_recovered_through_h,not_recovered_through_h,9380
+drought,3,G x M,not_recovered_through_h,recovered_by_h,3836
+drought,3,G x M,not_recovered_through_h,unresolved,1452
+drought,3,G x M,recovered_by_h,not_recovered_through_h,2799
+drought,3,G x M,recovered_by_h,recovered_by_h,17533
+drought,3,G x M,recovered_by_h,unresolved,1034
+drought,3,G x M,unresolved,not_recovered_through_h,713
+drought,3,G x M,unresolved,recovered_by_h,964
+drought,3,G x M,unresolved,unresolved,3196
+drought,3,paired,not_both_through_h,,18180
+drought,3,paired,both_recovered_by_h,,17533
+drought,3,paired,unresolved,,5194
+drought,3,follow_up_shorter_than_h,,,0
+placebo,3,G x M,not_recovered_through_h,not_recovered_through_h,4091
+placebo,3,G x M,not_recovered_through_h,recovered_by_h,1172
+placebo,3,G x M,not_recovered_through_h,unresolved,365
+placebo,3,G x M,recovered_by_h,not_recovered_through_h,638
+placebo,3,G x M,recovered_by_h,recovered_by_h,2605
+placebo,3,G x M,recovered_by_h,unresolved,81
+placebo,3,G x M,unresolved,not_recovered_through_h,427
+placebo,3,G x M,unresolved,recovered_by_h,361
+placebo,3,G x M,unresolved,unresolved,1561
+placebo,3,paired,not_both_through_h,,6693
+placebo,3,paired,both_recovered_by_h,,2605
+placebo,3,paired,unresolved,,2003
+placebo,3,follow_up_shorter_than_h,,,0
+drought,6,G x M,not_recovered_through_h,not_recovered_through_h,3595
+drought,6,G x M,not_recovered_through_h,recovered_by_h,3239
+drought,6,G x M,not_recovered_through_h,unresolved,504
+drought,6,G x M,recovered_by_h,not_recovered_through_h,1652
+drought,6,G x M,recovered_by_h,recovered_by_h,29672
+drought,6,G x M,recovered_by_h,unresolved,518
+drought,6,G x M,unresolved,not_recovered_through_h,194
+drought,6,G x M,unresolved,recovered_by_h,546
+drought,6,G x M,unresolved,unresolved,987
+drought,6,paired,both_recovered_by_h,,29672
+drought,6,paired,not_both_through_h,,9184
+drought,6,paired,unresolved,,2051
+drought,6,follow_up_shorter_than_h,,,0
+placebo,6,G x M,not_recovered_through_h,not_recovered_through_h,2570
+placebo,6,G x M,not_recovered_through_h,recovered_by_h,923
+placebo,6,G x M,not_recovered_through_h,unresolved,175
+placebo,6,G x M,recovered_by_h,not_recovered_through_h,552
+placebo,6,G x M,recovered_by_h,recovered_by_h,4589
+placebo,6,G x M,recovered_by_h,unresolved,167
+placebo,6,G x M,unresolved,not_recovered_through_h,444
+placebo,6,G x M,unresolved,recovered_by_h,486
+placebo,6,G x M,unresolved,unresolved,1395
+placebo,6,paired,not_both_through_h,,4664
+placebo,6,paired,both_recovered_by_h,,4589
+placebo,6,paired,unresolved,,2048
+placebo,6,follow_up_shorter_than_h,,,0
+drought,12,G x M,not_recovered_through_h,not_recovered_through_h,1577
+drought,12,G x M,not_recovered_through_h,recovered_by_h,1649
+drought,12,G x M,not_recovered_through_h,unresolved,23
+drought,12,G x M,recovered_by_h,not_recovered_through_h,1075
+drought,12,G x M,recovered_by_h,recovered_by_h,36470
+drought,12,G x M,recovered_by_h,unresolved,29
+drought,12,G x M,unresolved,not_recovered_through_h,18
+drought,12,G x M,unresolved,recovered_by_h,49
+drought,12,G x M,unresolved,unresolved,17
+drought,12,paired,both_recovered_by_h,,36470
+drought,12,paired,not_both_through_h,,4342
+drought,12,paired,unresolved,,95
+drought,12,follow_up_shorter_than_h,,,0
+placebo,12,G x M,not_recovered_through_h,not_recovered_through_h,1042
+placebo,12,G x M,not_recovered_through_h,recovered_by_h,567
+placebo,12,G x M,not_recovered_through_h,unresolved,8
+placebo,12,G x M,recovered_by_h,not_recovered_through_h,503
+placebo,12,G x M,recovered_by_h,recovered_by_h,9020
+placebo,12,G x M,recovered_by_h,unresolved,30
+placebo,12,G x M,unresolved,not_recovered_through_h,36
+placebo,12,G x M,unresolved,recovered_by_h,15
+placebo,12,G x M,unresolved,unresolved,80
+placebo,12,paired,both_recovered_by_h,,9020
+placebo,12,paired,not_both_through_h,,2156
+placebo,12,paired,unresolved,,125
+placebo,12,follow_up_shorter_than_h,,,0
+drought,24,G x M,recovered_by_h,recovered_by_h,39064
+drought,24,G x M,recovered_by_h,unresolved,445
+drought,24,G x M,unresolved,recovered_by_h,757
+drought,24,G x M,unresolved,unresolved,641
+drought,24,paired,both_recovered_by_h,,39064
+drought,24,paired,unresolved,,1843
+drought,24,follow_up_shorter_than_h,,,40907
+placebo,24,G x M,recovered_by_h,recovered_by_h,9647
+placebo,24,G x M,recovered_by_h,unresolved,398
+placebo,24,G x M,unresolved,recovered_by_h,502
+placebo,24,G x M,unresolved,unresolved,754
+placebo,24,paired,both_recovered_by_h,,9647
+placebo,24,paired,unresolved,,1654
+placebo,24,follow_up_shorter_than_h,,,11301

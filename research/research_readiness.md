@@ -52,3 +52,15 @@ discordance statistics on real data, labelled as pilot.
 | Drought-specific signal | REAL: joint-impact rate 30.9% in drought vs 9.8% in placebo windows | **PASS** for impact detection |
 | Drought-specific recovery asymmetry | REAL: A₂ drought ≈ placebo under every method; no moisture-later pattern | **Not detected** |
 | **Readiness for predictive modelling** | — | **Not for paired lag forecasting.** Possible for impact/recovery *occurrence* (§ RESEARCH_HANDOVER recommendation) |
+
+## Phase-2C gate update (2026-12-19)
+| criterion | evidence | status |
+|---|---|---|
+| Lock integrity | Metadata-only audit: 0 dev blocks in locked footprints; X11 4.9 km from Raichur (exclusion recorded); 2 inspected-value exposures, both in development footprints | **PASS with recorded exceptions** |
+| Label and denominator integrity | M0 reproduced row for row; paired states partition P1; the 11,760 figure was a P0-level count | **PASS** (labels corrected, estimates unchanged) |
+| Drought-specific recovery asymmetry | Matched drought − placebo A₂ ≈ 0 for M0/M2/M3, stable under leave-one-event-out and leave-one-placebo-out | **Not detected**; hypothesis closed |
+| Drought-specific impact | 21.7% vs 5.8% event-balanced, equal exposure, matched observation opportunity | **PASS** (descriptive) |
+| Block-mean timing model (TM) | Synthetic acceptance rules all pass; real abstention 74%; placebo rule 0.089 against a 0.10 limit | **Conditional**: method promising, real applicability low |
+| Hindcast skill (6-month joint recovery) | Feasible target; H1 > H0 by the pre-declared rule, but flips at cluster level and mostly reflects weighting | **INCONCLUSIVE** |
+| Independent events | Karnataka 9 clusters (N_eff 1.4); global screen N_eff about 18 of 36 cells | Global design adds independence; Karnataka alone does not |
+| **Readiness for expanded recovery forecasting** | — | **Not yet justified** (RESEARCH_HANDOVER §11) |

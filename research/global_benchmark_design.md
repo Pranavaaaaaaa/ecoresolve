@@ -209,6 +209,104 @@ The hold-out proposal was written before screening. The screening outcomes per h
     screenable realms for a realm-level split.
 - Option (A) costs about 1 h of compute and no money.
 
+### 4.6 Phase-2C completion under Option A (strategist decision; screening only, 2026-12-19)
+**Code and outputs.**
+- **Script:** `scripts/phase2c_global_rescreen.py`.
+- **Outputs:**
+  - `data/processed/global_design/phase2c_rescreen.csv`, the **revised screening manifest table**: every original
+    column is kept and the new columns are added;
+  - `phase2c_planning_audit.csv`;
+  - `phase2c_dependence.json`;
+  - `phase2c_native_vs_overview_check.csv`;
+  - the manifest `phase2c_screening_manifest.json`.
+
+**Unchanged:** the six biome groups, the original draw (seed 20261218), the Stage-2 rules a–d and the held-out realms.
+
+**Reconciliation of §4.2/§4.4 (no silent replacement).**
+- **"Coastal/island" vs undetermined.** 19 cells carry "coastal/island: not screenable at 0.4°". 4 of them were
+  **fail** on other rules: woody cover < 0.15 for the Sahel savanna, the NZ temperate cell and two Lesser-Sunda dry
+  forests. So 15 coastal cells were *undetermined*. Add the 2 boreal cells above 60° N (no CHIRPS) for **17
+  undetermined**.
+- **Boreal holdout.** The Nearctic holdout already had a passing cell at (−66.5, 55.5). The Nearctic cell at
+  (−75.5, 56.5) and **both Palearctic development candidates** were undetermined.
+
+**Re-screen.**
+- **Non-boreal cells:** CHIRPS v3 at native 0.05° in the same 2° × 2° window. Land-only native pixels (valid in every
+  month) are averaged to 0.25° cells (≥ 13 of 25 land pixels), giving 39–64 cells per window.
+- **Boreal cells, all 4:** ERA5 daily precipitation (Open-Meteo archive, model `era5`; anonymous; only coordinates
+  sent) on a 3 × 3 land-point grid, summed to months. The rule is the same: SPI-6 with a 1981–2010 reference,
+  ≥ 50% of cells < −1, merge gap 2, ≥ 2 months.
+- The two Nearctic boreal cells were also screened with native CHIRPS, as a data-source sensitivity.
+- **These are screening rainfall products, not origin-safe forecast features**; origin-safe feature design is a later,
+  separate task.
+
+**Results: all 17 undetermined cells pass Stage 2.** Stage 2 is now **36 pass and 12 fail**. No originally passing or
+failing cell changed.
+
+| biome | pass in held-out realm | development realms with ≥ 1 pass |
+|---|---|---|
+| tropical rainforest | Australasia 2 | Indomalayan, Neotropic, Palearctic |
+| savanna | Australasia 2 (**both were undetermined**) | Afrotropic, Neotropic |
+| Mediterranean | Australasia 2 (**both were undetermined**) | Afrotropic, Nearctic, Neotropic, Palearctic |
+| temperate forest | Nearctic 2 | Australasia, Neotropic, Palearctic |
+| boreal | Nearctic 2 | **Palearctic 2** (ERA5 only) |
+| tropical dry forest | Neotropic 2 | Afrotropic, Indomalayan |
+
+**Every Option-A realm split is now feasible at the screening stage.** No transfer test is marked infeasible.
+
+**Data-source sensitivity (flagged, not resolved).**
+- **Native vs overview CHIRPS** on one originally passing cell per biome (`phase2c_native_vs_overview_check.csv`):
+  - ≥ 12-month-follow-up episode counts (overview vs native) differ by 0–2: Mediterranean Afrotropic 8 vs 6,
+    savanna Afrotropic 7 vs 6, temperate Australasia 3 vs 4, tropical dry Indomalayan 4 vs 3, rainforest
+    Australasia 4 vs 4;
+  - onset dates shift by a few months.
+  - Stage-2 outcomes do not change, but the two resolutions are **not interchangeable** for event identity.
+- **Boreal, ERA5 vs CHIRPS:**
+  - (−66.5, 55.5): ERA5 3 episodes (3 with follow-up), CHIRPS 10 episodes (3); all 3 ERA5 onsets fall within
+    2 months of a CHIRPS onset.
+  - (−75.5, 56.5): ERA5 9 (6), CHIRPS 11 (4); 4 of 9 ERA5 onsets matched.
+  - As with CHIRPS vs IMD in Karnataka, **event identity depends on the product**. Boreal analyses should be run on
+    both and on consensus events.
+
+**Dependence.**
+- Regional SPI-6 (2000–2023) across the 36 passing cells: mean |r| 0.13, mean r 0.09 within a realm and −0.01 across
+  realms.
+- Bretherton N_eff ≈ **18 of 36**, against 1.35–1.41 for the three Karnataka regions.
+- The maximum pairwise r is 0.94, between neighbouring cells of one stratum.
+- Global sampling therefore buys genuinely more independent forcing than expansion within Karnataka. Pairs of cells
+  in the same stratum are not independent.
+
+**Planning audit for 8 blocks per feasible cell** (a planning target only; nothing extracted):
+- **Tall-tree feasibility.** Windows of about 1.8 km at ESA CCI 2000 (300 m) with ≥ 50% tree classes, at least 8 km
+  apart, greedy count:
+  - **33 of 36 cells can host 4 "tree-proxy" blocks**;
+  - the 3 that cannot are shrub-dominated Mediterranean cells: Renosterveld (20.5, −32.5) and Chilean Matorral ×2.
+    These must be planned with shrub strata only, or marked tall-tree-infeasible.
+  - The full 4 tree + 2 short/open + 2 mixed allocation is possible in 21 cells. Rainforest and some
+    temperate/boreal cells lack open short vegetation.
+  - CCI tree classes are only a proxy for GLCLUC tall tree at 30 m. Stage 3 must place blocks with GLCLUC.
+- **Sampling weights.** Cell inclusion probabilities are 2 / N_stratum (§3). Block inclusion probabilities within a
+  cell will be recorded at Stage 3, as in Karnataka.
+- **Fire** (MODIS MCD64A1 burned share of the 1° cell in 2008 and 2018):
+  - **Arnhem Land savanna (Australasia holdout): 52% burned in both years**, so annual fire dominates;
+  - Cerrado 6–14%; Madagascar dry forest 10–11%; Albany thicket 0–10%; Trans-Fly 0–9%; Humid Chaco 4–6%;
+    Indochina dry forests 1–6%; NE Siberian taiga (126.5, 65.5) 0–2%;
+  - all others < 1%.
+  - Fire-affected cells need fire masking and a fire-recovery estimand separate from drought. In the Arnhem cell,
+    drought recovery may not be separable from fire.
+  - One boreal cell (158.5, 68.5) has no MCD64A1 coverage read (NaN).
+- **Snow and low sun.** Months with < 1 expected clear observation (2013–2022): 2–4 in boreal cells, 2 in Baltic and
+  British Columbia cells, 0–4 elsewhere. Boreal winter months must be excluded from baselines and recovery tests.
+- **Six-month follow-up observability.** At the screening threshold (≥ 2 expected clear observations in the 6 months
+  after each episode end), every cell passes for every episode. **This metric is not discriminating.**
+  - The binding constraint is the monthly gap structure, already in rule (d).
+  - Stage 3 should use the Karnataka confirmation rule (2 consecutive valid months, gap ≤ 3) on real masks.
+- **Shortfalls:**
+  - tall-tree infeasibility in 3 Mediterranean cells;
+  - fire dominance in 1 savanna holdout cell;
+  - boreal event identity dependent on the product;
+  - and the realm holdouts rely on 2 cells each, from one stratum draw.
+
 ## 5. Computational requirements (estimated from measured Karnataka rates)
 | item | measured in Karnataka | global proposal |
 |---|---|---|
