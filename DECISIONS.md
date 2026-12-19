@@ -204,3 +204,13 @@ Only P202010 has usable baselines (the 1999 and 2000 windows lack 8-year Landsat
   - no moisture-later call was made, and greenness-later calls are not drought-specific.
 - Any further TM work needs a new, separately frozen simulator calibrated to real amplitudes and cross-correlations.
 - Evidence: `reports/phase2c_trajectory_scorecard.md`.
+
+**D-034 · 2026-12-19 · Phase-3 protocol freeze (before any international outcome).**
+- **Frozen artefacts:** `research/phase3_protocol.md`, `configs/phase3_manifest.json`,
+  `research/phase3_feature_availability.csv`, `data/processed/phase3/{cells_phase3.csv, lock_lists.json}`.
+- **Cells:** 24 development and 12 held-out, locked by biome × realm. All hashes match the screening manifests.
+- **Extraction:** only in the 24 development cells, 2002-06 … 2022-12.
+- **Target:** new joint NDVI+NDMI stress in six months, issued at fixed half-years from 2011.
+- **Models and decision rule:** fixed, with no model search.
+- **Karnataka:** debug only.
+- **Prior state:** previous commit 3c3ff0c; earlier manifests unchanged.

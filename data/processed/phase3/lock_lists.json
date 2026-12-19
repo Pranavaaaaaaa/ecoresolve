@@ -1,0 +1,338 @@
+{
+ "temporal_lock_from": "2023-06-01",
+ "phase3_extraction_end": "2022-12-31",
+ "international_test_cells": [
+  {
+   "cell_id": "boreal|Nearctic|-66.5|+55.5",
+   "bounds_lonlat": [
+    -67.0,
+    55.0,
+    -66.0,
+    56.0
+   ]
+  },
+  {
+   "cell_id": "boreal|Nearctic|-75.5|+56.5",
+   "bounds_lonlat": [
+    -76.0,
+    56.0,
+    -75.0,
+    57.0
+   ]
+  },
+  {
+   "cell_id": "mediterranean|Australasia|+135.5|-33.5",
+   "bounds_lonlat": [
+    135.0,
+    -34.0,
+    136.0,
+    -33.0
+   ]
+  },
+  {
+   "cell_id": "mediterranean|Australasia|+115.5|-27.5",
+   "bounds_lonlat": [
+    115.0,
+    -28.0,
+    116.0,
+    -27.0
+   ]
+  },
+  {
+   "cell_id": "savanna|Australasia|+131.5|-13.5",
+   "bounds_lonlat": [
+    131.0,
+    -14.0,
+    132.0,
+    -13.0
+   ]
+  },
+  {
+   "cell_id": "savanna|Australasia|+140.5|-8.5",
+   "bounds_lonlat": [
+    140.0,
+    -9.0,
+    141.0,
+    -8.0
+   ]
+  },
+  {
+   "cell_id": "temperate_forest|Nearctic|-82.5|+37.5",
+   "bounds_lonlat": [
+    -83.0,
+    37.0,
+    -82.0,
+    38.0
+   ]
+  },
+  {
+   "cell_id": "temperate_forest|Nearctic|-128.5|+54.5",
+   "bounds_lonlat": [
+    -129.0,
+    54.0,
+    -128.0,
+    55.0
+   ]
+  },
+  {
+   "cell_id": "tropical_dry_forest|Neotropic|-36.5|-7.5",
+   "bounds_lonlat": [
+    -37.0,
+    -8.0,
+    -36.0,
+    -7.0
+   ]
+  },
+  {
+   "cell_id": "tropical_dry_forest|Neotropic|-64.5|-18.5",
+   "bounds_lonlat": [
+    -65.0,
+    -19.0,
+    -64.0,
+    -18.0
+   ]
+  },
+  {
+   "cell_id": "tropical_rainforest|Australasia|+143.5|-6.5",
+   "bounds_lonlat": [
+    143.0,
+    -7.0,
+    144.0,
+    -6.0
+   ]
+  },
+  {
+   "cell_id": "tropical_rainforest|Australasia|+137.5|-2.5",
+   "bounds_lonlat": [
+    137.0,
+    -3.0,
+    138.0,
+    -2.0
+   ]
+  }
+ ],
+ "locked_strata_biome_x_realm": [
+  "boreal|Nearctic",
+  "mediterranean|Australasia",
+  "savanna|Australasia",
+  "temperate_forest|Nearctic",
+  "tropical_dry_forest|Neotropic",
+  "tropical_rainforest|Australasia"
+ ],
+ "karnataka_locked_regions": {
+  "holdout_northern_dry": {
+   "districts": [
+    "Bijapur",
+    "Bagalkot",
+    "Gadag"
+   ],
+   "role": "LOCKED final test"
+  },
+  "holdout_ne_dry_raichur": {
+   "districts": [
+    "Raichur"
+   ],
+   "role": "LOCKED final test"
+  },
+  "holdout_central_dry_davanagere": {
+   "districts": [
+    "Davanagere"
+   ],
+   "role": "LOCKED final test"
+  },
+  "external_western_ghats": {
+   "districts": [
+    "Kodagu",
+    "Chikmagalur",
+    "Shimoga",
+    "Uttara Kannada"
+   ],
+   "role": "LOCKED external transfer"
+  },
+  "locked_southern_dry": {
+   "districts": [
+    "Mysore",
+    "Chamarajanagar"
+   ],
+   "role": "LOCKED (newly locked in Phase 2C; previously rainfall/metadata screening only)"
+  }
+ },
+ "separation_rule_km": 10,
+ "separation_rule": "Any future final-test footprint must lie >= 10 km from the full polygon of every development footprint (Karnataka B00-B11, X00-X18 incl. X11, and every Phase-3 international block). X11 (Koppal) stays development; Raichur pixels within 10 km of X11's polygon are excluded from final tests.",
+ "quarantined_site_periods": [
+  {
+   "what": "Phase-1 site median NDVI/NDMI (data/processed/feasibility/landsat_pilot_scene_stats.parquet)",
+   "class": "INSPECTED VALUES",
+   "footprints": [
+    {
+     "site": "CHIK1",
+     "district": "Chikkaballapura",
+     "minx": 77.66997753926702,
+     "miny": 13.466317972027973,
+     "maxx": 77.68331178010472,
+     "maxy": 13.479655594405594
+    },
+    {
+     "site": "CHIT1",
+     "district": "Chitradurga",
+     "minx": 76.18629320000001,
+     "miny": 14.119746584723442,
+     "maxx": 76.1996268,
+     "maxy": 14.133083757682178
+    },
+    {
+     "site": "KOLA1",
+     "district": "Kolar",
+     "minx": 78.24001630573248,
+     "miny": 12.90380824,
+     "maxx": 78.25335054493985,
+     "maxy": 12.91714712
+    },
+    {
+     "site": "TUMK1",
+     "district": "Tumkur",
+     "minx": 76.78732907084371,
+     "miny": 13.238199402868318,
+     "maxx": 76.80066631541474,
+     "maxy": 13.25153543415906
+    }
+   ],
+   "period": "2023-06-01 .. end of archive",
+   "dependent_products": "none in 2B/2C/3 results; any composite or label using these site windows in the period is quarantined",
+   "action": "exclude the whole site-period from temporal testing"
+  },
+  {
+   "what": "Phase-2 one-day sensor pairs (data/processed/harmonization/pairs.csv, pair_pixels.parquet)",
+   "class": "INSPECTED VALUES (sensor comparison)",
+   "footprint": "pilot AOI = union bounds of Kolar + Chikkaballapura (development)",
+   "scene_ids": [
+    "LC08_L2SP_143050_20240303_02_T1",
+    "LC08_L2SP_143050_20240319_02_T1",
+    "LC08_L2SP_143050_20240404_02_T1",
+    "LC08_L2SP_143050_20250202_02_T1",
+    "LC08_L2SP_143050_20250423_02_T1",
+    "LC08_L2SP_143051_20240506_02_T1",
+    "LC08_L2SP_143051_20241216_02_T1",
+    "LC08_L2SP_144050_20230612_02_T1",
+    "LC08_L2SP_144050_20230815_02_T1",
+    "LC08_L2SP_144050_20240122_02_T1",
+    "LC08_L2SP_144050_20240326_02_T1",
+    "LC08_L2SP_144050_20240427_02_T1",
+    "LC08_L2SP_144050_20250124_02_T1",
+    "LC08_L2SP_144050_20250313_02_T1",
+    "LC08_L2SP_144050_20251210_02_T1",
+    "LC08_L2SP_144051_20230815_02_T1",
+    "LC08_L2SP_144051_20240207_02_T1",
+    "LC08_L2SP_144051_20240411_02_T1",
+    "LC08_L2SP_144051_20241207_02_T1",
+    "LC08_L2SP_144051_20251210_02_T1",
+    "LC09_L2SP_143050_20230613_02_T1",
+    "LC09_L2SP_143050_20240123_02_T1",
+    "LC09_L2SP_143050_20250314_02_T1",
+    "LC09_L2SP_143051_20230816_02_T1",
+    "LC09_L2SP_143051_20240208_02_T1",
+    "LC09_L2SP_143051_20240327_02_T1",
+    "LC09_L2SP_143051_20240412_02_T1",
+    "LC09_L2SP_143051_20240428_02_T1",
+    "LC09_L2SP_143051_20241208_02_T1",
+    "LC09_L2SP_143051_20250125_02_T1",
+    "LC09_L2SP_143051_20250314_02_T1",
+    "LC09_L2SP_143051_20251211_02_T1",
+    "LC09_L2SP_144050_20240302_02_T1",
+    "LC09_L2SP_144050_20240318_02_T1",
+    "LC09_L2SP_144050_20240403_02_T1",
+    "LC09_L2SP_144050_20240505_02_T1",
+    "LC09_L2SP_144050_20241215_02_T1",
+    "LC09_L2SP_144050_20250201_02_T1",
+    "LC09_L2SP_144050_20250422_02_T1",
+    "LE07_L2SP_143050_20230816_02_T1"
+   ],
+   "dates": [
+    "2023-06-12",
+    "2023-06-13",
+    "2023-08-15",
+    "2023-08-16",
+    "2024-01-22",
+    "2024-01-23",
+    "2024-02-07",
+    "2024-02-08",
+    "2024-03-02",
+    "2024-03-03",
+    "2024-03-18",
+    "2024-03-19",
+    "2024-03-26",
+    "2024-03-27",
+    "2024-04-03",
+    "2024-04-04",
+    "2024-04-11",
+    "2024-04-12",
+    "2024-04-27",
+    "2024-04-28",
+    "2024-05-05",
+    "2024-05-06",
+    "2024-12-07",
+    "2024-12-08",
+    "2024-12-15",
+    "2024-12-16",
+    "2025-01-24",
+    "2025-01-25",
+    "2025-02-01",
+    "2025-02-02",
+    "2025-03-13",
+    "2025-03-14",
+    "2025-04-22",
+    "2025-04-23",
+    "2025-12-10",
+    "2025-12-11"
+   ],
+   "period": "2023-06-01 .. 2025-12-31",
+   "dependent_products": "none (2B offsets fitted on 2013-04..2022-12 pairs)",
+   "action": "exclude these scene dates (both sensors) over the whole pilot AOI from temporal testing; lineage of the pair selection is not scene-complete, so the whole pilot-AOI period 2023-06..2025-12 is QUARANTINED"
+  },
+  {
+   "what": "Pilot cache scenes 2023-06..2023-10 (data/intermediate/benchmark/block_B*.npz)",
+   "class": "CACHED, UNINSPECTED",
+   "footprint": "12 pilot blocks B00-B11",
+   "period": "2023-06-01 .. 2023-10-31",
+   "action": "not inspected and not computed into labels; never re-read without the lock filter; no claim of a pristine archive"
+  }
+ ],
+ "taluk_working_assignments": [
+  {
+   "taluk": "Kolar Gold Fields",
+   "assigned": "Bangarapet",
+   "blocks": [
+    "B01"
+   ]
+  },
+  {
+   "taluk": "Kamalapur",
+   "assigned": "Gulbarga/Kalaburagi",
+   "blocks": [
+    "X15"
+   ]
+  },
+  {
+   "taluk": "Kurugodu",
+   "assigned": "Bellary/Ballari",
+   "blocks": [
+    "X16"
+   ]
+  },
+  {
+   "taluk": "Kanakagiri; Karatagi (two names, assigned separately)",
+   "assigned": "Gangawati/Gangavathi",
+   "blocks": [
+    "X11"
+   ]
+  },
+  {
+   "taluk": "Kukunoor/Kukanoor",
+   "assigned": "Yelburga",
+   "blocks": [
+    "X12"
+   ]
+  }
+ ],
+ "taluk_note": "Six names in five grouped entries; working assignments only (historical parent taluks); residual ambiguity: post-2018 taluk carve-outs may not follow parent zone boundaries. Development roles unchanged."
+}

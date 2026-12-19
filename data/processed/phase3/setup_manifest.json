@@ -1,0 +1,68 @@
+{
+  "artefact": "phase3_setup",
+  "created_utc": "2026-12-19T05:02:45+00:00",
+  "sources": [
+    {
+      "name": "global design draw + Phase-2C revised screening CSV",
+      "path": "data/processed/global_design/"
+    }
+  ],
+  "parameters": {
+    "previous_commit": "3c3ff0c",
+    "head_at_setup": "3c3ff0c",
+    "expected_dev": {
+      "tropical_rainforest": 5,
+      "tropical_dry_forest": 3,
+      "savanna": 3,
+      "mediterranean": 7,
+      "temperate_forest": 4,
+      "boreal": 2
+    },
+    "holdout_realms": {
+      "tropical_rainforest": "Australasia",
+      "savanna": "Australasia",
+      "mediterranean": "Australasia",
+      "temperate_forest": "Nearctic",
+      "boreal": "Nearctic",
+      "tropical_dry_forest": "Neotropic"
+    },
+    "draw_seed": 20261218,
+    "config_hashes": {
+      "configs/phase2c_split_manifest.json": "3223fe57104c8e9d86143db74715304bbc0da9eeea59299660fc47d20a4ea3cb",
+      "configs/expansion_regions.json": "c26656f3cf0f184279c840cb0f8792c4c9ae4edf76944e9fe2cb15382ed22793"
+    }
+  },
+  "outputs": [
+    {
+      "path": "data/processed/phase3/cells_phase3.csv",
+      "sha256": "d591f250eef4c6defe788fd5b4c9d87cf5d1a91a502ad730b2dbff6257ac408a"
+    },
+    {
+      "path": "data/processed/phase3/lock_lists.json",
+      "sha256": "84c6b27d4eb7eae0e8ee6a4a79ef7d0cc1247b12d11a0a747624a2726be792a3"
+    },
+    {
+      "path": "data/processed/phase3/input_hash_check.csv",
+      "sha256": "7551e9c7185e17f7fce7c8fb2018b89c3c88794e3d0a223aa791765b7da8a96c"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows 11",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": "Reconstructed from the saved draw; no redraw of failed cells."
+}

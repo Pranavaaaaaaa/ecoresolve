@@ -1,0 +1,17 @@
+feature,model_group,definition,source,native_resolution,last_admissible_month,publication_or_availability_lag,retrospective_product_note
+season_H2,observation,1 if the issue is 1 July,calendar,-,issue,none,-
+season_GS,observation,1 if the record is on a cell growing-season calendar,calendar rule from 2002-12..2010-11 masks,-,2010-11 (fixed before first issue),none,masks only; no index values
+oli_share_12m,observation,share of the block's valid pixel-months in cutoff-11..cutoff contributed by OLI/OLI-2 scenes,Landsat C2 L2 metadata + QA,30 m,cutoff = issue-2,C2 L2 scenes normally available within weeks; months <= issue-2 treated as complete,Collection 2 is a 2020+ reprocessing of the archive
+prior_valid_6m,observation,mean number of jointly valid months per risk pixel in cutoff-5..cutoff,Landsat C2 L2 QA,30 m,cutoff,as above,as above
+ref_opportunity,observation,mean over risk pixels and target calendar months of the share of reference years with a valid observation in that calendar month,Landsat C2 L2 QA (reference window),30 m,cutoff,as above,as above
+spi3_cutoff,rainfall,SPI-3 at the cutoff month (gamma; reference 1981-2010),CHIRPS v3 monthly native (non-boreal) / ERA5 via Open-Meteo (boreal),0.05 deg (~5 km) / 0.25 deg,cutoff,CHIRPS v3 final ~3rd week of the next month; ERA5T ~5 days,both are retrospective products (reprocessed); hindcast inputs only
+spi6_cutoff,rainfall,SPI-6 at the cutoff month (same reference),as above,as above,cutoff,as above,as above
+zG_recent3,spectral,mean NDVI seasonal z over risk-pixel valid observations in cutoff-2..cutoff (issue-time reference),Landsat C2 L2 (Jensen published harmonisation),30 m,cutoff,as Landsat,no local offset; no future pairs
+zM_recent3,spectral,mean NDMI seasonal z over risk-pixel valid observations in cutoff-2..cutoff,as above,30 m,cutoff,as Landsat,as above
+zG_slope6,spectral,OLS slope (z per month) of the monthly risk-pixel mean NDVI z over cutoff-5..cutoff (>= 3 months; else missing),as above,30 m,cutoff,as Landsat,as above
+zM_slope6,spectral,same for NDMI,as above,30 m,cutoff,as Landsat,as above
+stress_share_recent3,spectral,share of risk pixels with any valid observation <= -1 in either index in cutoff-2..cutoff,as above,30 m,cutoff,as Landsat,as above
+persistence_mid,M2a only,the block's most recent midpoint fraction whose target window ended <= cutoff,labels from earlier periods,30 m,cutoff,label complete when its window ends,-
+risk-set map,eligibility,GLCLUC tall tree (class 27..48) in the latest epoch <= issue year - 1,GLAD GLCLUC 2000-2020 v2,30 m (5-year epochs),epoch year <= issue year - 1,published 2022-2023 (after many issues),retrospective product used as a hindcast input; epoch rule prevents later epochs
+fire flag,labels / sensitivity only,MCD64A1 Burn_Date > 0 in the horizon; unmapped or missing = unknown,MODIS MCD64A1 v061,500 m,target window (label side only),~1-2 months,never a feature or an issue selector
+drought stratum,reporting / clustering only,cell regional SPI-6 episode overlapping the target window,CHIRPS v3 native / ERA5,0.05 / 0.25 deg,uses the target window (retrospective; never a feature),-,retrospective event definition only
