@@ -130,7 +130,7 @@ See `reports/phase6_access_audit.md`.
 
 - **Commits (local only):**
   - `b9c1b01`: Phase-6 freeze (protocol, config, schema, fingerprints, libraries, SYNTHETIC tests).
-  - The boundary commit follows; its id is recorded in `CHANGELOG.md` and `PROJECT_STATUS.md`.
+  - `2fa7a82`: Phase-6 boundary (all results, reports, ZIP, handover, records).
 - **Reproduce:** `reports/phase6_commands.md`.
 - **Progress records:** `PROJECT_STATUS.md`, `TASKS.md`, `BLOCKERS.md`, `DECISIONS.md` (D-046–D-048), `CHANGELOG.md`,
   `research/research_readiness.md` (gate G6).

@@ -18,7 +18,7 @@ of `RESEARCH_HANDOVER.md` and `reports/phase6_verdict.md`.
 - **Paper-only designs.** Validation design v2 (Part D) and manuscript draft 2.2 with Appendix C (Part E).
 - **Locks.** All unchanged; no network; nothing after 2022-12.
 - **Tests.** 245 passed, 1 skipped.
-- **Commits.** Freeze `b9c1b01`; boundary commit recorded in `CHANGELOG.md`.
+- **Commits.** Freeze `b9c1b01`; boundary `2fa7a82` (local only; not pushed).
 
 ---
 # Previous status: end of Phase 5 (kept for reference)
