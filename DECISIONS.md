@@ -313,3 +313,14 @@ Only P202010 has usable baselines (the 1999 and 2000 windows lack 8-year Landsat
   - The 1 m modal aggregation replaced 3 m sampling before scoring (tie quantisation).
   - 3 of 31 blocks are below 0.90 support.
 - **Freeze commit.** The id is recorded in the next commit (CHANGELOG).
+
+**D-044 · 2026-12-19 · Phase 5 design run: frozen shortlists hashed before the stress test (one deviation).**
+- **Freeze commit.** `0ab5db3`.
+- **Design stage.** Wrote all scores, selections, baselines and random draws, then `frozen_shortlists.json`
+  (SHA-256 86ad8e90…5c139fee).
+- **Deviation.** The run then failed while writing the provenance manifest (output paths were passed as dicts, a
+  bug).
+  - Only the manifest call was fixed (`scripts/phase5_run.py design_manifest`), which writes the manifest from the
+    existing files after verifying the hash.
+  - No selection was recomputed; the design stage refuses to run twice.
+- **Order.** The lists and hash are committed before any WorldCover 2021 score.

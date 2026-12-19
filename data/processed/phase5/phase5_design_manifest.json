@@ -1,0 +1,64 @@
+{
+  "artefact": "phase5_design_selection",
+  "created_utc": "2026-12-19T13:24:39+00:00",
+  "sources": [
+    {
+      "name": "GLCLUC 2020 cached block grids",
+      "path": "data/intermediate/benchmark"
+    },
+    {
+      "name": "WorldCover 2020 v100 aggregated grids",
+      "path": "data/intermediate/phase5/grids_*.npz"
+    }
+  ],
+  "parameters": {
+    "config": "configs/phase5_config.json",
+    "config_sha256": "a9ce0d1eb002e1f10962e823df80d347a30e4a7eefeda44c139b7953a675b510",
+    "frozen_sha256": "86ad8e90e8a8a36be3e5de3ef8cfce86d4d275a2d6e378a436c5666d5c139fee"
+  },
+  "outputs": [
+    {
+      "path": "data/processed/phase5/frozen_shortlists.json",
+      "sha256": "86ad8e90e8a8a36be3e5de3ef8cfce86d4d275a2d6e378a436c5666d5c139fee"
+    },
+    {
+      "path": "data/processed/phase5/frozen_shortlists.sha256",
+      "sha256": "88e352ff2e8a71f9fa0c5cdee69fa39658d6da0896aac50afc44878d4e1a4c2a"
+    },
+    {
+      "path": "data/processed/phase5/per_block_design.csv",
+      "sha256": "8c7667349374918ff3af751952ef012601c753518f2e553ee5b6e8169878836c"
+    },
+    {
+      "path": "data/processed/phase5/per_scenario_design.csv",
+      "sha256": "8329f6cef74ee9a694347c8d76b4967a77515a9179788262b2410b03e2f291e3"
+    },
+    {
+      "path": "data/processed/phase5/random_benchmark.json",
+      "sha256": "c27fb982ff4dc419718e2a0661d8354f92c9fd81e0f1f5cb6a8b43d572c2d384"
+    },
+    {
+      "path": "data/processed/phase5/selection_summary.json",
+      "sha256": "712cb8206da3d6d4a829bf779b377c36bad5e1eb7e6de1b4d9bd3523dfecdc42"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows 11",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": "EXPLORATORY planning on development blocks; mapped crop-tree proximity only; not agroforestry area."
+}

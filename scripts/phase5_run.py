@@ -148,6 +148,21 @@ def random_benchmark(ids, V, k, seed, draws):
     return out, sets
 
 
+def design_manifest() -> int:
+    """Provenance manifest of the design outputs (also runnable alone; verifies the frozen hash, recomputes nothing).
+    Deviation D-044: the first design run wrote every output, then failed here (outputs passed as dicts)."""
+    fz = load_frozen()
+    write_manifest(OUT / "phase5_design_manifest.json", artefact="phase5_design_selection",
+                   sources=[{"name": "GLCLUC 2020 cached block grids", "path": "data/intermediate/benchmark"},
+                            {"name": "WorldCover 2020 v100 aggregated grids", "path": "data/intermediate/phase5/grids_*.npz"}],
+                   parameters={"config": "configs/phase5_config.json", "config_sha256": fz["config_sha256"],
+                               "frozen_sha256": FROZEN_HASH.read_text().strip()},
+                   outputs=[FROZEN, FROZEN_HASH, OUT / "per_block_design.csv", OUT / "per_scenario_design.csv",
+                            OUT / "random_benchmark.json", OUT / "selection_summary.json"],
+                   notes="EXPLORATORY planning on development blocks; mapped crop-tree proximity only; not agroforestry area.")
+    return 0
+
+
 def stage_design() -> int:
     if FROZEN.exists():
         print("frozen lists already exist; design stage is run once (delete nothing, re-run refused)")
@@ -191,14 +206,7 @@ def stage_design() -> int:
                    "taluk_rerun": red["budgets"], "n_eligible": len(ids), "n_eligible_taluk_rerun": len(ids_r),
                    "excluded": t.loc[~t.eligible, ["block_id", "exclusion", "support_frac"]].to_dict("records")}
     (OUT / "selection_summary.json").write_text(json.dumps(sel_summary, indent=1, default=str))
-    write_manifest(OUT / "phase5_design_manifest.json", artefact="phase5_design_selection",
-                   sources=[{"name": "GLCLUC 2020 cached block grids", "path": "data/intermediate/benchmark"},
-                            {"name": "WorldCover 2020 v100 aggregated grids", "path": "data/intermediate/phase5/grids_*.npz"}],
-                   parameters={"config": "configs/phase5_config.json", "config_sha256": frozen["config_sha256"]},
-                   outputs=[{"path": str(p.relative_to(ROOT)).replace("\\", "/")} for p in
-                            (FROZEN, FROZEN_HASH, OUT / "per_block_design.csv", OUT / "per_scenario_design.csv",
-                             OUT / "random_benchmark.json", OUT / "selection_summary.json")],
-                   notes="EXPLORATORY planning on development blocks; mapped crop-tree proximity only; not agroforestry area.")
+    design_manifest()
     print("frozen sha256", h)
     print(json.dumps({k: {kk: d.get(kk) for kk in ("status", "minimax", "max_regret", "exact_ties_at_optimum",
                                                      "milp_agrees_on_objective")} for k, d in main["budgets"].items()}, indent=1))
@@ -271,9 +279,8 @@ def stage_stress() -> int:
                              "sha256_verified": results["frozen_sha256"]},
                             {"name": "WorldCover 2021 v200 aggregated grids", "path": "data/intermediate/phase5/grids_*.npz"}],
                    parameters={"config": "configs/phase5_config.json"},
-                   outputs=[{"path": "data/processed/phase5/per_block_stress_wc2021.csv"},
-                            {"path": "data/processed/phase5/per_scenario_stress_wc2021.csv"},
-                            {"path": "data/processed/phase5/stress_summary.json"}],
+                   outputs=[OUT / "per_block_stress_wc2021.csv", OUT / "per_scenario_stress_wc2021.csv",
+                            OUT / "stress_summary.json"],
                    notes="Descriptive stress test with a later map of shared lineage; not validation; no p-values.")
     print(json.dumps(results, indent=1))
     return 0
@@ -324,4 +331,5 @@ def stage_monitor() -> int:
 
 if __name__ == "__main__":
     stage = sys.argv[1] if len(sys.argv) > 1 else ""
-    sys.exit({"design": stage_design, "stress": stage_stress, "monitor": stage_monitor}.get(stage, lambda: 2)())
+    sys.exit({"design": stage_design, "design_manifest": design_manifest, "stress": stage_stress,
+              "monitor": stage_monitor}.get(stage, lambda: 2)())
