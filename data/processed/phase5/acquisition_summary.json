@@ -1,0 +1,100 @@
+{
+ "elapsed_s": 109.0,
+ "budget_s": 1200,
+ "requests": 127,
+ "failed_attempts": 0,
+ "budget_exhausted": false,
+ "missing": [],
+ "glcluc_registration_reads": [
+  {
+   "block_id": "B00",
+   "status": "ok",
+   "native_shape": [
+    78,
+    80
+   ],
+   "pixel_deg": [
+    0.00025,
+    -0.00025
+   ]
+  },
+  {
+   "block_id": "X00",
+   "status": "ok",
+   "native_shape": [
+    78,
+    79
+   ],
+   "pixel_deg": [
+    0.00025,
+    -0.00025
+   ]
+  }
+ ],
+ "files": [
+  "glcluc2020_native_B00.npz",
+  "glcluc2020_native_X00.npz",
+  "wc2020_B00.npz",
+  "wc2020_B01.npz",
+  "wc2020_B02.npz",
+  "wc2020_B03.npz",
+  "wc2020_B04.npz",
+  "wc2020_B05.npz",
+  "wc2020_B06.npz",
+  "wc2020_B07.npz",
+  "wc2020_B08.npz",
+  "wc2020_B09.npz",
+  "wc2020_B10.npz",
+  "wc2020_B11.npz",
+  "wc2020_X00.npz",
+  "wc2020_X01.npz",
+  "wc2020_X02.npz",
+  "wc2020_X03.npz",
+  "wc2020_X04.npz",
+  "wc2020_X05.npz",
+  "wc2020_X06.npz",
+  "wc2020_X07.npz",
+  "wc2020_X08.npz",
+  "wc2020_X09.npz",
+  "wc2020_X10.npz",
+  "wc2020_X11.npz",
+  "wc2020_X12.npz",
+  "wc2020_X13.npz",
+  "wc2020_X14.npz",
+  "wc2020_X15.npz",
+  "wc2020_X16.npz",
+  "wc2020_X17.npz",
+  "wc2020_X18.npz",
+  "wc2021_B00.npz",
+  "wc2021_B01.npz",
+  "wc2021_B02.npz",
+  "wc2021_B03.npz",
+  "wc2021_B04.npz",
+  "wc2021_B05.npz",
+  "wc2021_B06.npz",
+  "wc2021_B07.npz",
+  "wc2021_B08.npz",
+  "wc2021_B09.npz",
+  "wc2021_B10.npz",
+  "wc2021_B11.npz",
+  "wc2021_X00.npz",
+  "wc2021_X01.npz",
+  "wc2021_X02.npz",
+  "wc2021_X03.npz",
+  "wc2021_X04.npz",
+  "wc2021_X05.npz",
+  "wc2021_X06.npz",
+  "wc2021_X07.npz",
+  "wc2021_X08.npz",
+  "wc2021_X09.npz",
+  "wc2021_X10.npz",
+  "wc2021_X11.npz",
+  "wc2021_X12.npz",
+  "wc2021_X13.npz",
+  "wc2021_X14.npz",
+  "wc2021_X15.npz",
+  "wc2021_X16.npz",
+  "wc2021_X17.npz",
+  "wc2021_X18.npz"
+ ]
+}

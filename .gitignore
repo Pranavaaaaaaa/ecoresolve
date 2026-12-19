@@ -32,6 +32,8 @@ data/processed/phase3/*.parquet
 # Phase 4 small design and summary tables (held-out caches stay in data/intermediate/phase4/)
 !data/processed/phase4/
 data/processed/phase4/*.parquet
+# Phase 5 small planning tables (WorldCover windows stay in data/intermediate/phase5/)
+!data/processed/phase5/
 data/processed/feasibility/*.parquet
 !data/processed/feasibility/chirps_v3_district_monthly_precip.parquet
 !data/processed/feasibility/district_spi.parquet

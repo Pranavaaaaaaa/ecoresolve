@@ -1,0 +1,69 @@
+{
+ "phase": "5",
+ "title": "Survey prioritisation under land-cover map disagreement: mapped crop-tree proximity on the 31 Karnataka development blocks",
+ "status": "FROZEN before any proximity score, ranking or optimisation",
+ "estimand_name": "mapped crop-tree proximity",
+ "not_estimands": ["agroforestry area", "land suitable for conversion", "damage", "causal benefit", "planting recommendation", "regional prevalence"],
+ "universe": {
+  "blocks": "31 development blocks: B00-B11 (data/processed/benchmark/pilot_blocks.csv) and X00-X18 (data/processed/benchmark_v2/expansion_blocks.csv); original footprints and polygons only; no substitutes",
+  "site_unit": "sampling block (64 x 64 x 30 m = 1.92 km square, EPSG:32643, origin x0,y1); never a cadastral parcel or identified farm",
+  "cost": "equal per block",
+  "budgets": {"primary": 5, "sensitivity": [3, 8]}
+ },
+ "design_maps": {
+  "glcluc": {"product": "GLAD GLCLUC 2000-2020 v2, 2020 map, tile 20N_070E", "grid": "cached block grids data/intermediate/benchmark/block_*.npz key glcluc epoch 2020 (nearest native pixel centre)", "class_lookup": "glcluc"},
+  "wc2020": {"product": "ESA WorldCover 2020 v100 (Planetary Computer esa-worldcover, product_version 1.0.0)", "grid": "data/intermediate/phase5/grids_*.npz key wc2020", "class_lookup": "worldcover"}
+ },
+ "stress_map": {"wc2021": {"product": "ESA WorldCover 2021 v200 (product_version 2.0.0)", "role": "later descriptive stress test only; shares lineage with v100; algorithm changed; not independent truth and not a change measure", "grid": "grids_*.npz key wc2021"}},
+ "aggregation": {"worldcover": "area-weighted modal class on the 30 m block grid from 30 x 30 sample points per cell (1 m) mapped to the containing native ~10 m pixel; exact tie of the two largest counts -> unknown (254); any nodata sample -> missing (0); mixed fraction = 1 - modal share recorded", "glcluc": "native 0.00025 deg nearest pixel centre (cached); never upsampled from thinned 32 x 32 values"},
+ "classes": {
+  "glcluc": {"tree": "27-48 (terra-firma trees >= 5 m)", "crop": "244", "invalid": "255 and 'not used' codes", "excluded_from_tree": "25-26 (3-4 m), 125-148 wetland trees"},
+  "worldcover": {"tree": "10", "crop": "40", "invalid": "0 nodata, 254 tie"},
+  "note": "GLCLUC trees >= 5 m and WorldCover tree cover are different definitions; not forced equivalent. Grassland, shrubland, forest and open natural ecosystems are never treated as unused or plantable land."
+ },
+ "metric": {
+  "v": "hectares (pixels x 0.09) of mapped cropland whose pixel centre lies within Euclidean distance d (closed, tolerance 1e-9 m) of at least one DISTINCT mapped tree pixel centre in the same product; each crop pixel counted once",
+  "radii_m": [60, 120],
+  "scenarios": ["glcluc_60m", "glcluc_120m", "wc2020_60m", "wc2020_120m"],
+  "radii_are": "design choices, not biological thresholds"
+ },
+ "support": {
+  "interior": "pixels 4..59 in both axes (whole pixel >= 120 m from the block edge; centre >= 135 m); 3136 pixels = 282.24 ha",
+  "tree_neighbours": "anywhere in the 64 x 64 block",
+  "common_support": "interior pixel whose focal pixel and full 120 m neighbourhood are valid in BOTH design maps (same support for all 4 scenarios)",
+  "quality_rule": "eligible only if common support >= 0.90 of the interior",
+  "zero_rule": "a block with v = 0 in every design scenario is ineligible (never selected)",
+  "no_substitution": true
+ },
+ "selection": {
+  "optimum": "O[s] = sum of the k largest v[b,s] over eligible blocks",
+  "regret": "R[S,s] = 1 - sum_{b in S} v[b,s] / O[s]",
+  "rule": "minimise max_s R[S,s] over the 4 design scenarios",
+  "tie_breaks": ["lower mean regret (exact rational)", "alphabetically smallest sorted tuple of block ids"],
+  "solver": "complete enumeration of all k-subsets in memory-safe chunks; near-ties within 1e-9 re-checked with exact rationals; independent MILP check (scipy HiGHS, mip_rel_gap 0)",
+  "uninformative": "if any O[s] = 0 for a budget, report the scenario and mark the budget uninformative",
+  "insufficient": "fewer eligible blocks than k"
+ },
+ "baselines": {
+  "glcluc_only_60m": "top-k by v[glcluc_60m], ties by block id",
+  "wc2020_only_60m": "top-k by v[wc2020_60m], ties by block id",
+  "mean_normalised": "top-k by mean_s v[b,s]/max_b v[b,s], ties by block id",
+  "random": {"draws": 10000, "seed": 20261219, "rule": "uniform eligible k-subsets; exact enumeration when C(n,k) <= 10000"}
+ },
+ "stress_test": {
+  "order": "frozen lists saved and SHA-256 hashed BEFORE any WorldCover 2021 score is computed; hash verified before scoring",
+  "scoring": "every frozen list scored with WorldCover 2021 at 60 m and 120 m on the SAME design support pixels and the SAME eligible universe; no refitting",
+  "completeness": "complete only if the 2021 opportunity is determined for every design-support pixel of every eligible block; otherwise the comparison is marked INCOMPLETE and coverage is described",
+  "bounds_supplement": "pre-specified descriptive supplement when incomplete: lower bound (undetermined -> 0) and upper bound (undetermined -> 1) hectares and regrets against the same-budget 2021 optimum computed from the same bound; not a completed stress test",
+  "forbidden": ["pixel-based p-values", "random-draw p-values", "claims of verified agroforestry performance"]
+ },
+ "taluk_rerun": {"drop_blocks_from": "data/processed/phase3/lock_lists.json taluk_working_assignments (5 blocks)", "role": "separate exploratory rerun"},
+ "monitoring_context": {
+  "source": "data/processed/benchmark_v2/outcomes_v2_primary.parquet (Phase 2B, variant jensen_offset, method M0 threshold baseline, kind drought, development episodes; follow-up ends <= 2021-05, inside the no-outcome-after-2022-12 rule)",
+  "cohort": "stratum tree_tall (GLCLUC epoch <= onset year - 1, trees >= 5 m) on the thinned 32 x 32 pixel sample",
+  "min_n_for_shares": 10,
+  "use": "context only, attached AFTER selection; never a selection input; no imputation; absent values are 'unavailable', never zero"
+ },
+ "locks": {"karnataka_locked": "Northern Dry (Bijapur, Bagalkot, Gadag), Raichur, Davanagere, Western Ghats, Mysuru/Chamarajanagar: no reads", "x11": "X11 stays development; Raichur pixels within 10 km of X11 remain excluded from final testing (D-031)", "international": "12 held-out cells locked; no reads", "temporal": "no outcome after 2022-12"},
+ "network": {"allowed": "anonymous windowed reads of WorldCover 2020 v100 / 2021 v200 and GLCLUC 2020 inside the 31 footprints + 250 m", "budget_minutes": 20, "max_attempts": 2, "downloaders": 1}
+}

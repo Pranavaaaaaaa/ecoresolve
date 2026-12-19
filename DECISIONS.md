@@ -298,3 +298,18 @@ Only P202010 has usable baselines (the 1999 and 2000 windows lack 8-year Landsat
 - **No partial analysis.** The missing months span the whole 2014–2022 scoring period.
 - **What still stands.** The Phase-3 "fallback cells removed" sensitivity (−0.0065).
 - **Report:** `reports/phase4_rain_sensitivity.md`.
+
+**D-043 · 2026-12-19 · Phase 5 protocol FREEZE (survey prioritisation under map disagreement).**
+- **Accepted.** Phase-4 verdict INCONCLUSIVE; forecasting closed for this version; all holdouts and quarantines kept.
+- **Frozen before any proximity score.**
+  - Files: `research/phase5_protocol.md`, `configs/phase5_config.json`, `scripts/phase5_run.py`,
+    `src/ecoresolve/planning/`, `tests/test_phase5_planning.py`, `data/processed/phase5/input_fingerprints.json`.
+  - Target: mapped crop-tree proximity at 60 and 120 m in GLCLUC 2020 and WorldCover 2020 v100.
+  - Exact minimax regret, k = 5 (3 and 8 as sensitivities).
+  - Support ≥ 0.90 of the 120 m-edge interior.
+  - WorldCover 2021 v200 as a hashed, later stress test.
+- **Preflight facts.**
+  - The GLCLUC 2020 cropland class comes from the 2016-2019 four-year epoch.
+  - The 1 m modal aggregation replaced 3 m sampling before scoring (tie quantisation).
+  - 3 of 31 blocks are below 0.90 support.
+- **Freeze commit.** The id is recorded in the next commit (CHANGELOG).

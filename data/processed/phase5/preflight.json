@@ -1,0 +1,242 @@
+{
+ "products": {
+  "glcluc2020": {
+   "name": "GLAD GLCLUC 2000-2020 v2, 2020 map",
+   "tile": "20N_070E",
+   "url": "https://storage.googleapis.com/earthenginepartners-hansen/GLCLU2000-2020/v2/2020/20N_070E.tif",
+   "native": "0.00025 deg (~27.6 m) EPSG:4326",
+   "licence": "CC BY 4.0",
+   "source_date": "map year 2020; cropland layer from the 2016-2019 four-year epoch (GLAD: 'cropland mapping was performed for two four-year epochs, 2000-2003 and 2016-2019'; a pixel is cropland if a growing crop was detected in any year of the interval); tree height ~2020",
+   "grid_source": "cached Phase-2 block grids data/intermediate/benchmark/block_*.npz (nearest pixel-centre lookup)"
+  },
+  "wc2020": {
+   "name": "ESA WorldCover 2020 v100",
+   "native": "~10 m (0.0000833 deg) EPSG:4326",
+   "licence": "CC BY 4.0",
+   "source_date": "2020 (Sentinel-1/2 of 2020)",
+   "items": [
+    "ESA_WorldCover_10m_2020_v100_N12E075",
+    "ESA_WorldCover_10m_2020_v100_N12E078",
+    "ESA_WorldCover_10m_2020_v100_N15E075"
+   ],
+   "crs": [
+    "GEOGCS[\"WGS 84\",DATUM[\"World Geodetic System 1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST]]"
+   ],
+   "pixel_deg": [
+    [
+     8.3333333e-05,
+     -8.3333333e-05
+    ]
+   ]
+  },
+  "wc2021": {
+   "name": "ESA WorldCover 2021 v200 (descriptive stress test only)",
+   "native": "~10 m EPSG:4326",
+   "licence": "CC BY 4.0",
+   "source_date": "2021; different algorithm version from v100: differences mix real change and algorithm change (ESA data-access page)",
+   "items": [
+    "ESA_WorldCover_10m_2021_v200_N12E075",
+    "ESA_WorldCover_10m_2021_v200_N12E078",
+    "ESA_WorldCover_10m_2021_v200_N15E075"
+   ],
+   "crs": [
+    "GEOGCS[\"WGS 84\",DATUM[\"World Geodetic System 1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST]]"
+   ],
+   "pixel_deg": [
+    [
+     8.3333333e-05,
+     -8.3333333e-05
+    ]
+   ]
+  }
+ },
+ "registration": {
+  "B00": {
+   "pixels": 4096,
+   "identical": 4096,
+   "outside_window": 0
+  },
+  "X00": {
+   "pixels": 4096,
+   "identical": 4096,
+   "outside_window": 0
+  }
+ },
+ "aggregation": {
+  "tie_cells": {
+   "wc2020": 110,
+   "wc2021": 135
+  },
+  "missing_cells": {
+   "wc2020": 0,
+   "wc2021": 0
+  },
+  "mixed_cells_modal_share_lt_1": {
+   "wc2020": 46211,
+   "wc2021": 50129
+  },
+  "modal_share_quantiles": {
+   "wc2020": {
+    "0.05": 0.5666666666666667,
+    "0.25": 0.8966666666666666,
+    "0.5": 1.0
+   },
+   "wc2021": {
+    "0.05": 0.5611111111111111,
+    "0.25": 0.87,
+    "0.5": 1.0
+   }
+  },
+  "method": "30 x 30 equally spaced sample points per 30 m cell (1 m spacing) -> containing native 10 m pixel; modal class by point count = area weights at 1 m sampling; exact tie of the two largest counts -> unknown; any nodata -> missing",
+  "pre_freeze_note": "a first pass with 10 x 10 points (3 m) produced 548 (2020) / 606 (2021) tie cells from count quantisation and left 8/31 blocks >= 90% common support; the sampling was refined to 1 m BEFORE any proximity score was computed (support is a validity statistic, not a score)"
+ },
+ "locks": {
+  "locked_districts_missing_from_boundaries": [],
+  "read_boxes_intersecting_locked_districts": 0,
+  "min_read_box_distance_km": 4.53,
+  "closest": {
+   "block_id": "X11",
+   "nearest_locked_district": "Raichur",
+   "read_box_distance_km": 4.53
+  },
+  "x11_rule": "X11 stays a development block; Raichur pixels within 10 km of X11 remain excluded from final testing (D-031); Phase 5 reads only inside X11's own footprint + 250 m",
+  "temporal": "no Landsat outcome after 2022-12 is used; land-cover maps 2020/2021 are cross-sectional design inputs, never historical cohorts"
+ },
+ "class_definitions": {
+  "glcluc_tree": "codes 27-48 = terra-firma trees 5 m ... >25 m (legend.xlsx rows 27-48); 25-26 (3-4 m) excluded; wetland trees 125-148 excluded (not terrestrial)",
+  "glcluc_crop": "244 cropland",
+  "glcluc_invalid": "255 no data and every 'not used' value",
+  "wc_tree": "10 tree cover (a different class definition from GLCLUC >= 5 m trees; not forced equivalent)",
+  "wc_crop": "40 cropland",
+  "wc_invalid": "0 no data; aggregated TIE (254) = unresolved modal tie -> unknown",
+  "excluded_from_crop": "water, built-up, wetland, grass, shrub, bare, snow, moss, short vegetation are never crop"
+ },
+ "pooled_category_cells_all_31_blocks": {
+  "glcluc2020": {
+   "short_tree": 153,
+   "shortveg": 70283,
+   "tree": 28175,
+   "water": 346,
+   "built": 6466,
+   "crop": 21504,
+   "wetland": 49
+  },
+  "wc2020": {
+   "bare": 7334,
+   "crop": 51980,
+   "grass": 2687,
+   "shrub": 52792,
+   "tie": 110,
+   "tree": 10282,
+   "built": 1723,
+   "water": 61,
+   "wetland": 7
+  },
+  "wc2021": {
+   "bare": 3436,
+   "crop": 44763,
+   "grass": 6779,
+   "shrub": 47621,
+   "tie": 135,
+   "tree": 22265,
+   "built": 1879,
+   "water": 98
+  }
+ },
+ "fingerprints": {
+  "wc2020_B00.npz": "dab9576ad294b4443492e481042bd91fd1675fa22d87b309217bfb22e091894c",
+  "wc2020_B01.npz": "4d02b7d352b7754bd1d6440550e18fb74331010d04e7affcd39528fe0dbb8450",
+  "wc2020_B02.npz": "f9d291ee8fa347c7663df9be87b4409a1063b8feb73f6014d11d46b938e0bd31",
+  "wc2020_B03.npz": "25f0384e2668002277f7292bbceeb2e43a765524adc396b9d7ef66f98339510d",
+  "wc2020_B04.npz": "d977c80321ae69406aad16afb9099daa44e9eb090fbe60a74740d705979ac07d",
+  "wc2020_B05.npz": "136f0ab3a5a5e85d6a475782e26cd1056b69d710252b4d2a693a9b4f5e6d1269",
+  "wc2020_B06.npz": "bb32f60ab0ad0c8832dd446005420e44f4bfd58eaf725f0c82d67e0f96a6908a",
+  "wc2020_B07.npz": "5e2218fff0487fa219b13dcb98e7abaa88148a43e15d90cb2ff35fefdd50d67d",
+  "wc2020_B08.npz": "77cdaf6b033a90e5409f3acb38355b55dadec960f8430072849f8dc29023c42d",
+  "wc2020_B09.npz": "10e0b35fdcc109f9236dd48a74de13eb970301ac9bde9908863e8f74f42f15f5",
+  "wc2020_B10.npz": "0c3158918620ccbff3b0da13cf8c9b1938e2fc33f713037d84763579b1a1057d",
+  "wc2020_B11.npz": "7d4bdc3bf99af8d89ef1a158ad5110d6523b4b08b7fef211d8a7c67cf487b0b8",
+  "wc2020_X00.npz": "ed37f2b74b17dd2f2fa2ac420a076a73f3bf673160066441469eee51845564dc",
+  "wc2020_X01.npz": "67fcf0efc8d6a84978d75b875b73d3554b56e1f1ea4251dc52444ad527a8abc7",
+  "wc2020_X02.npz": "d0043e8aae521dcaeb9f134ce8f8ef93183dbf208c5b825e8567d2edfa85ee9d",
+  "wc2020_X03.npz": "bfc1036c3513bad9c8c49f649a7012533d4efd1269b8231ba7080a5eee325f77",
+  "wc2020_X04.npz": "dd67347238c738feadf1f1b5cecbf61754b60d851bd9de08da149f79655fc517",
+  "wc2020_X05.npz": "bae0f61e84fe346ab93ba31f4520409c9330c344fc98c0988917deb6a68ef023",
+  "wc2020_X06.npz": "a7607ce75a5c4bf7acefd4011e339029e2c355bfb343b495ab2f784e7f6d1711",
+  "wc2020_X07.npz": "b9a5daa74e21940b320e29fdc988ebff61581dbb2b0872b5082c69e8c07dfc3f",
+  "wc2020_X08.npz": "2093c4f158f73abdb62913871b1f802301f8ae2e6a3330a217feab5ef5260de3",
+  "wc2020_X09.npz": "110103d3875ab1142eafbd6eeb130efbdc73965929f7afc98d61e69e78f8f8f5",
+  "wc2020_X10.npz": "7ea8e2964bb89520fcedb42255ddeda2d863a5b3673fe21f2ac30e5d369843dc",
+  "wc2020_X11.npz": "2ad95af127a04ee3b03efce971769c027a4da5be401d58a2b60715f5cbe26cb9",
+  "wc2020_X12.npz": "64c0c3bb1ab6e21f2247bd3405c74c61638e1eabf37d96b6ab730c2d599fa04c",
+  "wc2020_X13.npz": "ffb20473fb965dea2a49bbb806402d0786c2720414e92b88f595913d738da0c9",
+  "wc2020_X14.npz": "beeb9e599a6ebc4b1190422fad57728c1879f895cd2404ed5e92ac939605f1c9",
+  "wc2020_X15.npz": "20312271220ff12b44b0aeacec48e2f97deed020d0a4abdb2817f18be9f15ad3",
+  "wc2020_X16.npz": "71b36946cd2262e3df388b5efef824e843c3a8f95835ed41726c40c89624470f",
+  "wc2020_X17.npz": "78f6fd4370fbab2c9c47aa35fe58ea1b84c0e05f2be19e1d3d388401e041e8fb",
+  "wc2020_X18.npz": "ec81f396f22f5b93077d0399ae126df26619725a6b7a031a8c8d20a930b5eba3",
+  "wc2021_B00.npz": "19392885ecf830612b01f0bdf5a96f981919872a7bdee01147f6b0a1c8d01100",
+  "wc2021_B01.npz": "970a911afd9327ee5c45c51ea0c3abf0bd093a74a91c1b1d43d9e2c50a852c9b",
+  "wc2021_B02.npz": "0494894ead6836a41a9f86e29fae1cb2abfa87df8957ec485bf22378b3f5c220",
+  "wc2021_B03.npz": "76a76eaa57863d0c488f42283c00821d2ac02486957e07c944f0b65678bb106e",
+  "wc2021_B04.npz": "18dafcd8618d83c301fde43f39dc8555a6d145d2a1f89b7cc9ca1e79fe9fbe97",
+  "wc2021_B05.npz": "2626fb1e2164965f83277082a017dc795b0c1664ee3ca313a1564e8b43e8243b",
+  "wc2021_B06.npz": "8684ff15666ba467308d656076a8db879ecad8b090c786f116de80f3980ce4b6",
+  "wc2021_B07.npz": "0256c9bb2f195a5aeb598237c3b79fcbec928a9b27a765fcd4f13b2a8c82b889",
+  "wc2021_B08.npz": "6388e875ccd19763635f4ad7e9c7c4ff430f6c4bcf2d8e183f6084803c7b0ceb",
+  "wc2021_B09.npz": "325c9374caeeeaa05d4aa745377e6855b02cd2691e4da7cbd8d9a59d38031f9f",
+  "wc2021_B10.npz": "3558309488cef35da6ebdeeb69d895ca43a2c5d90547518f836601f7b127dd65",
+  "wc2021_B11.npz": "cd008fb62c9569a1fae092cbdf9fb3d35b1285779b36dec508d08b092b8eacb6",
+  "wc2021_X00.npz": "cea14f6932b1b22f5f9d7e706b8511f48e092e8e5899f8a5666e4c0be63e8db6",
+  "wc2021_X01.npz": "a22302cbe1a51b1fbd228916b151c97d3205912816837fee1acbf747ef60581e",
+  "wc2021_X02.npz": "84094e73a6b498e80de50bc2bc06de6588a1a98fceb375f552b4761c116c5a47",
+  "wc2021_X03.npz": "239c8e7fdb40cca1b10aa81de86c3f5f57a5226bdedab286c4712f111602ced0",
+  "wc2021_X04.npz": "9cb9290e5525ba8335e9e601f94041231e46c8d01561e781bc750bd0411e21d7",
+  "wc2021_X05.npz": "00a41b7534b2edcf5bfabab9e1cce68220290cb3e055a6c17a15c664fa05541e",
+  "wc2021_X06.npz": "8641a3a67d906e4a9b387e67f3f0e3edad6fe973ed59a9168b58d85e5c4e7454",
+  "wc2021_X07.npz": "73c874b07ef68224f5eca4d0ce7d2f1638ef66085317625a0f8322416c78d4e7",
+  "wc2021_X08.npz": "2c76687b6462fb4ba5f71e52abaf7f02396ff3872187376e22f413bd49171cd1",
+  "wc2021_X09.npz": "e79d6b5b1c55fb3a51dc506f5b302a5607ce3e77c65539046da632a830647f9e",
+  "wc2021_X10.npz": "508618cb833f669e547997d4a91765cb5bde8fb696dd38ddb06a296043a40759",
+  "wc2021_X11.npz": "f4d2e658780a3a91092467f2d926d88e6f7de5b59fed70124fd1504e63fefdc0",
+  "wc2021_X12.npz": "d6a2457fc6c240fee6d9ce2fa88063d5eb1e478b284986dd46c05b7214c45ce7",
+  "wc2021_X13.npz": "53c8f19c300b147676fc8b86450251157e6a08822314309ca1efff87e70614df",
+  "wc2021_X14.npz": "83fbc9d5b81ea5e3f7ffc04729f6137762dda21aa782d79eb9d4e80c7d8d5869",
+  "wc2021_X15.npz": "4020210cd0d5a54436fbc173818f278ca9e80e2b3e866c91bf3170aa60809d39",
+  "wc2021_X16.npz": "32b52cb243b11e28ce74bc0eb0d24878393e99c1d91a63f1fd40a03b4a1d2b2b",
+  "wc2021_X17.npz": "9d156ead6a488171577af5acadd229ec596f47efec51c0bc760e92eb020fde21",
+  "wc2021_X18.npz": "30292f2bb663e1fcd3cb1c00611255ecb64336e85a71c0b1a9e63f751791bc60",
+  "block_B00.npz": "b1e675dcc422cd7e42cffcb02c7285914d3dc79eefd63deba23b9cdbeb8c09ab",
+  "block_B01.npz": "bb891aa494d305b2712b4e2a6d70049e0307fa63caa6b86fa980a87ebf4434f4",
+  "block_B02.npz": "ec5c5dd299a9253409610211b8e0ea133a7f32635f614b0a105972574e313039",
+  "block_B03.npz": "2d5cf5e8b55775499276958bed9a2d7cc0cdcb787d814d3a93d70bb67575fb8d",
+  "block_B04.npz": "8da62fc1f8cc48406a77b21c8ebcdbd77cb0a906388df2374b65bc55d5522f4c",
+  "block_B05.npz": "7f5d68592861bd5bd22ea43150949f7446d1e346218dce36c0974960cc0a8ebc",
+  "block_B06.npz": "3b151d304b3ee1266c8472f42c9748e9f0e732e1b8f68bc3506abb1d1dbb3b72",
+  "block_B07.npz": "7e7c8f4407b544125db8e8a476b0c269a769bb1f88ac1854456315da7d6158f2",
+  "block_B08.npz": "b65708f14561bb1962cb40807532c927f6b05182bb5f1dbac047afb0799d53fb",
+  "block_B09.npz": "b1a46ef5fecbdd8582de7b6c9f2566520f4fd2bf9977f5c38afbdae5e5f3d753",
+  "block_B10.npz": "16906c0735d9ae967ecbf1e874d3cbf8d47a4ad7c9ddf9cc0ffef639cb2f6e8d",
+  "block_B11.npz": "d6e02b5710655ada780fbf057760282d9e42b886dce2fc2ed8996dd71a06a0ac",
+  "block_X00.npz": "bc2c996cb7ca63eb0fe33a3307964eae3e5149c860de20016488167f57bbb8cd",
+  "block_X01.npz": "37a0e5f87cc375a22b10dcd2789c7d3fc677191287a0d49f20be9d816e8f724f",
+  "block_X02.npz": "dc3f830529bd1d0360c4d0c52c3a9365883cf1d58a556c0200ab4c8a08f87970",
+  "block_X03.npz": "cbfacd1017ecacecbe157f9f8f95546f8102cb531d5857292043eae6c5652fe6",
+  "block_X04.npz": "9cf3d62e9b8334ea9b22c7644e973782fae2f076e7a3d63f9b6501002c157e39",
+  "block_X05.npz": "9b8e4f141e873f0bd796af4e677582630e5ede4ad5db904c3d6b8f87cbf03ae0",
+  "block_X06.npz": "3b4e9540fb782a136841d7126d1b2b2a724785e1cfbb0429c6f25ee345cb0566",
+  "block_X07.npz": "f5e0730cd08c21b4f6a642bd4155b60bf81c90d1273969fbb062f0c32c886012",
+  "block_X08.npz": "8d6c38732f253d2f83703123c975113bcbc36b94fe53c1377b591ac543fb709d",
+  "block_X09.npz": "f470a270cd372a6efe5c351410dfcbc338354f85817e1b791daf9cf347f9f183",
+  "block_X10.npz": "feae2bf1fc22d158f86d9c4dcd390679225d89f4ef7344850572bb2024500966",
+  "block_X11.npz": "fb8f5d94ca6ed624096f8fd382b636963dc9534b9476b3b4f01a3efda563f8a6",
+  "block_X12.npz": "e03ff1dd7a3708a44f1d3bc86baa96ba809c5fa4d3d7c853eb8dfe3e2384aec2",
+  "block_X13.npz": "275ab7fa1355e62b07975c0f003f80d532e0404fe78c7a86952f15e345279dc4",
+  "block_X14.npz": "0cf254302059b85776457f599863cb4651884dc6b6acd2a7a691c73bc0774b20",
+  "block_X15.npz": "625b3c88cc122bd74416b47c6af0cfddadf5c8affdb0f8e6d70b18b5bf0e77b5",
+  "block_X16.npz": "6ab7587b1417af44dd961a517dbe76992329b1d02622c7baaf8eddf69187a697",
+  "block_X17.npz": "823834b2ce94634dd9100dd4f80a450d434906fced89a5bf574079639b93c56f",
+  "block_X18.npz": "f367e815cf3382d1535ac1c177f8dedcd0b5344a1c34d5f69b5adbbfc1e7054c",
+  "glcluc_legend.xlsx": "435bef2313d1143dce95704c1c3e965068b52749bb6208fa929699aaef89b67f"
+ }
+}

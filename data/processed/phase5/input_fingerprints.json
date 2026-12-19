@@ -1,0 +1,50 @@
+{
+ "grids": {
+  "grids_B00.npz": "423732f0e9145647d36f67fa08847e297d99dd4ae45e84a12fe78d86be5b8134",
+  "grids_B01.npz": "9d43275a2d2744d96b6f7e859b69ba53651264d6677cd9f0015a777bc48183ea",
+  "grids_B02.npz": "98a48e0bde98b5e0deed3ece9ed6fdafa4023858c6fd43cd603080c98f89557e",
+  "grids_B03.npz": "5daf0ebdc20dbe26621e208099e55fb98b242e1bb53ebb739dad329356637e44",
+  "grids_B04.npz": "6e3e531e0463165bcc7324102775f3d556b5f0599be2b20a593c9ca375db6334",
+  "grids_B05.npz": "29f52311e637a3148d9e0f3c1f92b519d62c6e76e0a1e7c118f31f0bfee0ed5f",
+  "grids_B06.npz": "3c21601a999d355118dee62bca393c78b90cdd2479f3aaa270fcbb10c85a4ad0",
+  "grids_B07.npz": "8c3e7131c9976e603b206877feed8e291f79e9a5273b12aa3c39e99a55d968bd",
+  "grids_B08.npz": "8162e648efc3e7c632100e88ff074b856b27b7defc16ebeed1989ad47c6de935",
+  "grids_B09.npz": "abad853c3839d85c5e809d7484b4aba4b3638c823d12bd2beeccf8bc0ba8ded9",
+  "grids_B10.npz": "a1c3d3333a4910b7ae54b3f8cc89cbcc6111a0d5b9539495a7fcadb7d849c4d5",
+  "grids_B11.npz": "3a809164e0490101e11fec1d9e05f9419fd8b17a1de878466900f37ad3ea9409",
+  "grids_X00.npz": "9ab8f3fad2f4a00d5e419340f83565b0853d0c2a4ce1fddc4ce089b3b9a5f994",
+  "grids_X01.npz": "a7533ab75debdf662ff5557b71c0ac9976468653cadfdd76e681c658c86f15eb",
+  "grids_X02.npz": "8582cb9d1a94866726bf6722002a3f15e11b682a001f711a61e2fc57dc01b8e6",
+  "grids_X03.npz": "821fbedfc5850db2928df4132a38c7319025383fc70ab798ecb9ffef0193dc73",
+  "grids_X04.npz": "6f9a587612cc9371fe56dfaa9f51bfb26174af96e18408d5760c2ad3a036f8bc",
+  "grids_X05.npz": "ff5f84499053ca2e9767b93ac766a956f6d48bee6dd2f4afc9d31569b6186f96",
+  "grids_X06.npz": "37aaceaf4fb5f3c2e56a476a385a1881c18748b85ec3046600be3a1e020b6302",
+  "grids_X07.npz": "553e5686232e5bb7f17fd5c012b3bc60e9a1fb8c6f8626854a497e0f893322c8",
+  "grids_X08.npz": "9f29673903da045c4a5cc397381fd8ae0df819f2786a56d559b15d61a7444abe",
+  "grids_X09.npz": "4c6bca8d52fa4ffe5c646d3a959a8a8e7be6d4daff74cf17272ad99dc68640d6",
+  "grids_X10.npz": "e32b3d905677485fd65a55aeeb00b82e1dfaa432dca3b1c0f21bc2357fe9b619",
+  "grids_X11.npz": "4c55508bd2a2c665c704e55c53c0493ed31be3ef62faeaf084df4a97e809c355",
+  "grids_X12.npz": "79c6ec579c21450302d8f2964df8a1ed07e70ea573cd25226ec3a76bfed52b67",
+  "grids_X13.npz": "b880b4bdef3b2f3ae34cc1485c544cc347b347943f96edc54b9f45b26889516a",
+  "grids_X14.npz": "5bd3cff603925c51f94858dc4225e3cbb40f74c90c9df720e0222352d27fc91e",
+  "grids_X15.npz": "2ec5581d7f8e211dfe89d40a5aeceaf55606f9bb01f7157ef25bb96b400ae431",
+  "grids_X16.npz": "7b936acbb8a99742762c7b16b0577c2b1284680d976ec7f16b455ef967ad7d1c",
+  "grids_X17.npz": "c2e7c6e890d509b5cfa58aa2a622d4dbe63147b795e57de9961bcf65aed1a79c",
+  "grids_X18.npz": "5757eba62c8ba009f0a4615b1bb07bffbc1ccfa08e8335b876fad01d198726ec"
+ },
+ "code": {
+  "src/ecoresolve/planning/survey.py": "07e1fc22fb1b0d3adf15909aa6c4739387ebb7c3acf576082efb11bf87f29d9e",
+  "src/ecoresolve/planning/monitoring.py": "4bf894a328e9848cd0f464deeb56f95d490033e99eb6a0d0ee12a4c5403268cc",
+  "scripts/phase5_run.py": "2e92a034fba73eaf40247ed267f3cb1cfe74292844d0f2f197275bb978f5ed46",
+  "scripts/phase5_acquire.py": "facc5360567397648b5580290e56096b104619cca1a9e3442879484e210ccd14",
+  "scripts/phase5_preflight.py": "8339fff1882745a320aec75d96073d7d912a76a104167e9c059e3abc7990075a",
+  "configs/phase5_config.json": "8bbc4f3a37117265affb475fbe84b8754a30a1e0137f8f7bd8cd6c48f1214369",
+  "tests/test_phase5_planning.py": "c5565afea3a91be0aa3c8ebc6fc89fa9dd783351b3a03dee59e0654003428269"
+ },
+ "monitoring_source": {
+  "data/processed/benchmark_v2/outcomes_v2_primary.parquet": "77d3ed93d89fecc6d75601e3399bf124b85c951ee9d26fca09633b33db14a6aa"
+ },
+ "preflight": {
+  "data/processed/phase5/preflight.json": "27bbbebebd3d35ac2327babb2dace8613a44b0f9e5604c765eb90809312b7b5a"
+ }
+}
