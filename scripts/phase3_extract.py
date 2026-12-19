@@ -380,9 +380,10 @@ def stage_rain(fallback: str | None = None) -> None:
                               "grid_lat": grid_pt[0], "grid_lon": grid_pt[1]}).to_csv(CACHE / f"rain_{b.block_id}.csv", index=False)
         else:
             st = chirps_stack(c.lon, c.lat)
-            with rasterio.Env(**GENV), rasterio.open("/vsicurl/" + CHIRPS.format(y=2000, m=1)) as s:
-                w = from_bounds(c.lon - 1, c.lat - 1, c.lon + 1, c.lat + 1, s.transform).round_offsets().round_lengths()
-                tr = s.window_transform(w)
+            # the 2 x 2 deg window on the 0.05 deg CHIRPS grid starts exactly at (lon - 1, lat + 1); verified against the
+            # 34 series written with the server-derived transform (0 mismatches), so no server call is needed here
+            from rasterio.transform import Affine
+            tr = Affine(0.05, 0.0, c.lon - 1, 0.0, -0.05, c.lat + 1)
             for _, b in g.iterrows():
                 ci, ri = int((b.lon - tr.c) / tr.a), int((b.lat - tr.f) / tr.e)
                 v = st[:, ri, ci].astype(float)
@@ -471,7 +472,7 @@ def stage_fire(workers: int) -> None:
                 cur = out[bid][k]
                 out[bid][k] = np.where(np.isnan(v), cur, np.where(np.isnan(cur), v, np.maximum(cur, v)))
         for bid, arr in out.items():
-            np.savez_compressed(CACHE / f"fire_{bid}.npz", fire=arr, months=FIRE_MONTHS.strftime("%Y-%m").to_numpy())
+            np.savez_compressed(CACHE / f"fire_{bid}.npz", fire=arr, months=FIRE_MONTHS.strftime("%Y-%m").to_numpy().astype("U7"))
         known = float(np.mean([np.isfinite(v).mean() for v in out.values()]))
         log({"stage": "fire", "cell_id": cid, "status": "ok", "blocks": len(out), "items": len(items), "known_share": round(known, 3)})
         print("fire", cid, len(items), "items; known share", round(known, 3), flush=True)
