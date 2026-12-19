@@ -1,0 +1,51 @@
+{
+  "artefact": "phase5_wc2021_stress",
+  "created_utc": "2026-12-19T13:25:03+00:00",
+  "sources": [
+    {
+      "name": "frozen shortlists",
+      "path": "data/processed/phase5/frozen_shortlists.json",
+      "sha256_verified": "86ad8e90e8a8a36be3e5de3ef8cfce86d4d275a2d6e378a436c5666d5c139fee"
+    },
+    {
+      "name": "WorldCover 2021 v200 aggregated grids",
+      "path": "data/intermediate/phase5/grids_*.npz"
+    }
+  ],
+  "parameters": {
+    "config": "configs/phase5_config.json"
+  },
+  "outputs": [
+    {
+      "path": "data/processed/phase5/per_block_stress_wc2021.csv",
+      "sha256": "2c4f71f6225b2a4fdc88e8791edf2bb2290d4dc01a5245947bd1f61ed166e2bf"
+    },
+    {
+      "path": "data/processed/phase5/per_scenario_stress_wc2021.csv",
+      "sha256": "1f8b835d4e3a9657b4db55ba9cb87697c25a9566227fe506a29d3f8a9bb2552c"
+    },
+    {
+      "path": "data/processed/phase5/stress_summary.json",
+      "sha256": "39efea32a8ed4fea29fc2dc55fb1ccddf10c631a6a3fa7ac4679f0f28ecc972e"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows 11",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": "Descriptive stress test with a later map of shared lineage; not validation; no p-values."
+}

@@ -324,3 +324,19 @@ Only P202010 has usable baselines (the 1999 and 2000 windows lack 8-year Landsat
     existing files after verifying the hash.
   - No selection was recomputed; the design stage refuses to run twice.
 - **Order.** The lists and hash are committed before any WorldCover 2021 score.
+
+**D-045 · 2026-12-19 · Phase 5 boundary: shortlist exists; stress test incomplete (bounds); prototype, not validated.**
+- **Shortlist.** The k = 5 exact minimax list is B03, X05, X06, X07, X17 (regret 0.044; 27 eligible).
+- **Stress test.** WorldCover 2021 is INCOMPLETE because of tie cells, so pre-specified bounds were used. At k = 8 the
+  WorldCover-2020 list beats minimax under 2021.
+- **Taluk rerun.** k = 3 and 5 unchanged; k = 8 keeps 6 of 8.
+- **Amendments.**
+  - Phase-4 access audit A1: the "no file after the freeze" sentence was inaccurate as committed. The post-freeze cache
+    is the development-only CHIRPS for the 7 Phase-3 fallback development cells. No breach is evidenced.
+  - A2: Mysuru/Chamarajanagar were locked by D-027 through the hashed lock list. The Phase-4 narrative omitted them or
+    misattributed the reason.
+- **Manuscript draft 2.1.**
+  - Anwer cadence and survival notes and the De Vos temporal-validation note, both marked externally supplied.
+  - §4.2: M0 193/99, M2 83/46, M3 150/71.
+  - Appendix C: IEEE acknowledgements proposal.
+- **Phase 6.** Not started.

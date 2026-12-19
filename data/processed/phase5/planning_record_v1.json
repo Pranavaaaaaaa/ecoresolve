@@ -1,0 +1,3144 @@
+{
+ "record": "phase5_planning_record",
+ "version": "1.0.0",
+ "frozen_shortlist_sha256": "86ad8e90e8a8a36be3e5de3ef8cfce86d4d275a2d6e378a436c5666d5c139fee",
+ "status": "planning prototype; exploratory; development blocks; not field-validated",
+ "estimand": "mapped crop-tree proximity (not agroforestry area)",
+ "blocks": [
+  {
+   "block_id": "B00",
+   "district": "Kolar",
+   "region": "dev_eastern_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 862080.0,
+    "y1": 1491840.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 0.0,
+    "glcluc_120m": 0.0,
+    "wc2020_60m": 3.42,
+    "wc2020_120m": 9.99
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     0.54,
+     0.81
+    ],
+    "120m": [
+     0.72,
+     0.99
+    ]
+   },
+   "support": {
+    "frac": 0.9257015306122448,
+    "ha": 261.27,
+    "lost_ha": 20.97
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "0.0",
+    "opp_jaccard_120m": "0.0",
+    "crop_agree_px": 0,
+    "cropG_as_W_tree_shrub_grass_px": 0,
+    "cropW_as_G_tree_shortveg_px": 258
+   },
+   "eligible": true,
+   "ambiguous_taluk": false,
+   "selection_memberships": [],
+   "reason_code": "N_ELIGIBLE_NOT_SELECTED_K5",
+   "monitoring_context": null,
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "B01",
+   "district": "Kolar",
+   "region": "dev_eastern_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 854400.0,
+    "y1": 1443840.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 0.81,
+    "glcluc_120m": 5.22,
+    "wc2020_60m": 0.0,
+    "wc2020_120m": 0.0
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     6.39,
+     6.48
+    ],
+    "120m": [
+     13.23,
+     13.32
+    ]
+   },
+   "support": {
+    "frac": 1.0,
+    "ha": 282.24,
+    "lost_ha": 0.0
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "0.0",
+    "opp_jaccard_120m": "0.0",
+    "crop_agree_px": 147,
+    "cropG_as_W_tree_shrub_grass_px": 7,
+    "cropW_as_G_tree_shortveg_px": 246
+   },
+   "eligible": true,
+   "ambiguous_taluk": true,
+   "selection_memberships": [],
+   "reason_code": "N_ELIGIBLE_NOT_SELECTED_K5",
+   "monitoring_context": null,
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "B02",
+   "district": "Kolar",
+   "region": "dev_eastern_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 835200.0,
+    "y1": 1424640.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 3.33,
+    "glcluc_120m": 13.95,
+    "wc2020_60m": 0.54,
+    "wc2020_120m": 3.15
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     0.72,
+     2.34
+    ],
+    "120m": [
+     5.22,
+     11.07
+    ]
+   },
+   "support": {
+    "frac": 0.984375,
+    "ha": 277.83,
+    "lost_ha": 4.41
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "0.023809523809523808",
+    "opp_jaccard_120m": "0.07954545454545454",
+    "crop_agree_px": 387,
+    "cropG_as_W_tree_shrub_grass_px": 44,
+    "cropW_as_G_tree_shortveg_px": 371
+   },
+   "eligible": true,
+   "ambiguous_taluk": false,
+   "selection_memberships": [
+    "main:k8:glcluc_only_60m",
+    "main:k8:mean_normalised",
+    "taluk_rerun:k8:minimax",
+    "taluk_rerun:k8:glcluc_only_60m",
+    "taluk_rerun:k8:mean_normalised"
+   ],
+   "reason_code": "N_ELIGIBLE_NOT_SELECTED_K5",
+   "monitoring_context": null,
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "B03",
+   "district": "Kolar",
+   "region": "dev_eastern_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 862080.0,
+    "y1": 1472640.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 6.21,
+    "glcluc_120m": 15.84,
+    "wc2020_60m": 13.23,
+    "wc2020_120m": 37.08
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     31.77,
+     32.13
+    ],
+    "120m": [
+     68.49,
+     69.12
+    ]
+   },
+   "support": {
+    "frac": 0.9649234693877552,
+    "ha": 272.34,
+    "lost_ha": 9.9
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "0.03349282296650718",
+    "opp_jaccard_120m": "0.09701492537313433",
+    "crop_agree_px": 220,
+    "cropG_as_W_tree_shrub_grass_px": 37,
+    "cropW_as_G_tree_shortveg_px": 1178
+   },
+   "eligible": true,
+   "ambiguous_taluk": false,
+   "selection_memberships": [
+    "main:k3:minimax",
+    "main:k3:glcluc_only_60m",
+    "main:k3:wc2020_only_60m",
+    "main:k3:mean_normalised",
+    "main:k5:minimax",
+    "main:k5:glcluc_only_60m",
+    "main:k5:wc2020_only_60m",
+    "main:k5:mean_normalised",
+    "main:k8:minimax",
+    "main:k8:glcluc_only_60m",
+    "main:k8:wc2020_only_60m",
+    "main:k8:mean_normalised",
+    "taluk_rerun:k3:minimax",
+    "taluk_rerun:k3:glcluc_only_60m",
+    "taluk_rerun:k3:wc2020_only_60m",
+    "taluk_rerun:k3:mean_normalised",
+    "taluk_rerun:k5:minimax",
+    "taluk_rerun:k5:glcluc_only_60m",
+    "taluk_rerun:k5:wc2020_only_60m",
+    "taluk_rerun:k5:mean_normalised",
+    "taluk_rerun:k8:minimax",
+    "taluk_rerun:k8:glcluc_only_60m",
+    "taluk_rerun:k8:wc2020_only_60m",
+    "taluk_rerun:k8:mean_normalised"
+   ],
+   "reason_code": "S_MINIMAX_K5",
+   "monitoring_context": [
+    {
+     "block_id": "B03",
+     "episode_id": "E200208",
+     "episode_class": "consensus",
+     "onset": "2002-08-01",
+     "end": "2004-02-01",
+     "follow_up_end": "2006-03-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "reported",
+     "n_cohort": 313,
+     "n_baseline_ok": 313,
+     "n_impacted_both": 275,
+     "n_both_recovered": 258,
+     "n_ndvi_recovered_ndmi_censored": 12,
+     "n_ndmi_recovered_ndvi_censored": 5,
+     "n_both_censored": 0,
+     "n_unresolved": 17,
+     "share_both_recovered": 0.9382,
+     "share_ndvi_recovered_ndmi_censored": 0.0436,
+     "share_ndmi_recovered_ndvi_censored": 0.0182,
+     "share_both_censored": 0.0,
+     "share_unresolved": 0.0618
+    },
+    {
+     "block_id": "B03",
+     "episode_id": "E200610",
+     "episode_class": "chirps_only",
+     "onset": "2006-10-01",
+     "end": "2007-03-01",
+     "follow_up_end": "2009-04-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "reported",
+     "n_cohort": 289,
+     "n_baseline_ok": 289,
+     "n_impacted_both": 203,
+     "n_both_recovered": 203,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 0,
+     "share_both_recovered": 1.0,
+     "share_ndvi_recovered_ndmi_censored": 0.0,
+     "share_ndmi_recovered_ndvi_censored": 0.0,
+     "share_both_censored": 0.0,
+     "share_unresolved": 0.0
+    },
+    {
+     "block_id": "B03",
+     "episode_id": "E200910",
+     "episode_class": "chirps_only",
+     "onset": "2009-10-01",
+     "end": "2010-03-01",
+     "follow_up_end": "2012-04-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "reported",
+     "n_cohort": 289,
+     "n_baseline_ok": 289,
+     "n_impacted_both": 12,
+     "n_both_recovered": 1,
+     "n_ndvi_recovered_ndmi_censored": 1,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 10,
+     "n_unresolved": 11,
+     "share_both_recovered": 0.0833,
+     "share_ndvi_recovered_ndmi_censored": 0.0833,
+     "share_ndmi_recovered_ndvi_censored": 0.0,
+     "share_both_censored": 0.8333,
+     "share_unresolved": 0.9167
+    },
+    {
+     "block_id": "B03",
+     "episode_id": "E201610",
+     "episode_class": "consensus",
+     "onset": "2016-10-01",
+     "end": "2017-03-01",
+     "follow_up_end": "2018-06-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "suppressed_n_impacted_lt_10",
+     "n_cohort": 162,
+     "n_baseline_ok": 162,
+     "n_impacted_both": 3,
+     "n_both_recovered": 2,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 1,
+     "n_both_censored": 0,
+     "n_unresolved": 1,
+     "share_both_recovered": null,
+     "share_ndvi_recovered_ndmi_censored": null,
+     "share_ndmi_recovered_ndvi_censored": null,
+     "share_both_censored": null,
+     "share_unresolved": null
+    },
+    {
+     "block_id": "B03",
+     "episode_id": "E201809",
+     "episode_class": "consensus",
+     "onset": "2018-09-01",
+     "end": "2019-03-01",
+     "follow_up_end": "2021-04-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "reported",
+     "n_cohort": 162,
+     "n_baseline_ok": 162,
+     "n_impacted_both": 14,
+     "n_both_recovered": 14,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 0,
+     "share_both_recovered": 1.0,
+     "share_ndvi_recovered_ndmi_censored": 0.0,
+     "share_ndmi_recovered_ndvi_censored": 0.0,
+     "share_both_censored": 0.0,
+     "share_unresolved": 0.0
+    }
+   ],
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "B04",
+   "district": "Chikkaballapura",
+   "region": "dev_eastern_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 787200.0,
+    "y1": 1486080.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 0.0,
+    "glcluc_120m": 0.72,
+    "wc2020_60m": 0.09,
+    "wc2020_120m": 0.63
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     1.08,
+     1.44
+    ],
+    "120m": [
+     3.42,
+     3.78
+    ]
+   },
+   "support": {
+    "frac": 0.9751275510204082,
+    "ha": 275.22,
+    "lost_ha": 7.02
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "0.0",
+    "opp_jaccard_120m": "0.0",
+    "crop_agree_px": 24,
+    "cropG_as_W_tree_shrub_grass_px": 0,
+    "cropW_as_G_tree_shortveg_px": 45
+   },
+   "eligible": true,
+   "ambiguous_taluk": false,
+   "selection_memberships": [],
+   "reason_code": "N_ELIGIBLE_NOT_SELECTED_K5",
+   "monitoring_context": null,
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "B05",
+   "district": "Chikkaballapura",
+   "region": "dev_eastern_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 787200.0,
+    "y1": 1497600.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 0.0,
+    "glcluc_120m": 0.0,
+    "wc2020_60m": 1.44,
+    "wc2020_120m": 4.68
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     0.72,
+     1.08
+    ],
+    "120m": [
+     0.9,
+     1.26
+    ]
+   },
+   "support": {
+    "frac": 0.9575892857142856,
+    "ha": 270.27,
+    "lost_ha": 11.97
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "0.0",
+    "opp_jaccard_120m": "0.0",
+    "crop_agree_px": 0,
+    "cropG_as_W_tree_shrub_grass_px": 0,
+    "cropW_as_G_tree_shortveg_px": 110
+   },
+   "eligible": true,
+   "ambiguous_taluk": false,
+   "selection_memberships": [],
+   "reason_code": "N_ELIGIBLE_NOT_SELECTED_K5",
+   "monitoring_context": null,
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "B06",
+   "district": "Chikkaballapura",
+   "region": "dev_eastern_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 814080.0,
+    "y1": 1518720.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 0.0,
+    "glcluc_120m": 0.0,
+    "wc2020_60m": 3.24,
+    "wc2020_120m": 6.75
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     2.25,
+     2.79
+    ],
+    "120m": [
+     5.67,
+     6.48
+    ]
+   },
+   "support": {
+    "frac": 0.9684311224489796,
+    "ha": 273.33,
+    "lost_ha": 8.91
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "0.0",
+    "opp_jaccard_120m": "0.0",
+    "crop_agree_px": 0,
+    "cropG_as_W_tree_shrub_grass_px": 0,
+    "cropW_as_G_tree_shortveg_px": 434
+   },
+   "eligible": true,
+   "ambiguous_taluk": false,
+   "selection_memberships": [],
+   "reason_code": "N_ELIGIBLE_NOT_SELECTED_K5",
+   "monitoring_context": null,
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "B07",
+   "district": "Chikkaballapura",
+   "region": "dev_eastern_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 787200.0,
+    "y1": 1512960.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 0.0,
+    "glcluc_120m": 0.0,
+    "wc2020_60m": 0.0,
+    "wc2020_120m": 0.0
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     1.08,
+     1.62
+    ],
+    "120m": [
+     5.13,
+     5.67
+    ]
+   },
+   "support": {
+    "frac": 0.984375,
+    "ha": 277.83,
+    "lost_ha": 4.41
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "undefined_no_opportunity",
+    "opp_jaccard_120m": "undefined_no_opportunity",
+    "crop_agree_px": 18,
+    "cropG_as_W_tree_shrub_grass_px": 0,
+    "cropW_as_G_tree_shortveg_px": 132
+   },
+   "eligible": false,
+   "ambiguous_taluk": false,
+   "selection_memberships": [],
+   "reason_code": "X_ZERO_ALL_SCENARIOS",
+   "monitoring_context": null,
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "B08",
+   "district": "Kolar",
+   "region": "dev_eastern_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 856320.0,
+    "y1": 1486080.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 0.9,
+    "glcluc_120m": 3.69,
+    "wc2020_60m": 5.76,
+    "wc2020_120m": 17.91
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     11.07,
+     11.16
+    ],
+    "120m": [
+     26.55,
+     27.18
+    ]
+   },
+   "support": {
+    "frac": 0.9339923469387756,
+    "ha": 263.61,
+    "lost_ha": 18.63
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "0.0136986301369863",
+    "opp_jaccard_120m": "0.05263157894736842",
+    "crop_agree_px": 111,
+    "cropG_as_W_tree_shrub_grass_px": 40,
+    "cropW_as_G_tree_shortveg_px": 1196
+   },
+   "eligible": true,
+   "ambiguous_taluk": false,
+   "selection_memberships": [
+    "taluk_rerun:k8:minimax",
+    "taluk_rerun:k8:wc2020_only_60m"
+   ],
+   "reason_code": "N_ELIGIBLE_NOT_SELECTED_K5",
+   "monitoring_context": null,
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "B09",
+   "district": "Kolar",
+   "region": "dev_eastern_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 856320.0,
+    "y1": 1453440.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 0.27,
+    "glcluc_120m": 1.35,
+    "wc2020_60m": 0.99,
+    "wc2020_120m": 4.59
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     8.19,
+     8.91
+    ],
+    "120m": [
+     22.5,
+     24.39
+    ]
+   },
+   "support": {
+    "frac": 0.953125,
+    "ha": 269.01,
+    "lost_ha": 13.23
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "0.0",
+    "opp_jaccard_120m": "0.03125",
+    "crop_agree_px": 247,
+    "cropG_as_W_tree_shrub_grass_px": 0,
+    "cropW_as_G_tree_shortveg_px": 874
+   },
+   "eligible": true,
+   "ambiguous_taluk": false,
+   "selection_memberships": [],
+   "reason_code": "N_ELIGIBLE_NOT_SELECTED_K5",
+   "monitoring_context": null,
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "B10",
+   "district": "Chikkaballapura",
+   "region": "dev_eastern_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 798720.0,
+    "y1": 1507200.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 0.0,
+    "glcluc_120m": 0.18,
+    "wc2020_60m": 0.54,
+    "wc2020_120m": 0.72
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     3.78,
+     4.95
+    ],
+    "120m": [
+     11.52,
+     15.39
+    ]
+   },
+   "support": {
+    "frac": 0.9980867346938777,
+    "ha": 281.7,
+    "lost_ha": 0.54
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "0.0",
+    "opp_jaccard_120m": "0.0",
+    "crop_agree_px": 54,
+    "cropG_as_W_tree_shrub_grass_px": 1,
+    "cropW_as_G_tree_shortveg_px": 627
+   },
+   "eligible": true,
+   "ambiguous_taluk": false,
+   "selection_memberships": [],
+   "reason_code": "N_ELIGIBLE_NOT_SELECTED_K5",
+   "monitoring_context": null,
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "B11",
+   "district": "Chikkaballapura",
+   "region": "dev_eastern_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 804480.0,
+    "y1": 1495680.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 0.63,
+    "glcluc_120m": 2.79,
+    "wc2020_60m": 5.58,
+    "wc2020_120m": 16.47
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     7.92,
+     9.63
+    ],
+    "120m": [
+     26.01,
+     31.68
+    ]
+   },
+   "support": {
+    "frac": 0.8934948979591837,
+    "ha": 252.18,
+    "lost_ha": 30.06
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "0.06153846153846154",
+    "opp_jaccard_120m": "0.13227513227513227",
+    "crop_agree_px": 464,
+    "cropG_as_W_tree_shrub_grass_px": 21,
+    "cropW_as_G_tree_shortveg_px": 1083
+   },
+   "eligible": false,
+   "ambiguous_taluk": false,
+   "selection_memberships": [],
+   "reason_code": "X_SUPPORT_LT_0.90",
+   "monitoring_context": null,
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "X00",
+   "district": "Tumkur",
+   "region": "dev_central_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 691200.0,
+    "y1": 1472640.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 5.04,
+    "glcluc_120m": 10.89,
+    "wc2020_60m": 41.31,
+    "wc2020_120m": 54.36
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     21.51,
+     21.51
+    ],
+    "120m": [
+     32.13,
+     32.13
+    ]
+   },
+   "support": {
+    "frac": 0.8950892857142857,
+    "ha": 252.63,
+    "lost_ha": 29.61
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "0.08649789029535865",
+    "opp_jaccard_120m": "0.1693548387096774",
+    "crop_agree_px": 154,
+    "cropG_as_W_tree_shrub_grass_px": 10,
+    "cropW_as_G_tree_shortveg_px": 442
+   },
+   "eligible": false,
+   "ambiguous_taluk": false,
+   "selection_memberships": [],
+   "reason_code": "X_SUPPORT_LT_0.90",
+   "monitoring_context": null,
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "X01",
+   "district": "Chitradurga",
+   "region": "dev_central_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 637440.0,
+    "y1": 1532160.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 4.68,
+    "glcluc_120m": 13.14,
+    "wc2020_60m": 31.14,
+    "wc2020_120m": 54.63
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     24.12,
+     24.48
+    ],
+    "120m": [
+     42.21,
+     42.57
+    ]
+   },
+   "support": {
+    "frac": 0.8989158163265306,
+    "ha": 253.71,
+    "lost_ha": 28.53
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "0.08743169398907104",
+    "opp_jaccard_120m": "0.1971383147853736",
+    "crop_agree_px": 227,
+    "cropG_as_W_tree_shrub_grass_px": 7,
+    "cropW_as_G_tree_shortveg_px": 482
+   },
+   "eligible": false,
+   "ambiguous_taluk": false,
+   "selection_memberships": [],
+   "reason_code": "X_SUPPORT_LT_0.90",
+   "monitoring_context": null,
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "X02",
+   "district": "Chitradurga",
+   "region": "dev_central_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 641280.0,
+    "y1": 1547520.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 0.36,
+    "glcluc_120m": 1.89,
+    "wc2020_60m": 0.0,
+    "wc2020_120m": 0.18
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     0.0,
+     0.0
+    ],
+    "120m": [
+     0.0,
+     0.0
+    ]
+   },
+   "support": {
+    "frac": 0.9779974489795918,
+    "ha": 276.03,
+    "lost_ha": 6.21
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "0.0",
+    "opp_jaccard_120m": "0.0",
+    "crop_agree_px": 0,
+    "cropG_as_W_tree_shrub_grass_px": 51,
+    "cropW_as_G_tree_shortveg_px": 22
+   },
+   "eligible": true,
+   "ambiguous_taluk": false,
+   "selection_memberships": [],
+   "reason_code": "N_ELIGIBLE_NOT_SELECTED_K5",
+   "monitoring_context": null,
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "X03",
+   "district": "Tumkur",
+   "region": "dev_central_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 733440.0,
+    "y1": 1505280.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 0.0,
+    "glcluc_120m": 0.0,
+    "wc2020_60m": 0.0,
+    "wc2020_120m": 0.18
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     0.0,
+     0.09
+    ],
+    "120m": [
+     0.0,
+     0.09
+    ]
+   },
+   "support": {
+    "frac": 0.96875,
+    "ha": 273.42,
+    "lost_ha": 8.82
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "undefined_no_opportunity",
+    "opp_jaccard_120m": "0.0",
+    "crop_agree_px": 0,
+    "cropG_as_W_tree_shrub_grass_px": 0,
+    "cropW_as_G_tree_shortveg_px": 27
+   },
+   "eligible": true,
+   "ambiguous_taluk": false,
+   "selection_memberships": [],
+   "reason_code": "N_ELIGIBLE_NOT_SELECTED_K5",
+   "monitoring_context": null,
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "X04",
+   "district": "Chitradurga",
+   "region": "dev_central_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 681600.0,
+    "y1": 1628160.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 0.0,
+    "glcluc_120m": 0.0,
+    "wc2020_60m": 1.17,
+    "wc2020_120m": 4.95
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     8.55,
+     9.81
+    ],
+    "120m": [
+     24.57,
+     28.62
+    ]
+   },
+   "support": {
+    "frac": 0.9534438775510204,
+    "ha": 269.1,
+    "lost_ha": 13.14
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "0.0",
+    "opp_jaccard_120m": "0.0",
+    "crop_agree_px": 309,
+    "cropG_as_W_tree_shrub_grass_px": 0,
+    "cropW_as_G_tree_shortveg_px": 1880
+   },
+   "eligible": true,
+   "ambiguous_taluk": false,
+   "selection_memberships": [],
+   "reason_code": "N_ELIGIBLE_NOT_SELECTED_K5",
+   "monitoring_context": null,
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "X05",
+   "district": "Chitradurga",
+   "region": "dev_central_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 670080.0,
+    "y1": 1570560.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 3.51,
+    "glcluc_120m": 11.16,
+    "wc2020_60m": 12.96,
+    "wc2020_120m": 35.91
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     17.91,
+     19.98
+    ],
+    "120m": [
+     43.74,
+     49.95
+    ]
+   },
+   "support": {
+    "frac": 0.9368622448979592,
+    "ha": 264.42,
+    "lost_ha": 17.82
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "0.08928571428571429",
+    "opp_jaccard_120m": "0.23349056603773585",
+    "crop_agree_px": 470,
+    "cropG_as_W_tree_shrub_grass_px": 66,
+    "cropW_as_G_tree_shortveg_px": 959
+   },
+   "eligible": true,
+   "ambiguous_taluk": false,
+   "selection_memberships": [
+    "main:k5:minimax",
+    "main:k5:glcluc_only_60m",
+    "main:k5:wc2020_only_60m",
+    "main:k5:mean_normalised",
+    "main:k8:minimax",
+    "main:k8:glcluc_only_60m",
+    "main:k8:wc2020_only_60m",
+    "main:k8:mean_normalised",
+    "taluk_rerun:k5:minimax",
+    "taluk_rerun:k5:glcluc_only_60m",
+    "taluk_rerun:k5:wc2020_only_60m",
+    "taluk_rerun:k5:mean_normalised",
+    "taluk_rerun:k8:minimax",
+    "taluk_rerun:k8:glcluc_only_60m",
+    "taluk_rerun:k8:wc2020_only_60m",
+    "taluk_rerun:k8:mean_normalised"
+   ],
+   "reason_code": "S_MINIMAX_K5",
+   "monitoring_context": [
+    {
+     "block_id": "X05",
+     "episode_id": "E200005",
+     "episode_class": "chirps_only",
+     "onset": "2000-05-01",
+     "end": "2000-06-01",
+     "follow_up_end": "2001-03-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "suppressed_n_impacted_lt_10",
+     "n_cohort": 5,
+     "n_baseline_ok": 4,
+     "n_impacted_both": 0,
+     "n_both_recovered": 0,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 0,
+     "share_both_recovered": null,
+     "share_ndvi_recovered_ndmi_censored": null,
+     "share_ndmi_recovered_ndvi_censored": null,
+     "share_both_censored": null,
+     "share_unresolved": null
+    },
+    {
+     "block_id": "X05",
+     "episode_id": "E200106",
+     "episode_class": "chirps_only",
+     "onset": "2001-06-01",
+     "end": "2001-08-01",
+     "follow_up_end": "2002-01-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "suppressed_n_impacted_lt_10",
+     "n_cohort": 5,
+     "n_baseline_ok": 4,
+     "n_impacted_both": 0,
+     "n_both_recovered": 0,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 0,
+     "share_both_recovered": null,
+     "share_ndvi_recovered_ndmi_censored": null,
+     "share_ndmi_recovered_ndvi_censored": null,
+     "share_both_censored": null,
+     "share_unresolved": null
+    },
+    {
+     "block_id": "X05",
+     "episode_id": "E200204",
+     "episode_class": "chirps_only",
+     "onset": "2002-04-01",
+     "end": "2003-02-01",
+     "follow_up_end": "2003-03-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "suppressed_n_impacted_lt_10",
+     "n_cohort": 5,
+     "n_baseline_ok": 4,
+     "n_impacted_both": 0,
+     "n_both_recovered": 0,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 0,
+     "share_both_recovered": null,
+     "share_ndvi_recovered_ndmi_censored": null,
+     "share_ndmi_recovered_ndvi_censored": null,
+     "share_both_censored": null,
+     "share_unresolved": null
+    },
+    {
+     "block_id": "X05",
+     "episode_id": "E200306",
+     "episode_class": "consensus",
+     "onset": "2003-06-01",
+     "end": "2004-02-01",
+     "follow_up_end": "2004-08-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "suppressed_n_impacted_lt_10",
+     "n_cohort": 5,
+     "n_baseline_ok": 0,
+     "n_impacted_both": 0,
+     "n_both_recovered": 0,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 0,
+     "share_both_recovered": null,
+     "share_ndvi_recovered_ndmi_censored": null,
+     "share_ndmi_recovered_ndvi_censored": null,
+     "share_both_censored": null,
+     "share_unresolved": null
+    },
+    {
+     "block_id": "X05",
+     "episode_id": "E200411",
+     "episode_class": "chirps_only",
+     "onset": "2004-11-01",
+     "end": "2005-03-01",
+     "follow_up_end": "2007-04-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "suppressed_n_impacted_lt_10",
+     "n_cohort": 5,
+     "n_baseline_ok": 0,
+     "n_impacted_both": 0,
+     "n_both_recovered": 0,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 0,
+     "share_both_recovered": null,
+     "share_ndvi_recovered_ndmi_censored": null,
+     "share_ndmi_recovered_ndvi_censored": null,
+     "share_both_censored": null,
+     "share_unresolved": null
+    },
+    {
+     "block_id": "X05",
+     "episode_id": "E201110",
+     "episode_class": "chirps_only",
+     "onset": "2011-10-01",
+     "end": "2012-02-01",
+     "follow_up_end": "2012-07-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "suppressed_n_impacted_lt_10",
+     "n_cohort": 4,
+     "n_baseline_ok": 0,
+     "n_impacted_both": 0,
+     "n_both_recovered": 0,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 0,
+     "share_both_recovered": null,
+     "share_ndvi_recovered_ndmi_censored": null,
+     "share_ndmi_recovered_ndvi_censored": null,
+     "share_both_censored": null,
+     "share_unresolved": null
+    },
+    {
+     "block_id": "X05",
+     "episode_id": "E201210",
+     "episode_class": "chirps_only",
+     "onset": "2012-10-01",
+     "end": "2013-02-01",
+     "follow_up_end": "2015-03-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "suppressed_n_impacted_lt_10",
+     "n_cohort": 4,
+     "n_baseline_ok": 0,
+     "n_impacted_both": 0,
+     "n_both_recovered": 0,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 0,
+     "share_both_recovered": null,
+     "share_ndvi_recovered_ndmi_censored": null,
+     "share_ndmi_recovered_ndvi_censored": null,
+     "share_both_censored": null,
+     "share_unresolved": null
+    },
+    {
+     "block_id": "X05",
+     "episode_id": "E201609",
+     "episode_class": "consensus",
+     "onset": "2016-09-01",
+     "end": "2017-04-01",
+     "follow_up_end": "2018-08-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "suppressed_n_impacted_lt_10",
+     "n_cohort": 4,
+     "n_baseline_ok": 4,
+     "n_impacted_both": 1,
+     "n_both_recovered": 1,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 0,
+     "share_both_recovered": null,
+     "share_ndvi_recovered_ndmi_censored": null,
+     "share_ndmi_recovered_ndvi_censored": null,
+     "share_both_censored": null,
+     "share_unresolved": null
+    },
+    {
+     "block_id": "X05",
+     "episode_id": "E201811",
+     "episode_class": "chirps_only",
+     "onset": "2018-11-01",
+     "end": "2019-03-01",
+     "follow_up_end": "2021-04-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "suppressed_n_impacted_lt_10",
+     "n_cohort": 4,
+     "n_baseline_ok": 4,
+     "n_impacted_both": 0,
+     "n_both_recovered": 0,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 0,
+     "share_both_recovered": null,
+     "share_ndvi_recovered_ndmi_censored": null,
+     "share_ndmi_recovered_ndvi_censored": null,
+     "share_both_censored": null,
+     "share_unresolved": null
+    }
+   ],
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "X06",
+   "district": "Tumkur",
+   "region": "dev_central_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 731520.0,
+    "y1": 1489920.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 7.92,
+    "glcluc_120m": 28.89,
+    "wc2020_60m": 37.53,
+    "wc2020_120m": 76.59
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     37.35,
+     39.87
+    ],
+    "120m": [
+     74.07,
+     80.46
+    ]
+   },
+   "support": {
+    "frac": 0.96875,
+    "ha": 273.42,
+    "lost_ha": 8.82
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "0.1074561403508772",
+    "opp_jaccard_120m": "0.24813631522896698",
+    "crop_agree_px": 546,
+    "cropG_as_W_tree_shrub_grass_px": 27,
+    "cropW_as_G_tree_shortveg_px": 1072
+   },
+   "eligible": true,
+   "ambiguous_taluk": false,
+   "selection_memberships": [
+    "main:k3:minimax",
+    "main:k3:glcluc_only_60m",
+    "main:k3:wc2020_only_60m",
+    "main:k3:mean_normalised",
+    "main:k5:minimax",
+    "main:k5:glcluc_only_60m",
+    "main:k5:wc2020_only_60m",
+    "main:k5:mean_normalised",
+    "main:k8:minimax",
+    "main:k8:glcluc_only_60m",
+    "main:k8:wc2020_only_60m",
+    "main:k8:mean_normalised",
+    "taluk_rerun:k3:minimax",
+    "taluk_rerun:k3:glcluc_only_60m",
+    "taluk_rerun:k3:wc2020_only_60m",
+    "taluk_rerun:k3:mean_normalised",
+    "taluk_rerun:k5:minimax",
+    "taluk_rerun:k5:glcluc_only_60m",
+    "taluk_rerun:k5:wc2020_only_60m",
+    "taluk_rerun:k5:mean_normalised",
+    "taluk_rerun:k8:minimax",
+    "taluk_rerun:k8:glcluc_only_60m",
+    "taluk_rerun:k8:wc2020_only_60m",
+    "taluk_rerun:k8:mean_normalised"
+   ],
+   "reason_code": "S_MINIMAX_K5",
+   "monitoring_context": [
+    {
+     "block_id": "X06",
+     "episode_id": "E200005",
+     "episode_class": "chirps_only",
+     "onset": "2000-05-01",
+     "end": "2000-06-01",
+     "follow_up_end": "2001-03-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "suppressed_n_impacted_lt_10",
+     "n_cohort": 77,
+     "n_baseline_ok": 0,
+     "n_impacted_both": 0,
+     "n_both_recovered": 0,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 0,
+     "share_both_recovered": null,
+     "share_ndvi_recovered_ndmi_censored": null,
+     "share_ndmi_recovered_ndvi_censored": null,
+     "share_both_censored": null,
+     "share_unresolved": null
+    },
+    {
+     "block_id": "X06",
+     "episode_id": "E200106",
+     "episode_class": "chirps_only",
+     "onset": "2001-06-01",
+     "end": "2001-08-01",
+     "follow_up_end": "2002-01-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "suppressed_n_impacted_lt_10",
+     "n_cohort": 77,
+     "n_baseline_ok": 0,
+     "n_impacted_both": 0,
+     "n_both_recovered": 0,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 0,
+     "share_both_recovered": null,
+     "share_ndvi_recovered_ndmi_censored": null,
+     "share_ndmi_recovered_ndvi_censored": null,
+     "share_both_censored": null,
+     "share_unresolved": null
+    },
+    {
+     "block_id": "X06",
+     "episode_id": "E200204",
+     "episode_class": "chirps_only",
+     "onset": "2002-04-01",
+     "end": "2003-02-01",
+     "follow_up_end": "2003-03-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "suppressed_n_impacted_lt_10",
+     "n_cohort": 77,
+     "n_baseline_ok": 0,
+     "n_impacted_both": 0,
+     "n_both_recovered": 0,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 0,
+     "share_both_recovered": null,
+     "share_ndvi_recovered_ndmi_censored": null,
+     "share_ndmi_recovered_ndvi_censored": null,
+     "share_both_censored": null,
+     "share_unresolved": null
+    },
+    {
+     "block_id": "X06",
+     "episode_id": "E200306",
+     "episode_class": "consensus",
+     "onset": "2003-06-01",
+     "end": "2004-02-01",
+     "follow_up_end": "2004-08-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "suppressed_n_impacted_lt_10",
+     "n_cohort": 77,
+     "n_baseline_ok": 0,
+     "n_impacted_both": 0,
+     "n_both_recovered": 0,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 0,
+     "share_both_recovered": null,
+     "share_ndvi_recovered_ndmi_censored": null,
+     "share_ndmi_recovered_ndvi_censored": null,
+     "share_both_censored": null,
+     "share_unresolved": null
+    },
+    {
+     "block_id": "X06",
+     "episode_id": "E200411",
+     "episode_class": "chirps_only",
+     "onset": "2004-11-01",
+     "end": "2005-03-01",
+     "follow_up_end": "2007-04-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "suppressed_n_impacted_lt_10",
+     "n_cohort": 77,
+     "n_baseline_ok": 0,
+     "n_impacted_both": 0,
+     "n_both_recovered": 0,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 0,
+     "share_both_recovered": null,
+     "share_ndvi_recovered_ndmi_censored": null,
+     "share_ndmi_recovered_ndvi_censored": null,
+     "share_both_censored": null,
+     "share_unresolved": null
+    },
+    {
+     "block_id": "X06",
+     "episode_id": "E201110",
+     "episode_class": "chirps_only",
+     "onset": "2011-10-01",
+     "end": "2012-02-01",
+     "follow_up_end": "2012-07-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "reported",
+     "n_cohort": 81,
+     "n_baseline_ok": 81,
+     "n_impacted_both": 11,
+     "n_both_recovered": 0,
+     "n_ndvi_recovered_ndmi_censored": 2,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 9,
+     "n_unresolved": 11,
+     "share_both_recovered": 0.0,
+     "share_ndvi_recovered_ndmi_censored": 0.1818,
+     "share_ndmi_recovered_ndvi_censored": 0.0,
+     "share_both_censored": 0.8182,
+     "share_unresolved": 1.0
+    },
+    {
+     "block_id": "X06",
+     "episode_id": "E201210",
+     "episode_class": "chirps_only",
+     "onset": "2012-10-01",
+     "end": "2013-02-01",
+     "follow_up_end": "2015-03-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "suppressed_n_impacted_lt_10",
+     "n_cohort": 81,
+     "n_baseline_ok": 81,
+     "n_impacted_both": 7,
+     "n_both_recovered": 7,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 0,
+     "share_both_recovered": null,
+     "share_ndvi_recovered_ndmi_censored": null,
+     "share_ndmi_recovered_ndvi_censored": null,
+     "share_both_censored": null,
+     "share_unresolved": null
+    },
+    {
+     "block_id": "X06",
+     "episode_id": "E201609",
+     "episode_class": "consensus",
+     "onset": "2016-09-01",
+     "end": "2017-04-01",
+     "follow_up_end": "2018-08-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "reported",
+     "n_cohort": 87,
+     "n_baseline_ok": 87,
+     "n_impacted_both": 36,
+     "n_both_recovered": 35,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 1,
+     "n_both_censored": 0,
+     "n_unresolved": 1,
+     "share_both_recovered": 0.9722,
+     "share_ndvi_recovered_ndmi_censored": 0.0,
+     "share_ndmi_recovered_ndvi_censored": 0.0278,
+     "share_both_censored": 0.0,
+     "share_unresolved": 0.0278
+    },
+    {
+     "block_id": "X06",
+     "episode_id": "E201811",
+     "episode_class": "chirps_only",
+     "onset": "2018-11-01",
+     "end": "2019-03-01",
+     "follow_up_end": "2021-04-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "reported",
+     "n_cohort": 87,
+     "n_baseline_ok": 87,
+     "n_impacted_both": 32,
+     "n_both_recovered": 31,
+     "n_ndvi_recovered_ndmi_censored": 1,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 1,
+     "share_both_recovered": 0.9688,
+     "share_ndvi_recovered_ndmi_censored": 0.0312,
+     "share_ndmi_recovered_ndvi_censored": 0.0,
+     "share_both_censored": 0.0,
+     "share_unresolved": 0.0312
+    }
+   ],
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "X07",
+   "district": "Tumkur",
+   "region": "dev_central_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 687360.0,
+    "y1": 1518720.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 4.14,
+    "glcluc_120m": 16.02,
+    "wc2020_60m": 38.97,
+    "wc2020_120m": 84.06
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     40.68,
+     42.39
+    ],
+    "120m": [
+     80.19,
+     87.21
+    ]
+   },
+   "support": {
+    "frac": 0.9550382653061223,
+    "ha": 269.55,
+    "lost_ha": 12.69
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "0.05274725274725275",
+    "opp_jaccard_120m": "0.13123092573753814",
+    "crop_agree_px": 993,
+    "cropG_as_W_tree_shrub_grass_px": 113,
+    "cropW_as_G_tree_shortveg_px": 927
+   },
+   "eligible": true,
+   "ambiguous_taluk": false,
+   "selection_memberships": [
+    "main:k3:minimax",
+    "main:k3:wc2020_only_60m",
+    "main:k3:mean_normalised",
+    "main:k5:minimax",
+    "main:k5:glcluc_only_60m",
+    "main:k5:wc2020_only_60m",
+    "main:k5:mean_normalised",
+    "main:k8:minimax",
+    "main:k8:glcluc_only_60m",
+    "main:k8:wc2020_only_60m",
+    "main:k8:mean_normalised",
+    "taluk_rerun:k3:minimax",
+    "taluk_rerun:k3:wc2020_only_60m",
+    "taluk_rerun:k3:mean_normalised",
+    "taluk_rerun:k5:minimax",
+    "taluk_rerun:k5:glcluc_only_60m",
+    "taluk_rerun:k5:wc2020_only_60m",
+    "taluk_rerun:k5:mean_normalised",
+    "taluk_rerun:k8:minimax",
+    "taluk_rerun:k8:glcluc_only_60m",
+    "taluk_rerun:k8:wc2020_only_60m",
+    "taluk_rerun:k8:mean_normalised"
+   ],
+   "reason_code": "S_MINIMAX_K5",
+   "monitoring_context": [
+    {
+     "block_id": "X07",
+     "episode_id": "E200005",
+     "episode_class": "chirps_only",
+     "onset": "2000-05-01",
+     "end": "2000-06-01",
+     "follow_up_end": "2001-03-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "suppressed_n_impacted_lt_10",
+     "n_cohort": 9,
+     "n_baseline_ok": 0,
+     "n_impacted_both": 0,
+     "n_both_recovered": 0,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 0,
+     "share_both_recovered": null,
+     "share_ndvi_recovered_ndmi_censored": null,
+     "share_ndmi_recovered_ndvi_censored": null,
+     "share_both_censored": null,
+     "share_unresolved": null
+    },
+    {
+     "block_id": "X07",
+     "episode_id": "E200106",
+     "episode_class": "chirps_only",
+     "onset": "2001-06-01",
+     "end": "2001-08-01",
+     "follow_up_end": "2002-01-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "suppressed_n_impacted_lt_10",
+     "n_cohort": 9,
+     "n_baseline_ok": 0,
+     "n_impacted_both": 0,
+     "n_both_recovered": 0,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 0,
+     "share_both_recovered": null,
+     "share_ndvi_recovered_ndmi_censored": null,
+     "share_ndmi_recovered_ndvi_censored": null,
+     "share_both_censored": null,
+     "share_unresolved": null
+    },
+    {
+     "block_id": "X07",
+     "episode_id": "E200204",
+     "episode_class": "chirps_only",
+     "onset": "2002-04-01",
+     "end": "2003-02-01",
+     "follow_up_end": "2003-03-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "suppressed_n_impacted_lt_10",
+     "n_cohort": 9,
+     "n_baseline_ok": 0,
+     "n_impacted_both": 0,
+     "n_both_recovered": 0,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 0,
+     "share_both_recovered": null,
+     "share_ndvi_recovered_ndmi_censored": null,
+     "share_ndmi_recovered_ndvi_censored": null,
+     "share_both_censored": null,
+     "share_unresolved": null
+    },
+    {
+     "block_id": "X07",
+     "episode_id": "E200306",
+     "episode_class": "consensus",
+     "onset": "2003-06-01",
+     "end": "2004-02-01",
+     "follow_up_end": "2004-08-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "suppressed_n_impacted_lt_10",
+     "n_cohort": 9,
+     "n_baseline_ok": 0,
+     "n_impacted_both": 0,
+     "n_both_recovered": 0,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 0,
+     "share_both_recovered": null,
+     "share_ndvi_recovered_ndmi_censored": null,
+     "share_ndmi_recovered_ndvi_censored": null,
+     "share_both_censored": null,
+     "share_unresolved": null
+    },
+    {
+     "block_id": "X07",
+     "episode_id": "E200411",
+     "episode_class": "chirps_only",
+     "onset": "2004-11-01",
+     "end": "2005-03-01",
+     "follow_up_end": "2007-04-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "suppressed_n_impacted_lt_10",
+     "n_cohort": 9,
+     "n_baseline_ok": 0,
+     "n_impacted_both": 0,
+     "n_both_recovered": 0,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 0,
+     "share_both_recovered": null,
+     "share_ndvi_recovered_ndmi_censored": null,
+     "share_ndmi_recovered_ndvi_censored": null,
+     "share_both_censored": null,
+     "share_unresolved": null
+    },
+    {
+     "block_id": "X07",
+     "episode_id": "E201110",
+     "episode_class": "chirps_only",
+     "onset": "2011-10-01",
+     "end": "2012-02-01",
+     "follow_up_end": "2012-07-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "suppressed_n_impacted_lt_10",
+     "n_cohort": 12,
+     "n_baseline_ok": 12,
+     "n_impacted_both": 3,
+     "n_both_recovered": 2,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 1,
+     "n_both_censored": 0,
+     "n_unresolved": 1,
+     "share_both_recovered": null,
+     "share_ndvi_recovered_ndmi_censored": null,
+     "share_ndmi_recovered_ndvi_censored": null,
+     "share_both_censored": null,
+     "share_unresolved": null
+    },
+    {
+     "block_id": "X07",
+     "episode_id": "E201210",
+     "episode_class": "chirps_only",
+     "onset": "2012-10-01",
+     "end": "2013-02-01",
+     "follow_up_end": "2015-03-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "suppressed_n_impacted_lt_10",
+     "n_cohort": 12,
+     "n_baseline_ok": 12,
+     "n_impacted_both": 6,
+     "n_both_recovered": 5,
+     "n_ndvi_recovered_ndmi_censored": 1,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 1,
+     "share_both_recovered": null,
+     "share_ndvi_recovered_ndmi_censored": null,
+     "share_ndmi_recovered_ndvi_censored": null,
+     "share_both_censored": null,
+     "share_unresolved": null
+    },
+    {
+     "block_id": "X07",
+     "episode_id": "E201609",
+     "episode_class": "consensus",
+     "onset": "2016-09-01",
+     "end": "2017-04-01",
+     "follow_up_end": "2018-08-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "reported",
+     "n_cohort": 13,
+     "n_baseline_ok": 13,
+     "n_impacted_both": 10,
+     "n_both_recovered": 8,
+     "n_ndvi_recovered_ndmi_censored": 1,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 1,
+     "n_unresolved": 2,
+     "share_both_recovered": 0.8,
+     "share_ndvi_recovered_ndmi_censored": 0.1,
+     "share_ndmi_recovered_ndvi_censored": 0.0,
+     "share_both_censored": 0.1,
+     "share_unresolved": 0.2
+    },
+    {
+     "block_id": "X07",
+     "episode_id": "E201811",
+     "episode_class": "chirps_only",
+     "onset": "2018-11-01",
+     "end": "2019-03-01",
+     "follow_up_end": "2021-04-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "suppressed_n_impacted_lt_10",
+     "n_cohort": 13,
+     "n_baseline_ok": 13,
+     "n_impacted_both": 6,
+     "n_both_recovered": 6,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 0,
+     "share_both_recovered": null,
+     "share_ndvi_recovered_ndmi_censored": null,
+     "share_ndmi_recovered_ndvi_censored": null,
+     "share_both_censored": null,
+     "share_unresolved": null
+    }
+   ],
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "X08",
+   "district": "Gulbarga",
+   "region": "dev_ne_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 766080.0,
+    "y1": 1939200.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 1.89,
+    "glcluc_120m": 7.92,
+    "wc2020_60m": 10.44,
+    "wc2020_120m": 29.7
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     9.9,
+     9.9
+    ],
+    "120m": [
+     25.74,
+     25.74
+    ]
+   },
+   "support": {
+    "frac": 0.9572704081632653,
+    "ha": 270.18,
+    "lost_ha": 12.06
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "0.14166666666666666",
+    "opp_jaccard_120m": "0.25149700598802394",
+    "crop_agree_px": 216,
+    "cropG_as_W_tree_shrub_grass_px": 6,
+    "cropW_as_G_tree_shortveg_px": 283
+   },
+   "eligible": true,
+   "ambiguous_taluk": false,
+   "selection_memberships": [
+    "main:k5:wc2020_only_60m",
+    "main:k8:minimax",
+    "main:k8:wc2020_only_60m",
+    "main:k8:mean_normalised",
+    "taluk_rerun:k5:wc2020_only_60m",
+    "taluk_rerun:k8:minimax",
+    "taluk_rerun:k8:wc2020_only_60m",
+    "taluk_rerun:k8:mean_normalised"
+   ],
+   "reason_code": "N_ELIGIBLE_NOT_SELECTED_K5",
+   "monitoring_context": null,
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "X09",
+   "district": "Gulbarga",
+   "region": "dev_ne_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 775680.0,
+    "y1": 1939200.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 1.98,
+    "glcluc_120m": 3.78,
+    "wc2020_60m": 3.96,
+    "wc2020_120m": 8.1
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     4.41,
+     4.5
+    ],
+    "120m": [
+     7.92,
+     8.01
+    ]
+   },
+   "support": {
+    "frac": 0.9760841836734694,
+    "ha": 275.49,
+    "lost_ha": 6.75
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "0.08196721311475409",
+    "opp_jaccard_120m": "0.32",
+    "crop_agree_px": 45,
+    "cropG_as_W_tree_shrub_grass_px": 1,
+    "cropW_as_G_tree_shortveg_px": 66
+   },
+   "eligible": true,
+   "ambiguous_taluk": false,
+   "selection_memberships": [
+    "taluk_rerun:k8:glcluc_only_60m"
+   ],
+   "reason_code": "N_ELIGIBLE_NOT_SELECTED_K5",
+   "monitoring_context": null,
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "X10",
+   "district": "Bellary",
+   "region": "dev_ne_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 670080.0,
+    "y1": 1664640.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 2.7,
+    "glcluc_120m": 9.18,
+    "wc2020_60m": 5.67,
+    "wc2020_120m": 14.58
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     9.63,
+     9.81
+    ],
+    "120m": [
+     26.46,
+     26.64
+    ]
+   },
+   "support": {
+    "frac": 0.9996811224489796,
+    "ha": 282.15,
+    "lost_ha": 0.09
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "0.2236842105263158",
+    "opp_jaccard_120m": "0.41935483870967744",
+    "crop_agree_px": 439,
+    "cropG_as_W_tree_shrub_grass_px": 14,
+    "cropW_as_G_tree_shortveg_px": 386
+   },
+   "eligible": true,
+   "ambiguous_taluk": false,
+   "selection_memberships": [
+    "main:k8:minimax",
+    "main:k8:glcluc_only_60m",
+    "main:k8:mean_normalised",
+    "taluk_rerun:k8:glcluc_only_60m",
+    "taluk_rerun:k8:mean_normalised"
+   ],
+   "reason_code": "N_ELIGIBLE_NOT_SELECTED_K5",
+   "monitoring_context": null,
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "X11",
+   "district": "Koppal",
+   "region": "dev_ne_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 666240.0,
+    "y1": 1729920.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 0.0,
+    "glcluc_120m": 0.27,
+    "wc2020_60m": 4.86,
+    "wc2020_120m": 16.56
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     3.87,
+     6.3
+    ],
+    "120m": [
+     9.36,
+     17.01
+    ]
+   },
+   "support": {
+    "frac": 0.9534438775510204,
+    "ha": 269.1,
+    "lost_ha": 13.14
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "0.0",
+    "opp_jaccard_120m": "0.016304347826086956",
+    "crop_agree_px": 138,
+    "cropG_as_W_tree_shrub_grass_px": 5,
+    "cropW_as_G_tree_shortveg_px": 1659
+   },
+   "eligible": true,
+   "ambiguous_taluk": true,
+   "selection_memberships": [],
+   "reason_code": "N_ELIGIBLE_NOT_SELECTED_K5",
+   "monitoring_context": null,
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "X12",
+   "district": "Koppal",
+   "region": "dev_ne_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 608640.0,
+    "y1": 1706880.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 0.0,
+    "glcluc_120m": 0.81,
+    "wc2020_60m": 0.0,
+    "wc2020_120m": 0.0
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     4.32,
+     8.1
+    ],
+    "120m": [
+     14.58,
+     29.7
+    ]
+   },
+   "support": {
+    "frac": 0.9550382653061223,
+    "ha": 269.55,
+    "lost_ha": 12.69
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "undefined_no_opportunity",
+    "opp_jaccard_120m": "0.0",
+    "crop_agree_px": 1453,
+    "cropG_as_W_tree_shrub_grass_px": 17,
+    "cropW_as_G_tree_shortveg_px": 1162
+   },
+   "eligible": true,
+   "ambiguous_taluk": true,
+   "selection_memberships": [],
+   "reason_code": "N_ELIGIBLE_NOT_SELECTED_K5",
+   "monitoring_context": null,
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "X13",
+   "district": "Gulbarga",
+   "region": "dev_ne_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 654720.0,
+    "y1": 1916160.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 0.0,
+    "glcluc_120m": 0.0,
+    "wc2020_60m": 1.8,
+    "wc2020_120m": 7.11
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     37.17,
+     38.52
+    ],
+    "120m": [
+     87.3,
+     90.36
+    ]
+   },
+   "support": {
+    "frac": 0.9885204081632653,
+    "ha": 279.0,
+    "lost_ha": 3.24
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "0.0",
+    "opp_jaccard_120m": "0.0",
+    "crop_agree_px": 1926,
+    "cropG_as_W_tree_shrub_grass_px": 9,
+    "cropW_as_G_tree_shortveg_px": 626
+   },
+   "eligible": true,
+   "ambiguous_taluk": false,
+   "selection_memberships": [],
+   "reason_code": "N_ELIGIBLE_NOT_SELECTED_K5",
+   "monitoring_context": null,
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "X14",
+   "district": "Gulbarga",
+   "region": "dev_ne_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 683520.0,
+    "y1": 1920000.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 0.0,
+    "glcluc_120m": 0.0,
+    "wc2020_60m": 6.84,
+    "wc2020_120m": 23.04
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     18.54,
+     19.62
+    ],
+    "120m": [
+     46.89,
+     51.39
+    ]
+   },
+   "support": {
+    "frac": 1.0,
+    "ha": 282.24,
+    "lost_ha": 0.0
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "0.0",
+    "opp_jaccard_120m": "0.0",
+    "crop_agree_px": 1048,
+    "cropG_as_W_tree_shrub_grass_px": 6,
+    "cropW_as_G_tree_shortveg_px": 1440
+   },
+   "eligible": true,
+   "ambiguous_taluk": false,
+   "selection_memberships": [
+    "main:k8:wc2020_only_60m",
+    "taluk_rerun:k8:wc2020_only_60m"
+   ],
+   "reason_code": "N_ELIGIBLE_NOT_SELECTED_K5",
+   "monitoring_context": null,
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "X15",
+   "district": "Gulbarga",
+   "region": "dev_ne_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 720000.0,
+    "y1": 1948800.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 0.0,
+    "glcluc_120m": 0.0,
+    "wc2020_60m": 4.41,
+    "wc2020_120m": 19.53
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     11.25,
+     13.23
+    ],
+    "120m": [
+     35.28,
+     42.66
+    ]
+   },
+   "support": {
+    "frac": 0.9375,
+    "ha": 264.6,
+    "lost_ha": 17.64
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "0.0",
+    "opp_jaccard_120m": "0.0",
+    "crop_agree_px": 1309,
+    "cropG_as_W_tree_shrub_grass_px": 2,
+    "cropW_as_G_tree_shortveg_px": 994
+   },
+   "eligible": true,
+   "ambiguous_taluk": true,
+   "selection_memberships": [],
+   "reason_code": "N_ELIGIBLE_NOT_SELECTED_K5",
+   "monitoring_context": null,
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "X16",
+   "district": "Bellary",
+   "region": "dev_ne_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 700800.0,
+    "y1": 1697280.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 2.07,
+    "glcluc_120m": 8.73,
+    "wc2020_60m": 6.57,
+    "wc2020_120m": 16.65
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     11.61,
+     11.61
+    ],
+    "120m": [
+     28.89,
+     28.89
+    ]
+   },
+   "support": {
+    "frac": 0.948341836734694,
+    "ha": 267.66,
+    "lost_ha": 14.58
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "0.2",
+    "opp_jaccard_120m": "0.330188679245283",
+    "crop_agree_px": 1446,
+    "cropG_as_W_tree_shrub_grass_px": 107,
+    "cropW_as_G_tree_shortveg_px": 361
+   },
+   "eligible": true,
+   "ambiguous_taluk": true,
+   "selection_memberships": [
+    "main:k8:minimax",
+    "main:k8:glcluc_only_60m",
+    "main:k8:wc2020_only_60m"
+   ],
+   "reason_code": "N_ELIGIBLE_NOT_SELECTED_K5",
+   "monitoring_context": null,
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "X17",
+   "district": "Chikkaballapura",
+   "region": "dev_eastern_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 821760.0,
+    "y1": 1482240.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 4.32,
+    "glcluc_120m": 14.85,
+    "wc2020_60m": 6.84,
+    "wc2020_120m": 18.0
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     25.56,
+     26.01
+    ],
+    "120m": [
+     60.21,
+     60.75
+    ]
+   },
+   "support": {
+    "frac": 0.9553571428571428,
+    "ha": 269.64,
+    "lost_ha": 12.6
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "0.08771929824561403",
+    "opp_jaccard_120m": "0.18122977346278318",
+    "crop_agree_px": 1385,
+    "cropG_as_W_tree_shrub_grass_px": 18,
+    "cropW_as_G_tree_shortveg_px": 784
+   },
+   "eligible": true,
+   "ambiguous_taluk": false,
+   "selection_memberships": [
+    "main:k3:glcluc_only_60m",
+    "main:k5:minimax",
+    "main:k5:glcluc_only_60m",
+    "main:k5:mean_normalised",
+    "main:k8:minimax",
+    "main:k8:glcluc_only_60m",
+    "main:k8:wc2020_only_60m",
+    "main:k8:mean_normalised",
+    "taluk_rerun:k3:glcluc_only_60m",
+    "taluk_rerun:k5:minimax",
+    "taluk_rerun:k5:glcluc_only_60m",
+    "taluk_rerun:k5:mean_normalised",
+    "taluk_rerun:k8:minimax",
+    "taluk_rerun:k8:glcluc_only_60m",
+    "taluk_rerun:k8:wc2020_only_60m",
+    "taluk_rerun:k8:mean_normalised"
+   ],
+   "reason_code": "S_MINIMAX_K5",
+   "monitoring_context": [
+    {
+     "block_id": "X17",
+     "episode_id": "E200208",
+     "episode_class": "consensus",
+     "onset": "2002-08-01",
+     "end": "2004-02-01",
+     "follow_up_end": "2006-03-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "suppressed_n_impacted_lt_10",
+     "n_cohort": 17,
+     "n_baseline_ok": 17,
+     "n_impacted_both": 8,
+     "n_both_recovered": 8,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 0,
+     "share_both_recovered": null,
+     "share_ndvi_recovered_ndmi_censored": null,
+     "share_ndmi_recovered_ndvi_censored": null,
+     "share_both_censored": null,
+     "share_unresolved": null
+    },
+    {
+     "block_id": "X17",
+     "episode_id": "E200610",
+     "episode_class": "chirps_only",
+     "onset": "2006-10-01",
+     "end": "2007-03-01",
+     "follow_up_end": "2009-04-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "suppressed_n_impacted_lt_10",
+     "n_cohort": 17,
+     "n_baseline_ok": 17,
+     "n_impacted_both": 7,
+     "n_both_recovered": 7,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 0,
+     "share_both_recovered": null,
+     "share_ndvi_recovered_ndmi_censored": null,
+     "share_ndmi_recovered_ndvi_censored": null,
+     "share_both_censored": null,
+     "share_unresolved": null
+    },
+    {
+     "block_id": "X17",
+     "episode_id": "E200910",
+     "episode_class": "chirps_only",
+     "onset": "2009-10-01",
+     "end": "2010-03-01",
+     "follow_up_end": "2012-04-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "suppressed_n_impacted_lt_10",
+     "n_cohort": 17,
+     "n_baseline_ok": 17,
+     "n_impacted_both": 3,
+     "n_both_recovered": 2,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 1,
+     "n_both_censored": 0,
+     "n_unresolved": 1,
+     "share_both_recovered": null,
+     "share_ndvi_recovered_ndmi_censored": null,
+     "share_ndmi_recovered_ndvi_censored": null,
+     "share_both_censored": null,
+     "share_unresolved": null
+    },
+    {
+     "block_id": "X17",
+     "episode_id": "E201610",
+     "episode_class": "consensus",
+     "onset": "2016-10-01",
+     "end": "2017-03-01",
+     "follow_up_end": "2018-06-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "reported",
+     "n_cohort": 18,
+     "n_baseline_ok": 18,
+     "n_impacted_both": 11,
+     "n_both_recovered": 11,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 0,
+     "share_both_recovered": 1.0,
+     "share_ndvi_recovered_ndmi_censored": 0.0,
+     "share_ndmi_recovered_ndvi_censored": 0.0,
+     "share_both_censored": 0.0,
+     "share_unresolved": 0.0
+    },
+    {
+     "block_id": "X17",
+     "episode_id": "E201809",
+     "episode_class": "consensus",
+     "onset": "2018-09-01",
+     "end": "2019-03-01",
+     "follow_up_end": "2021-04-01",
+     "cohort": "tree_tall (GLCLUC epoch <= onset-1, >= 5 m), thinned 32x32 sample",
+     "status": "reported",
+     "n_cohort": 18,
+     "n_baseline_ok": 18,
+     "n_impacted_both": 12,
+     "n_both_recovered": 12,
+     "n_ndvi_recovered_ndmi_censored": 0,
+     "n_ndmi_recovered_ndvi_censored": 0,
+     "n_both_censored": 0,
+     "n_unresolved": 0,
+     "share_both_recovered": 1.0,
+     "share_ndvi_recovered_ndmi_censored": 0.0,
+     "share_ndmi_recovered_ndvi_censored": 0.0,
+     "share_both_censored": 0.0,
+     "share_unresolved": 0.0
+    }
+   ],
+   "field_verification_status": "unknown"
+  },
+  {
+   "block_id": "X18",
+   "district": "Kolar",
+   "region": "dev_eastern_dry",
+   "footprint_reference": {
+    "crs": "EPSG:32643",
+    "x0": 850560.0,
+    "y1": 1503360.0,
+    "size_px": 64,
+    "pixel_m": 30
+   },
+   "observation_dates": {
+    "glcluc_cropland_epoch": "2016-2019",
+    "glcluc_map": "2020",
+    "wc2020": "2020",
+    "wc2021": "2021"
+   },
+   "source_versions": {
+    "glcluc": "GLCLU2000-2020 v2",
+    "wc2020": "WorldCover v100",
+    "wc2021": "WorldCover v200 (stress only)",
+    "stac_items": {
+     "wc2020": [
+      "ESA_WorldCover_10m_2020_v100_N12E075",
+      "ESA_WorldCover_10m_2020_v100_N12E078",
+      "ESA_WorldCover_10m_2020_v100_N15E075"
+     ],
+     "wc2021": [
+      "ESA_WorldCover_10m_2021_v200_N12E075",
+      "ESA_WorldCover_10m_2021_v200_N12E078",
+      "ESA_WorldCover_10m_2021_v200_N15E075"
+     ]
+    }
+   },
+   "scenario_values_ha": {
+    "glcluc_60m": 0.54,
+    "glcluc_120m": 2.52,
+    "wc2020_60m": 0.27,
+    "wc2020_120m": 0.99
+   },
+   "stress_wc2021_ha_bounds": {
+    "60m": [
+     3.6,
+     4.23
+    ],
+    "120m": [
+     7.56,
+     11.7
+    ]
+   },
+   "support": {
+    "frac": 0.96875,
+    "ha": 273.42,
+    "lost_ha": 8.82
+   },
+   "disagreement": {
+    "opp_jaccard_60m": "0.0",
+    "opp_jaccard_120m": "0.0",
+    "crop_agree_px": 499,
+    "cropG_as_W_tree_shrub_grass_px": 102,
+    "cropW_as_G_tree_shortveg_px": 493
+   },
+   "eligible": true,
+   "ambiguous_taluk": false,
+   "selection_memberships": [],
+   "reason_code": "N_ELIGIBLE_NOT_SELECTED_K5",
+   "monitoring_context": null,
+   "field_verification_status": "unknown"
+  }
+ ]
+}

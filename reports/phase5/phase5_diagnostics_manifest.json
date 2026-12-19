@@ -1,0 +1,336 @@
+{
+  "artefact": "Phase-5 diagnostics ZIP",
+  "created_utc": "2026-12-19T13:35:05+00:00",
+  "sources": [
+    {
+      "name": "reports/phase5_verdict.md",
+      "identifier": "e83a5474e2ae0f397e4cd8b198a72d3634ee3205cf2fba9162b5deab47c1638a",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase5_results.md",
+      "identifier": "62f3338465dd3a7c12e1ae73fce26e8c8859855bbf99366aa45ffbeff4804df9",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase5_lock_audit.md",
+      "identifier": "382c716f2f7d7453cc3693e48aad1430547d5ad09af19cb2960c22f9a2e2e8f7",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase5/field_cards.md",
+      "identifier": "98c8e9d62be8a6504c230a5d4cdb19aab433d6c41fc108fbbdd519bfb7a71270",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase5/field_review_form_blank.md",
+      "identifier": "20acd0be0cdfdd1506b56d228f5a697d7017f47b65b1a438b2bb2934b20840ec",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase5/fig_k5_regret_comparison.png",
+      "identifier": "28e2f946a2fcd6c2d31af723ed08c70cb402436bf25c2e3f6dd092624135c6e8",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase4_access_audit.md",
+      "identifier": "395c97864ff9fcc76ea8a307a5737fefb569ca0f24fa6cbacb597fb3c3f859e3",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase5/maps/B03_map.png",
+      "identifier": "049b13ae132f05ca00c108822a816424e90232e92076d651c2e8a9ea264ee19a",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase5/maps/X05_map.png",
+      "identifier": "e9530f7969cc8dfc17d0cd061ba16b66ba0ff984ea3ef884eb94fa376a260147",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase5/maps/X06_map.png",
+      "identifier": "238793948b2fe39d91286de9be327a601c90f141d28ff702fd097b355bddd660",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase5/maps/X07_map.png",
+      "identifier": "bfafb6033f80c58d6c913ee1ccef8edbd1df2c61f6e54ce5c5e4d74912d458eb",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase5/maps/X17_map.png",
+      "identifier": "bf0ae580292a18213e36f8db266809dcc3931818629e26bee9421a4231f138aa",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "data/processed/phase5/per_block_design.csv",
+      "identifier": "8c7667349374918ff3af751952ef012601c753518f2e553ee5b6e8169878836c",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "data/processed/phase5/per_scenario_design.csv",
+      "identifier": "8329f6cef74ee9a694347c8d76b4967a77515a9179788262b2410b03e2f291e3",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "data/processed/phase5/random_benchmark.json",
+      "identifier": "c27fb982ff4dc419718e2a0661d8354f92c9fd81e0f1f5cb6a8b43d572c2d384",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "data/processed/phase5/selection_summary.json",
+      "identifier": "712cb8206da3d6d4a829bf779b377c36bad5e1eb7e6de1b4d9bd3523dfecdc42",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "data/processed/phase5/per_block_stress_wc2021.csv",
+      "identifier": "2c4f71f6225b2a4fdc88e8791edf2bb2290d4dc01a5245947bd1f61ed166e2bf",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "data/processed/phase5/per_scenario_stress_wc2021.csv",
+      "identifier": "1f8b835d4e3a9657b4db55ba9cb87697c25a9566227fe506a29d3f8a9bb2552c",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "data/processed/phase5/stress_summary.json",
+      "identifier": "39efea32a8ed4fea29fc2dc55fb1ccddf10c631a6a3fa7ac4679f0f28ecc972e",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "data/processed/phase5/monitoring_context_k5.csv",
+      "identifier": "a2c5640b6bf79c3979c37ca6eb824d979253adb1e0fdd860d1aa269846d3e3ca",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "data/processed/phase5/planning_record_v1.json",
+      "identifier": "0c190417642fa20fd8a34917bbbfd531bd476701970cdbf5ca2dbd7fe44241b0",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "data/processed/phase5/footprints.csv",
+      "identifier": "80dff101976a7675364ed1611c472326c584387ca3f0afe0a1f4b1064c773181",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "data/processed/phase5/preflight.json",
+      "identifier": "27bbbebebd3d35ac2327babb2dace8613a44b0f9e5604c765eb90809312b7b5a",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "data/processed/phase5/acquisition_summary.json",
+      "identifier": "e5f674e7bd0141c23d967c1f2ad08f9fddff4afb437a610c572bcbaab10628f6",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "data/processed/phase5/acquisition_log.jsonl",
+      "identifier": "137c8ab606ce868e60258387c1bd9a82051ff3f73b892f4b1ecd35ba9afed06b",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "data/processed/phase5/frozen_shortlists.json",
+      "identifier": "86ad8e90e8a8a36be3e5de3ef8cfce86d4d275a2d6e378a436c5666d5c139fee",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "data/processed/phase5/frozen_shortlists.sha256",
+      "identifier": "88e352ff2e8a71f9fa0c5cdee69fa39658d6da0896aac50afc44878d4e1a4c2a",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "data/processed/phase5/input_fingerprints.json",
+      "identifier": "c1edee055f8c1437936c9987aaa37ac3ffbafac5d9db6899de3907dd918749e6",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "data/processed/phase5/phase5_design_manifest.json",
+      "identifier": "55a8da2eca3443b84cde886896e0377a69a46a90f8e81cb1cedc4293e787b6ed",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "data/processed/phase5/phase5_stress_manifest.json",
+      "identifier": "1fabeadd03656be719d72cb1e7efe5d2d6f081f7fc6e271137bad05a25509add",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "data/processed/phase5/phase5_cards_manifest.json",
+      "identifier": "3a5bc3bf7c19e1f1d68390ab7301fbd5a39acc0ea05fc613e9372e03dd95abfa",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "configs/phase5_config.json",
+      "identifier": "8bbc4f3a37117265affb475fbe84b8754a30a1e0137f8f7bd8cd6c48f1214369",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "research/phase5_protocol.md",
+      "identifier": "3ce64e4dfed06f7242f7f1f70a6a2a4b949c460ee83bbf031fb36820c691433c",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "src/ecoresolve/planning/survey.py",
+      "identifier": "07e1fc22fb1b0d3adf15909aa6c4739387ebb7c3acf576082efb11bf87f29d9e",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "src/ecoresolve/planning/monitoring.py",
+      "identifier": "4bf894a328e9848cd0f464deeb56f95d490033e99eb6a0d0ee12a4c5403268cc",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "scripts/phase5_run.py",
+      "identifier": "d09607fffdfd4c1d5d0a0fcd11223956d6efb866599cb6785388885d352e94f5",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "scripts/phase5_acquire.py",
+      "identifier": "facc5360567397648b5580290e56096b104619cca1a9e3442879484e210ccd14",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "scripts/phase5_preflight.py",
+      "identifier": "8339fff1882745a320aec75d96073d7d912a76a104167e9c059e3abc7990075a",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "scripts/phase5_cards.py",
+      "identifier": "dba389399c041c7a7f2f54bdbb44ce3ca664ba5ac380d6355d7f6758b5e1bfd6",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "tests/test_phase5_planning.py",
+      "identifier": "c5565afea3a91be0aa3c8ebc6fc89fa9dd783351b3a03dee59e0654003428269",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "research/phase5_validation_design.md",
+      "identifier": "ec18964344438ef68f6a03881a867f920e3f2c6ec067548d61859ff618fc9eed",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "research/phase5_positioning.md",
+      "identifier": "008b014f0c275809885f3fc0c61ecf4b3ebc76e1e6f831c9c1cd8ec47fa77c64",
+      "native_resolution": "n/a (derived)",
+      "licence": "project-internal; derived from CC BY 4.0 maps",
+      "access_date": "2026-12-19"
+    }
+  ],
+  "parameters": {
+    "files": 42,
+    "groups": [
+      "reports",
+      "maps",
+      "tables",
+      "frozen",
+      "code",
+      "design_docs"
+    ]
+  },
+  "outputs": [
+    {
+      "path": "reports/phase5/phase5_diagnostics.zip",
+      "sha256": "787605691ff017f583d98b469de834a65b6dc5c367a0edbc2f32013f0f565ce0"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows 11",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": "development blocks only; no imagery, grids, caches or full texts"
+}

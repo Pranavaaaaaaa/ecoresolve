@@ -134,3 +134,31 @@ is preserved (D-042).
 **Literature.** The access log was written; Dou 2024 was read in full; the novelty matrix access levels were updated.
 
 **Package.** The diagnostics ZIP, the handover (Phase-3 handover preserved) and the progress files.
+
+## 2026-12-19 — Phase 5 (survey prioritisation under land-cover map disagreement)
+**Preflight.**
+- Guarded anonymous WorldCover 2020 v100 / 2021 v200 windows for the 31 development footprints: 127 requests, 0
+  failures.
+- GLCLUC registration check: exact.
+- GLCLUC cropland epoch is 2016-2019.
+- 1 m modal aggregation; ties treated as unknown.
+- Lock intersections: none (X11 is 4.53 km from Raichur).
+- Prior-exposure register.
+
+**Freeze** (`0ab5db3`). `research/phase5_protocol.md`, `configs/phase5_config.json`, `src/ecoresolve/planning/`
+(survey and monitoring), mock-raster tests and fingerprints (D-043).
+
+**Design** (`d7e6aad`). Per-block proximity, eligibility (27/31), exact minimax k = 3/5/8 with MILP check, baselines,
+seeded random sets and the taluk rerun. Frozen lists were hashed and committed before stress. Manifest-call fix
+(D-044).
+
+**Boundary commit.**
+- WorldCover 2021 stress test (INCOMPLETE: bounds).
+- Monitoring context (M0 joint flags; suppression rule).
+- Maps and field cards, blank form, planning record v1, and the draft blinded validation design.
+- Positioning (ISRO GROW page, FAO definition; GROW PDF and South Asia DOI not readable).
+- Phase-4 audit amendments A1/A2 and manuscript draft 2.1 (+ changelog).
+- Verdict, results, lock audit, diagnostics ZIP and handover (Phase-4 handover preserved as
+  `RESEARCH_HANDOVER_phase4.md`).
+- 203 tests pass, 1 skipped (D-045).
+

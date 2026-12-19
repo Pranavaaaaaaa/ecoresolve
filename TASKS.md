@@ -97,6 +97,17 @@ Legend: [x] done (artefact exists) · [~] partial · [ ] open · (B-n) blocked, 
 - [x] Manuscript draft 2 + change log; JSTARS framing; contribution checklist; AI-use statement draft
 - [x] Legal full-text attempts and access log (`research/phase4_literature_access.md`)
 - [x] Diagnostics ZIP (`reports/phase4/phase4_diagnostics.zip`); handover; progress files
-- [ ] (B-17) Strategist: any future geographic test requires a new protocol (not authorised; no Phase 5)
+- [ ] (B-17) Strategist: any future geographic test requires a new protocol (not authorised)
 - [ ] (B-18) PI: authorship, venue, APC, AI-use statement, submission approval
 - [ ] (B-3) PI: institutional full texts (Anwer, De Vos, Yan, Kahveci, Kladny)
+
+## Phase 5: survey prioritisation under land-cover map disagreement (2026-12-19)
+- [x] Preflight: WorldCover 2020/2021 windows (31 footprints, guarded, 109 s), GLCLUC registration, 1 m modal aggregation, locks, prior exposures
+- [x] Freeze before any score: protocol, config, planning library, mock-raster tests, fingerprints (`0ab5db3`)
+- [x] Design: scores, exact minimax (k = 3/5/8), baselines, random, taluk rerun; frozen lists hashed and committed (`d7e6aad`)
+- [x] WorldCover 2021 stress test (INCOMPLETE: bounds only); monitoring context; maps, field cards, blank form, record v1
+- [x] Draft blinded validation design; positioning (GROW/ISRO/FAO; time-boxed)
+- [x] Amendments: Phase-4 audit A1/A2; manuscript draft 2.1 (§2, §4.2, Appendix C)
+- [x] Verdict, results, lock audit, diagnostics ZIP, handover (Phase-4 handover preserved)
+- [ ] (B-19) Strategist/PI: accept or close the planning prototype; any fieldwork needs approval, ethics and consent
+- [ ] (B-18) PI: confirm Appendix-C acknowledgement facts (incl. ChatGPT/Codex via briefs), authors, APC, submission

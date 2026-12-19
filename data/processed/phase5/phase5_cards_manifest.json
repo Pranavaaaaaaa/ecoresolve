@@ -1,0 +1,71 @@
+{
+  "artefact": "phase5_field_material",
+  "created_utc": "2026-12-19T13:28:10+00:00",
+  "sources": [
+    {
+      "name": "frozen shortlists",
+      "path": "data/processed/phase5/frozen_shortlists.json",
+      "sha256_verified": "86ad8e90e8a8a36be3e5de3ef8cfce86d4d275a2d6e378a436c5666d5c139fee"
+    }
+  ],
+  "parameters": {
+    "config": "configs/phase5_config.json"
+  },
+  "outputs": [
+    {
+      "path": "reports/phase5/field_cards.md",
+      "sha256": "98c8e9d62be8a6504c230a5d4cdb19aab433d6c41fc108fbbdd519bfb7a71270"
+    },
+    {
+      "path": "reports/phase5/field_review_form_blank.md",
+      "sha256": "20acd0be0cdfdd1506b56d228f5a697d7017f47b65b1a438b2bb2934b20840ec"
+    },
+    {
+      "path": "data/processed/phase5/planning_record_v1.json",
+      "sha256": "0c190417642fa20fd8a34917bbbfd531bd476701970cdbf5ca2dbd7fe44241b0"
+    },
+    {
+      "path": "reports/phase5/fig_k5_regret_comparison.png",
+      "sha256": "28e2f946a2fcd6c2d31af723ed08c70cb402436bf25c2e3f6dd092624135c6e8"
+    },
+    {
+      "path": "reports/phase5/maps/B03_map.png",
+      "sha256": "049b13ae132f05ca00c108822a816424e90232e92076d651c2e8a9ea264ee19a"
+    },
+    {
+      "path": "reports/phase5/maps/X05_map.png",
+      "sha256": "e9530f7969cc8dfc17d0cd061ba16b66ba0ff984ea3ef884eb94fa376a260147"
+    },
+    {
+      "path": "reports/phase5/maps/X06_map.png",
+      "sha256": "238793948b2fe39d91286de9be327a601c90f141d28ff702fd097b355bddd660"
+    },
+    {
+      "path": "reports/phase5/maps/X07_map.png",
+      "sha256": "bfafb6033f80c58d6c913ee1ccef8edbd1df2c61f6e54ce5c5e4d74912d458eb"
+    },
+    {
+      "path": "reports/phase5/maps/X17_map.png",
+      "sha256": "bf0ae580292a18213e36f8db266809dcc3931818629e26bee9421a4231f138aa"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows 11",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": "Planning prototype; no visits or contact; field verification status unknown."
+}

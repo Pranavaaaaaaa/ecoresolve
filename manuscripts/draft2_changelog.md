@@ -55,3 +55,23 @@
 | V4 | Appendix B (human contribution checklist) and Appendix C (draft AI-use statement) added for PI review. The GRSS page states no AI policy; the IEEE policy is to be checked before submission. |
 | V5 | Appendix A provenance: "Phase-3 commit (see handover)" → `f44a752` (taluk sensitivity; D-035 errata). New rows added for the signed A₂ definition, the interval convention, the common-sample counts and the JSTARS constraints. |
 | V6 | The Phase-4 replication outcome is mentioned only as out of scope (INCONCLUSIVE, coverage failure). Nothing from Phase 3 or 4 enters the paper's results. |
+
+## Draft 2.1 (2026-12-19, Phase 5; dated amendments, draft 2 preserved unchanged)
+1. **§2 Anwer et al. 2026.**
+   - Added the strategist-supplied notes, marked "externally supplied, not read by us": 8-day GOSIF vs 16-day matched
+     cadence; paired median GOSIF − NDVI difference −8 → +64 days; distinct from the dry-quartile baseline screen
+     (+80 → +8); survival analyses.
+   - Removed the implication that our cadence, ordering or censoring handling is new on its own.
+   - Distinguished screening near-zero baselines (theirs) from flooring a scale estimate (ours).
+2. **§2 De Vos et al. 2025.** Their 2021-2022 temporal validation (externally supplied) is kept separate from geographic
+   confirmation.
+3. **§2 Yan 2025 and Kladny 2024.** Added the public USGS record and the publisher route; both returned HTTP 403 to our
+   requests on 2026-12-19. Access levels unchanged (metadata; abstract).
+4. **§4.2.** "193 pairs / 99 units" is now labelled M0, with the method-specific counts M2 83 / 46 and M3 150 / 71
+   (all 13 events, 9 clusters).
+5. **Appendix C replaced** by a section-by-section acknowledgements proposal, checked against the IEEE Author Center
+   policy page (read 2026-12-19).
+   - It covers Claude Code, plus ChatGPT/Codex via the strategist's briefs (to be confirmed by the PI).
+   - It marks frozen, exploratory and post-hoc status per section, and asserts no unverified human action.
+6. **Header.** In a clean journal copy, the draft history and the appendices for the PI move out of the scientific text.
+7. **Unchanged.** The signed A₂ correction (draft 2) and every number.

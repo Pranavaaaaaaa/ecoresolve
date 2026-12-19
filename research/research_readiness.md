@@ -90,3 +90,17 @@ the monitoring-only fallback.
 **Recommendation:** forecasting is closed for this model version, and monitoring is recommended (observed flags, with
 coverage and uncertainty reported). Any future geographic test is a new strategist decision. Phase 5 has not been
 started.
+
+## Gate after Phase 5 (2026-12-19)
+| Gate | Criterion | Evidence | Verdict |
+|---|---|---|---|
+| G5.1 Freeze before scores | Protocol, config, code, fingerprints committed before any proximity value | `0ab5db3`; prior-exposure register | **PASS** (one pre-score aggregation change, recorded) |
+| G5.2 Design maps on full grid | Both design maps on the 64 × 64 × 30 m grid for the footprints | 31/31; registration 4,096/4,096 (2 blocks) | **PASS** |
+| G5.3 Shortlist | Exact optimum, ties and solver check reported | k = 3/5/8 unique optima; MILP gap 0 | **SHORTLIST EXISTS** (27 eligible) |
+| G5.4 Stress test | Frozen lists hashed first; complete 2021 support | Hash verified; 0.34% / 1.10% undetermined | **INCOMPLETE** (bounds reported) |
+| G5.5 Locks | No locked or held-out read; nothing after 2022-12 | `reports/phase5_lock_audit.md` | **PASS** |
+| G5.6 Field validity | Deliberate management observed | None (no visits) | **NOT ESTABLISHED** (prototype only) |
+
+**Recommendation.** Treat the shortlist as a map-robust survey planning prototype for these development blocks only.
+Any field validation is a new PI decision. No Phase 6 started.
+

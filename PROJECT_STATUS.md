@@ -1,7 +1,29 @@
-# Project status: 2026-12-19 (end of Phase 4)
+# Project status: 2026-12-19 (end of Phase 5)
 
-**Phase 4 is complete and stopped at the phase boundary.** Phase 5 has not been started. The next step is the
-strategist's review of `RESEARCH_HANDOVER.md` and `reports/phase4_verdict.md`.
+**Phase 5 is complete and stopped at the phase boundary.** No Phase-6 work was started. The next step is the
+strategist's review of `RESEARCH_HANDOVER.md` and `reports/phase5_verdict.md`.
+
+## Phase 5 in brief (survey prioritisation under land-cover map disagreement; exploratory planning)
+- **Shortlist.** On 27 of the 31 development blocks eligible under the frozen rules, the exact minimax-regret k = 5
+  list is **B03, X05, X06, X07, X17**.
+  - Worst-case regret 0.044 across GLCLUC 2020 / WorldCover 2020 × 60 / 120 m.
+  - Hashed before the stress test (`d7e6aad`).
+  - The target is mapped crop-tree proximity, not agroforestry.
+- **Map disagreement.** The maps agree moderately on which blocks (ρ 0.58 / 0.42), but little on where within blocks
+  (Jaccard 0.07 / 0.15). WorldCover implies 3-4× more proximity.
+- **WorldCover 2021 stress test.** INCOMPLETE (ties), so bounds only. At k = 5 minimax is best or tied (regret
+  0.10-0.12); at k = 8 the order reverses. The 2021 optimum swaps X05 for X13, a product-version effect.
+- **Records.**
+  - Phase-4 access audit amended (A1 rainfall cache after the freeze, development only; A2 Mysuru/Chamarajanagar).
+  - Manuscript draft 2.1: literature notes, §4.2 method-specific counts, and Appendix C as an IEEE acknowledgements
+    proposal.
+- **Locks.** All unchanged. No Landsat or climate data read; the CHIRPS sensitivity was not resumed.
+- **Tests.** 203 passed, 1 skipped.
+
+---
+# Previous status: end of Phase 4 (kept for reference)
+
+Phase 4 completed and stopped at its boundary (handover: `RESEARCH_HANDOVER_phase4.md`).
 
 ## Phase 4 in brief
 **Confirmation verdict: INCONCLUSIVE (pre-specified coverage failure).**
