@@ -1,0 +1,11 @@
+{
+ "recorded": "2026-12-19, after stage select, before any held-out Landsat request",
+ "finding": "Both Mediterranean held-out cells have 0 eligible tall-tree blocks under the frozen GLCLUC 2000 frame rule (share of classes 27-48 >= 0.25).",
+ "cells": {
+  "mediterranean|Australasia|+115.5|-27.5": {"frame_blocks": 2875, "eligible": 0, "max_block_tree_share": 0.016, "median_openshort_share": 1.0},
+  "mediterranean|Australasia|+135.5|-33.5": {"frame_blocks": 2686, "eligible": 0, "max_block_tree_share": 0.219, "blocks_with_tree_share_ge_0.10": 41}
+ },
+ "verification": "frames recomputed with the frozen code; GLCLUC read succeeded (no read error); the planning flag can_4_tree_blocks came from ESA CCI tree cover (phase2c_global_rescreen.py cci_tree_blocks_8km), not from the GLCLUC >= 5 m tall-tree rule used by the frozen frame",
+ "consequence_under_frozen_rule": "check 5 (>= 1 scored cell in each of the 6 biomes) cannot pass; the Phase-4 verdict is INCONCLUSIVE (coverage failure) whatever the scores; no substitute cell or relaxed threshold is allowed",
+ "other_cells": "10 cells drew 4 blocks each (40 blocks); no shortfall"
+}

@@ -1,0 +1,57 @@
+{
+  "artefact": "phase4_heldout_block_sample",
+  "created_utc": "2026-12-19T10:34:38+00:00",
+  "sources": [
+    {
+      "name": "GLAD GLCLUC 2000 v2",
+      "url": "https://storage.googleapis.com/earthenginepartners-hansen/GLCLU2000-2020/v2/2000/<tile>.tif",
+      "licence": "CC BY 4.0",
+      "native_resolution": "30 m (read at ~240 m lattice)",
+      "access_date": "2026-12-19"
+    }
+  ],
+  "parameters": {
+    "frame": "all 64x64 px blocks whose four corners lie inside the 1 x 1 deg cell",
+    "screening_map": "GLAD GLCLUC 2000 v2 only, 8 x 8 systematic lattice per block (240 m)",
+    "stratum": "tall_tree only (share of lattice points with GLCLUC 2000 class 27..48 (tree >= 5 m, terra firma) >= 0.25); the descriptive shrub/open stratum was defined only for 3 development cells and is not drawn",
+    "max_blocks_per_cell": 4,
+    "seed": 20261220,
+    "order": "a FRESH numpy default_rng(20261220); held-out cells in ascending (biome, realm, lon, lat); all frames computed first; per cell one random permutation of the eligible pool; candidates taken in permutation order",
+    "separation_centre_m": 8000,
+    "separation_centre_scope": "geodesic centre distance to every block already chosen in Phase 4 and to every existing development block (Phase-3 international I000-I093, Karnataka B00-B11, X00-X18)",
+    "separation_polygon_km": 10,
+    "separation_polygon_rule": "conservative polygon distance = centre distance - 2 x 1.358 km (two block half-diagonals) >= 10 km from every development footprint polygon",
+    "shortfall_rule": "record the shortfall; criteria never relaxed; no replacement cells or blocks",
+    "block_ids": "H000.. in draw order",
+    "max_primary_blocks": 48
+  },
+  "outputs": [
+    {
+      "path": "data/processed/phase4/blocks_phase4.csv",
+      "sha256": "003845e800e773e03ce4998046b9a680e5de7429707b3aa31b2bea7bd1405957"
+    },
+    {
+      "path": "data/processed/phase4/frame_feasibility_phase4.csv",
+      "sha256": "707979f4316b7152a6065a2a9499a61a2c0e7f103813883067f8386969de4dc3"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows 11",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": "Drawn once under the frozen Phase-4 manifest; never redrawn; shortfalls recorded without substitution."
+}

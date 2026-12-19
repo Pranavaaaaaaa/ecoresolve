@@ -1,0 +1,13 @@
+cell_id,biome,realm,frame_blocks,eligible,allocated,drawn,shortfall,candidates_tried
+boreal|Nearctic|-75.5|+56.5,boreal,Nearctic,1771,47,4,4,0,8
+boreal|Nearctic|-66.5|+55.5,boreal,Nearctic,1820,312,4,4,0,6
+mediterranean|Australasia|+115.5|-27.5,mediterranean,Australasia,2875,0,4,0,4,0
+mediterranean|Australasia|+135.5|-33.5,mediterranean,Australasia,2686,0,4,0,4,0
+savanna|Australasia|+131.5|-13.5,savanna,Australasia,3128,2567,4,4,0,5
+savanna|Australasia|+140.5|-8.5,savanna,Australasia,3136,266,4,4,0,4
+temperate_forest|Nearctic|-128.5|+54.5,temperate_forest,Nearctic,1862,1660,4,4,0,5
+temperate_forest|Nearctic|-82.5|+37.5,temperate_forest,Nearctic,2560,2556,4,4,0,4
+tropical_dry_forest|Neotropic|-64.5|-18.5,tropical_dry_forest,Neotropic,3078,1724,4,4,0,4
+tropical_dry_forest|Neotropic|-36.5|-7.5,tropical_dry_forest,Neotropic,3165,74,4,4,0,4
+tropical_rainforest|Australasia|+137.5|-2.5,tropical_rainforest,Australasia,3249,2728,4,4,0,4
+tropical_rainforest|Australasia|+143.5|-6.5,tropical_rainforest,Australasia,3229,3165,4,4,0,4
