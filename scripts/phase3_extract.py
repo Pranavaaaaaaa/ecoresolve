@@ -280,6 +280,12 @@ def stage_landsat(which: str, workers: int) -> None:
         sel = sel[sel.technical_check_cell]
     elif which == "rest":
         sel = sel[~sel.technical_check_cell]
+    elif which == "check_spread":   # last block of each check cell first, then the remaining check blocks, then the rest
+        chk = sel[sel.technical_check_cell].copy()
+        chk["shr"] = chk.design_stratum != "tall_tree"
+        chk["k"] = chk.sort_values("block_id").groupby(["cell_id", "shr"]).cumcount(ascending=False)
+        chk = chk.sort_values(["shr", "k", "block_id"]).drop(columns=["k", "shr"])
+        sel = pd.concat([chk, sel[~sel.technical_check_cell]])
     elif which == "rest_reverse":
         sel = sel[~sel.technical_check_cell].iloc[::-1]
     import planetary_computer as pc  # noqa: F401
@@ -298,7 +304,7 @@ def stage_landsat(which: str, workers: int) -> None:
 MONTHS = pd.date_range("1981-01-01", "2022-12-01", freq="MS")
 
 
-def chirps_stack(lon, lat, workers=16):
+def chirps_stack(lon, lat, workers=8):
     f = GD_INT / f"chirps_native_{lon:+.1f}_{lat:+.1f}.npy"
     if f.exists():
         st = np.load(f)
@@ -307,15 +313,23 @@ def chirps_stack(lon, lat, workers=16):
     if g.exists():
         return np.load(g)
 
+    parts = CACHE / "chirps_parts" / f"{lon:+.1f}_{lat:+.1f}"   # per-month cache so a failure is resumable
+    parts.mkdir(parents=True, exist_ok=True)
+
     def read(d):
-        for attempt in range(6):
+        pf = parts / f"{d:%Y%m}.npy"
+        if pf.exists():
+            return np.load(pf)
+        for attempt in range(12):
             try:
                 with rasterio.Env(**GENV), rasterio.open("/vsicurl/" + CHIRPS.format(y=d.year, m=d.month)) as s:
                     w = from_bounds(lon - 1, lat - 1, lon + 1, lat + 1, s.transform).round_offsets().round_lengths()
-                    return s.read(1, window=w, boundless=True, fill_value=-9999).astype("float32")
+                    a = s.read(1, window=w, boundless=True, fill_value=-9999).astype("float32")
+                np.save(pf, a)
+                return a
             except Exception:  # noqa: BLE001
-                time.sleep(10 * (attempt + 1))
-        raise RuntimeError("CHIRPS unreadable")
+                time.sleep(min(90, 10 * (attempt + 1)))
+        raise RuntimeError(f"CHIRPS unreadable {d:%Y-%m}")
 
     with ThreadPoolExecutor(workers) as ex:
         st = np.stack(list(ex.map(read, MONTHS)))
@@ -349,6 +363,8 @@ def stage_rain() -> None:
     cl = pd.read_csv(P3 / "cells_phase3.csv").set_index("cell_id")
     for cid, g in sel.groupby("cell_id"):
         c = cl.loc[cid]
+        if all((CACHE / f"rain_{b}.csv").exists() for b in g.block_id):
+            continue
         if c.biome == "boreal":
             for _, b in g.iterrows():
                 s, grid_pt = era5_series(b.lon, b.lat)

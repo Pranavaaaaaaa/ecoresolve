@@ -221,4 +221,20 @@ fallback is described.
 A gain that M2b already achieves is learning observation opportunity, not stress. Held-out cells are not opened.
 
 ## 8. Feasibility changes recorded before labels (filled after the technical check; empty at freeze)
-*(none yet)*
+Recorded 2026-12-19 after `reports/phase3_technical_check.md` and the block draw. No label, risk set or stress flag had
+been computed. **None of these changes a frozen rule.**
+1. **Frame shortfalls.** Shortfalls follow the frozen GLCLUC-2000 rule; no cell was redrawn or substituted.
+   - Two Mediterranean cells, (+20.5, −32.5) and (−70.5, −28.5), have **0 eligible tall-tree blocks**. They carry only the
+     frozen descriptive shrub/open blocks (2 each).
+   - Mediterranean (−71.5, −31.5) had been flagged tree-infeasible by the CCI planning proxy, but has 117 GLCLUC-eligible
+     blocks. 4 were drawn; its 2 shrub/open descriptive blocks are also kept.
+   - The final count is 88 tall-tree blocks in 22 cells, plus 6 descriptive blocks.
+2. **Boreal calendar.** By the frozen calendar rule, the boreal cells get a growing-season calendar: issue 1 April,
+   target April–September, recent monitoring window cutoff − 11 … cutoff. Snow months are QA-masked, never valid.
+3. **Sensor offsets.** Harmonised ETM+ NDMI is above OLI in the Mediterranean check cell (OLI − ETM+ = −0.027). No local
+   offset is fitted. The frozen OLI-only sensitivity and the `oli_share_12m` feature carry this.
+4. **Land-cover turnover.** The tropical-dry check block I063 loses most of its tall-tree cover between 2000 and 2020
+   (0.70 → 0.15). The frozen epoch rule handles this, and it is reported as `n_possible_conversion`; no extra exclusion.
+5. **Extraction logistics.** Non-check extraction ran in parallel with the check cells. Extraction logging moved from CSV
+   to JSON lines (`extraction_log.jsonl`); the legacy CSV is kept. CHIRPS reads go through a per-month cache with more
+   retries. None of this changes any value.

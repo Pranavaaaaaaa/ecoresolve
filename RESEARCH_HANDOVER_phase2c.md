@@ -303,3 +303,10 @@ The evidence:
 - **109b103**: protocol and manifest freeze, lock audit;
 - **2cf2726**: Phase-2C results, reports, code and tests;
 - earlier: 75f9cee, 89f250d, 778d1f8 (Phase 2B).
+
+---
+**Erratum (Phase 3, 2026-12-19; D-035).**
+- **Trajectory rule 6:** the margin is two calls, not one. 9/90 = 0.10 still passes; failure starts at 10/90.
+- **"TM cannot represent non-recovery":** should read "non-recovering blocks cannot be timed under the frozen call
+  rules". The fitted unrecovered fraction is estimable.
+- No result changed.

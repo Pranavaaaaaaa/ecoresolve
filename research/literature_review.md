@@ -145,3 +145,16 @@ review (no invented traits).
 | "Digital twin" | **Not defensible yet** | Requires assimilation (2.9). |
 
 Refined research question: see `research_gap.md`.
+
+## 4. Phase-3 contrast papers (2026-12-19; access levels as recorded)
+- **Yan et al. 2025**, *Nature Plants* 11:731–742, doi:10.1038/s41477-025-01948-4 (R04).
+  - Access: **metadata only**. The landing page required a login and no abstract text was available.
+  - The title says it concerns recovery after **tree-mortality events**, not meteorological drought exposure.
+  - No content claim beyond the title and metadata is made.
+- **De Vos et al. 2025**, *Remote Sensing of Environment* 330:114980, doi:10.1016/j.rse.2025.114980 (R25).
+  - Access: **abstract reconstructed from the OpenAlex inverted index** (not verbatim); the publisher page was not
+    readable.
+  - Content: machine-learning forecasts of below-average NDVI anomalies, up to 3 months ahead, for agricultural drought
+    impact in Africa, from EO, meteorological-forecast and static predictors.
+  - Closest antecedent of the Phase-3 international hindcast. Not a competitor to the Karnataka identifiability paper.
+  - The sensors and resolution are not verified.
