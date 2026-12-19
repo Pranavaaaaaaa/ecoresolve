@@ -1,146 +1,136 @@
-# RESEARCH HANDOVER: Phase 5 (2026-12-19)
+# RESEARCH HANDOVER: Phase 6 (2026-12-19)
 
-**Status.** Phase 5 is complete and stopped at the phase boundary. No Phase-6 work was started.
-- **Previous handovers** are kept as `RESEARCH_HANDOVER_phase4.md`, `_phase3.md`, `_phase2c.md`, `_phase2b.md` and
-  `_phase2.md`.
-- **One-page verdict:** `reports/phase5_verdict.md`. Full results: `reports/phase5_results.md`.
-- **Accepted from Phase 4.** The INCONCLUSIVE verdict, forecasting closed for this version, all 12 international
-  holdouts locked (10 sealed), and every Karnataka lock, buffer and quarantine (X11 exactly as D-031).
-- **Not resumed.** The CHIRPS rainfall sensitivity; its cache is untouched and stays incomplete.
+**Phase.** Phase 6, the landscape-state engine, temporal replay, one bounded replanning demonstration, and the correction
+of the Phase-5 regret interpretation.
+- **Starting HEAD:** `ec1e3b8`. **Freeze commit:** `b9c1b01`.
+- **Status:** complete and stopped at the Phase-6 boundary. Phase 7 was not started.
+- **Previous handovers** are kept: `RESEARCH_HANDOVER_phase5.md`, `_phase4.md`, `_phase3.md`, `_phase2c.md`,
+  `_phase2b.md`, `_phase2.md`.
+- **Boundary kept.** Local commits only. No push, publication, spending, accounts, contacts, field instructions,
+  real visits or network acquisition.
 
 ## 1. Verdict
 
-**A shortlist exists. It is a feasible planning prototype, not a field-validated system.**
-- **k = 5 list.** The exact minimax-regret set of sampling blocks over {GLCLUC 2020, WorldCover 2020 v100} ×
-  {60 m, 120 m} is **B03, X05, X06, X07, X17**.
-  - Worst-case regret 0.044: within 4.4% of the best possible 5-block total in every design scenario.
-  - Unique exact optimum; MILP agrees (gap 0).
-- **Universe.** 27 of the 31 development blocks are eligible under rules frozen before scoring.
-- **Order of operations.** The list was hashed and committed before the stress test (SHA-256 86ad8e90…, commit
-  `d7e6aad`).
-- **What the target is.** The quantity is *mapped crop-tree proximity*: hectares of mapped cropland within 60 m or
-  120 m of a mapped tree in the same product. It is not agroforestry, suitability, damage, benefit or a planting
-  recommendation.
+See `reports/phase6_verdict.md` (one page).
+1. **The Phase-5 regret correction is confirmed independently.** I recomputed everything from the original tables with
+   exact arithmetic, then compared with the strategist's audit CSV: 48 of 48 rows agree.
+   - The Phase-5 WorldCover-2021 "bounds" were all-low / all-high **scenarios**. They are relabelled, and exact
+     conservative box bounds are added. k = 5 minimax: 9.68–11.85 % (60 m) and 9.71–12.49 % (120 m).
+   - Every Phase-5 ordering claim survives a direct pairwise check in the main universe.
+   - The 2021 top five {B03, X06, X07, X13, X17} is identified for every completion at both radii, for WorldCover 2021
+     v200 only.
+   - The status stays INCOMPLETE; no cause of the change is identified.
+2. **The planning decision is reproducible from evidence alone.** Stage A (2020 maps only) re-derives B03 X05 X06 X07
+   X17 (65/1463), with no 2021 information visible.
+3. **With WorldCover 2021 revealed, the conservative criterion keeps the list unchanged.** Largest of six losses 12.49 %,
+   against 15.58 % for following the latest map (X05 → X13), which would cost that much against the original maps.
+   This is a planning preference, not a probability or cost.
+4. **A working local state engine exists.** SQLite, append-only, explicit replay stages, CLI, JSON/GeoJSON export and
+   schema. It passes idempotency, quarantine, order-invariance, earlier-view-protection, late-arrival and correction
+   checks. It is a historical replay tool and data contract for Phase 7, not an operational digital twin.
+5. **The monitoring stream is reconstructible for 73.7 % of block-months** (87.8 % where a tall-tree cohort exists).
+   - Monsoon months are the weakest.
+   - Five blocks, including the 2021 entrant X13, have no tall-tree cohort.
+   - Monitoring is context only.
 
-**Robustness in numbers** (no pass threshold was invented).
-- **Cost of robustness.**
-  - k = 5: minimax is the GLCLUC-preferred list. Against the WorldCover-preferred list it gives up 3.2% (60 m) and 4.4%
-    (120 m) of WorldCover opportunity. The WorldCover list would lose 9.3–10.9% under GLCLUC.
-  - k = 3: the GLCLUC list would lose 35.8% under WorldCover; minimax gives up 1.0%.
-  - k = 8: minimax regret is 0.051, against 0.117 (GLCLUC list) and 0.128 (WorldCover list).
-  - Random lists (k = 5): median worst-case regret 0.803; 5th percentile 0.475.
-- **Map disagreement.**
-  - The maps agree moderately on *which* blocks: rank ρ 0.58 at 60 m and 0.42 at 120 m.
-  - They largely disagree on *where*: pixel Jaccard 0.07 at 60 m and 0.15 at 120 m.
-  - WorldCover implies 3-4× more proximity: 2.4× the cropland and 0.36× the tree cells.
-- **Stress test: INCOMPLETE.** WorldCover 2021 v200 tie cells leave 0.34% and 1.10% of the design support undetermined.
-  The pre-specified bounds were reported instead.
-  - Minimax regret vs the 2021 optimum (k = 5): 0.104–0.118. The WorldCover-2020 list scores 0.194–0.211.
-  - At k = 8 the ordering reverses: the WorldCover-2020 list scores 0.124–0.147 and minimax 0.164–0.194.
-  - Neither radius nor bound changes the ordering.
-  - The 2021 k = 5 optimum shares 4 of 5 blocks, swapping X05 for X13. X13 had zero GLCLUC and near-zero
-    WorldCover-2020 opportunity, so the product version alone moves a block from near-bottom to near-top.
-- **Taluk rerun** (5 ambiguous blocks dropped, 22 eligible). k = 3 and k = 5 are unchanged. At k = 8, 6 of 8 blocks
-  are kept and the regret rises from 0.051 to 0.062.
-- **Support rule effect.** The frozen ≥ 0.90 support rule excluded X00 and X01, the 1st- and 4th-largest
-  WorldCover-2020 blocks. Neither was substituted.
+## 2. Work completed (by brief part)
 
-## 2. Work completed (by brief section)
-
-| § | Deliverable | Where |
+| Part | Deliverable | Location |
 |---|---|---|
-| 1 | Question, scope and positioning (GROW/ASI page read; GROW PDF and South Asia DOI not readable; FAO definition read) | `research/phase5_positioning.md` |
-| 2 | Preflight (metadata, licences, the GLCLUC 2016-2019 crop epoch, registration 4,096/4,096, 1 m modal aggregation, ties, locks, prior exposures); freeze | `data/processed/phase5/preflight.json`; `research/phase5_protocol.md`; `configs/phase5_config.json`; `0ab5db3` |
-| 3 | Metric, support and per-block reporting | `data/processed/phase5/per_block_design.csv` |
-| 4 | Exact minimax, baselines, random benchmark, hashed lists, WorldCover 2021 stress test (bounds), taluk rerun | `per_scenario_design.csv`, `selection_summary.json`, `random_benchmark.json`, `frozen_shortlists.json` + `.sha256`, `per_*_stress_wc2021.csv`, `stress_summary.json` |
-| 5 | Monitoring context (M0 flags, denominators, suppression), maps and field cards, blank form, draft blinded validation design, versioned record | `monitoring_context_k5.csv`; `reports/phase5/maps/`, `field_cards.md`, `field_review_form_blank.md`; `research/phase5_validation_design.md`; `planning_record_v1.json` |
-| 6 | Amendments: Phase-4 access audit A1 (rainfall cache after the freeze; development only; no breach evidenced) and A2 (Mysuru/Chamarajanagar inventory); manuscript draft 2.1 (§2 Anwer/De Vos/Yan/Kladny, §4.2 M0/M2/M3 counts, Appendix C replaced by an IEEE acknowledgements proposal) | `reports/phase4_access_audit.md` (appended); `manuscripts/landsat_recovery_limits_draft2_1.md`; `manuscripts/draft2_changelog.md` |
-| 7 | Verdict, lock audit, ZIP, tests, records | `reports/phase5_verdict.md`, `reports/phase5_lock_audit.md`, `reports/phase5/phase5_diagnostics.zip` |
+| A1 | ZIP integrity (42/42), frozen hash, independent enumeration (80,730 / 2,220,075 sets) | `data/processed/phase6/partA_enumeration.json`, `partA_summary.json` |
+| A2–A5 | Scenario relabelling; exact box bounds with proof sketch and brute-force tests; both universes, 4 rules, k = 3/5/8, both radii; random-set box quantiles; pairwise checks; top-k identification | `reports/phase6_errata.md` E2–E4; `partA_interval_regret.csv`, `partA_dominance.csv`, `partA_topk_identification.csv`, `partA_random_sets_wc2021.json`; `src/ecoresolve/planning/regret_bounds.py` |
+| A6 | Lineage (per-block items; GLCLUC registration reads), planning record v2, card-link fix, taluk-restriction note | E5–E7; `partA_lineage.csv`, `planning_record_v2.json` |
+| A (dated) | Amendment notes appended to `reports/phase5_results.md` and `reports/phase5_verdict.md` (original text kept) | — |
+| B freeze | Protocol, config, evidence schema, input fingerprints (87 files) | `research/phase6_protocol.md`, `configs/phase6_config.json`, `configs/phase6_evidence_schema.json`, `data/processed/phase6/input_fingerprints.json` |
+| B engine | Store, views, monitoring summariser, CLI | `src/ecoresolve/state/` |
+| B streams | Map, monitoring (real), decisions + corrections, retrospective labels, late arrival | `data/processed/phase6/evidence/*.jsonl`, `monitoring_series_2020_2022.csv` |
+| B demos | Snapshots before/after maps, late arrival, correction, quarantine, idempotency, order invariance, earlier-view protection, exports | `data/processed/phase6/replay_results.json`, `replay_timeline_B03.csv`, `export/` |
+| C | Stage-A reproduction; 111 alternatives; latest-map comparison; SYNTHETIC sandbox | `partC_111_alternatives.csv`, `reports/phase6_results.md` §4, `reports/phase6/fig_111_alternatives.png` |
+| D | Validation design v2 (paper only) with verified counts, two designs, optional disagreement note | `research/phase6_validation_design_v2.md` |
+| E | Manuscript draft 2.2 (Appendix C only); changelog | `manuscripts/landsat_recovery_limits_draft2_2.md`, `manuscripts/draft2_changelog.md` |
+| Return list | Verdict, errata, results, access audit, commands, test report, figures, ZIP | `reports/phase6_*.md`, `reports/phase6/` |
 
-## 3. Holdouts and data access
+## 3. Which streams used real, retrospective, missing or synthetic records
 
-- **Read in Phase 5:**
-  - WorldCover 2020/2021 windows for the 31 development footprints (127 logged requests, 0 failures, 109 s of a
-    20-minute budget);
-  - two GLCLUC 2020 windows (B00, X00) for registration;
-  - cached development grids;
-  - Phase-2B development outcome flags (follow-up ≤ 2021-05) for the 5 shortlisted blocks, after hashing.
-- **Not read:** Landsat, climate data, international cells, locked districts or anything after 2022-12.
-- **Consumed:** nothing. Every lock is unchanged (`reports/phase5_lock_audit.md`).
+| Stream | Status |
+|---|---|
+| Map evidence (31 blocks; GLCLUC 2020, WorldCover 2020, WorldCover 2021 intervals) | **Real** Phase-5 records, hash-verified. The 2021 unknowns are kept as intervals. |
+| Monitoring (31 blocks × 36 months) | **Real** cached Landsat, computed under frozen rules. 294 block-months are **missing** (no cohort or < 10 valid pixels), never imputed. |
+| Retrospective labels (37 archived rows) | **Retrospective** (computed in 2026). 27 rows are suppressed, with their reasons. |
+| Decisions | **Real** past decisions plus dated Phase-6 corrections. |
+| Field verification | **Missing** (unknown) for every block. |
+| Unavailability constraint, retraction, field observation | **SYNTHETIC**, in the sandbox store only. 0 synthetic rows in the real store; none exported. |
 
-## 4. Tests
+## 4. Holdouts and data access
 
-- **Full suite:** `.venv/Scripts/python.exe -m pytest -q -o addopts=""` gives **203 passed, 1 skipped**: 175 from
-  before Phase 5 plus 28 new in `tests/test_phase5_planning.py`.
-- **What the new tests cover:**
-  - class lookups (legend codes), units (0.09 ha; 282.24 ha interior), no double counting and distinct trees;
-  - inclusive radius boundaries, the interior edge, and missing labels removing support (missing ≠ measured zero);
-  - modal-aggregation registration, ties and nodata;
-  - exact minimax = brute force = MILP on mock values, deterministic alphabetical ties;
-  - unavailable, insufficient and trivial budgets;
-  - forbidden reads (library guard and acquisition guard), shortlist-hash integrity and stress bounds;
-  - monitoring suppression (never zero), and the run-script pipeline on mock values with config values.
-- **ZIP check.** The selection was reproduced from the ZIP alone (`MANIFEST.json` key `reproduce`): (B03, X05, X06,
-  X07, X17), max regret 65/1463.
+See `reports/phase6_access_audit.md`.
+- **No network.** The Phase-4 download was not resumed, and its cache was not read.
+- **Blocks.** Only the 31 development blocks. The international holdouts, the locked Karnataka districts,
+  Mysuru/Chamarajanagar and the Raichur buffer were not touched.
+- **Dates.** Scenes dated on or after 2023-01-01 are dropped before any computation. The latest evidence `obs_end` is
+  2022-12-31.
+- **Unchanged.** Every frozen Phase-5 file and hash.
 
-## 5. ZIP
+## 5. Tests
 
-`reports/phase5/phase5_diagnostics.zip` (0.74 MB, 42 files + README + MANIFEST with SHA-256).
-- **Contents:**
-  - verdict, results, lock audit, field cards, form, figure and maps;
-  - every per-block, per-scenario, stress and monitoring table; the record and acquisition log;
-  - frozen lists and hash, fingerprints, manifests, config and protocol;
-  - planning library, scripts and tests; validation design and positioning.
-- **Not included:** imagery, grids, caches, credentials or full texts.
+**245 passed, 1 skipped.**
+- The skip is the Phase-4 cache test, as before.
+- 42 of these tests are new in Phase 6: brute-force regret extremes, engine behaviour, monitoring cut-off, replanning,
+  the CLI, and a replay of the committed real evidence.
+- See `reports/phase6_test_report.md`.
 
-## 6. Deviations and limitations (honest list)
+## 6. ZIP
 
-- **Preflight aggregation change (before any score).** 3 m → 1 m point sampling for WorldCover, made because ties left
-  only 8/31 blocks at ≥ 90% support. Recorded in the protocol.
-- **Design-run crash (D-044).** The design run crashed while writing its provenance manifest, after every output had
-  been written. Only the manifest call was fixed and rerun; the selection was not recomputed, and the design stage
-  refuses to rerun.
-- **Stress test incomplete.** Tie cells leave part of the support undetermined, so only the pre-specified bounds are
-  reported.
-- **Unsampled pixels.** The support rule removes a 120 m disc around every tie cell. That excluded two high-WorldCover
-  blocks. The planning prototype therefore covers 27 blocks, and its results depend on this frozen choice.
-- **Maps cannot show management.** Proximity is not deliberate agroforestry (FAO). Tree definitions differ between the
-  products. GLCLUC cropland is a 2016-2019 "any year" label. WorldCover 2021 shares lineage with 2020, and its
-  algorithm changed.
-- **Monitoring context is thin.** It covers a different cohort (tall trees), uses a thinned sample, and most rows are
-  suppressed (< 10 pixels impacted in both indices). X05 has ≤ 5 cohort pixels.
-- **Sample.** The 27 development blocks were drawn for a tree-stratified recovery study. They are not representative of
-  farmland, and no prevalence is implied.
-- **Literature.** GROW PDF, the South Asia study, Anwer, De Vos, the Yan USGS page and the Kladny publisher page all
-  returned 403 or required a login. The strategist's notes are recorded as externally supplied.
-- **Phase-4 audit.** Its "no file after the freeze" sentence was inaccurate as committed; corrected by Amendment A1.
-  Non-access to held-out outcomes rests on cache and log absence and on the guard design, not on timestamps.
+`reports/phase6/phase6_diagnostics.zip`, with a checksum record in `reports/phase6/phase6_diagnostics_manifest.json`.
+- **Contents:** reports, research documents, configs, figures, Part-A tables, replay results, evidence JSONL, exports,
+  code and tests, manuscript draft 2.2 with its changelog, the brief and the audit CSV, and the Phase-5 site cards
+  (under `cards/`, so their map links resolve).
+- **Checks after extraction:** every SHA-256, and every relative link in the cards.
+- **Excluded:** raw imagery, SQLite stores, credentials, restricted inputs and personal data.
 
-## 7. Decisions needed (strategist / PI)
+## 7. Limitations (honest list)
 
-1. **Planning prototype.** Accept it as a planning prototype, or close the experiment.
-2. **Fieldwork.** Whether any field validation should be prepared (`research/phase5_validation_design.md`). It needs
-   PI approval, ethics review, consent procedures and a budget. No contact or visit has been made.
-3. **Support rule.** Whether a future version should treat WorldCover ties differently. That would need a new frozen
-   protocol; no post-hoc relaxation is allowed.
-4. **Manuscript draft 2.1:**
-   - confirm the facts in the Appendix-C acknowledgements proposal, including whether and how ChatGPT/Codex
-     contributed via the strategist's briefs;
-   - authors, APC and submission (B-18);
-   - institutional full texts (B-3).
-5. **Taluk links.** The six taluk links stay provisional (B-13).
+- **The replay is a reconstruction, not history.**
+  - The release dates of GLCLUC 2020, WorldCover 2020 and WorldCover 2021 were not verified, so the map stages are
+    explicit replay stages.
+  - The Landsat release lag is unknown, so availability at month end is a convention (`availability_known = 0`
+    everywhere).
+- **The box bounds are conservative.** Real label completions share tie cells across pixels within a radius, so the
+  true range can be narrower. These are not confidence intervals.
+- **The six-loss rule is one conservative preference.** It weights the four design scenarios and two 2021 radii
+  equally, through a maximum. Another defensible rule (e.g. 2021 only) would choose X13. The comparison is shown in full,
+  and no rule was tuned.
+- **The positive monitoring anomalies (median z ≈ +0.8 to +1.3) are not interpreted.** Candidate explanations include
+  wetter years, the sensor mix (Landsat 9 from late 2021, Landsat 7 on a drifting orbit) and the lack of a trend term.
+  - The series is unsmoothed and QA-masked only; single-month dips such as X07 in 2022-08 are not screened.
+  - The GLCLUC-2015 tall-tree cohort is tiny for X05 (17 px) and absent for X13.
+- **Not a digital twin.** No process model, no forecast, no present-day condition and no farm-management evidence.
+- **Validation design v2 has very little power.** Both designs are descriptive, with about 1 degree of freedom per
+  stratum. A field visit after 2027 measures present-day survey usefulness, not historical map accuracy.
+- **Appendix C restates the brief's description** of the OpenAI assistant. Model versions, the origin of the Phase 0–3
+  briefs and the authors' own checks remain for the PI.
 
-## 8. Files and commits
+## 8. Decisions needed (strategist / PI)
 
-- **Commits (local only, not pushed):**
-  - `0ab5db3`: freeze;
-  - `d7e6aad`: design stage and frozen lists;
-  - `3dc2c3d`: boundary (stress, monitoring, field material, amendments, draft 2.1, ZIP, records).
-- **Run order:**
-  1. `scripts/phase5_acquire.py`
-  2. `scripts/phase5_preflight.py`
-  3. `scripts/phase5_run.py design` (refuses to rerun)
-  4. `scripts/phase5_run.py stress`
-  5. `scripts/phase5_run.py monitor`
-  6. `scripts/phase5_cards.py`
-  7. `scripts/phase5_package.py`
+1. **Accept the Phase-6 errata** as the record of the Phase-5 2021 interpretation (scenarios relabelled; box bounds
+   added; ordering claims re-checked; top five identified for v200 only).
+2. **Replanning criterion.** Accept the six-loss conservative criterion as the default demonstration rule, or name the
+   alternative (e.g. 2021-only, or weighted). The engine accepts either without changing any stored evidence.
+3. **Phase 7.** Whether to authorise it, and its scope: a data contract consumer such as a read-only viewer, or more
+   streams. Not started.
+4. **Field validation.** Whether either paper design should go to ethics, permission and cost review (design A
+   restricted; design B probability-based). Nothing will be prepared until the PI decides.
+5. **Appendix C.** Confirm the facts: OpenAI product and model versions; whether the Phase 0–3 briefs came from the same
+   assistant; which parts of the briefs were written by people; the authors' own checks. Authors, order, funding, the
+   US $1,800 publication charge and submission remain open.
+6. **Map release dates.** Whether to record verified release dates for GLCLUC 2020, WorldCover 2020 and WorldCover 2021,
+   so the map stages can carry `availability_known = 1`. This needs only documentation lookups, not data.
+
+## 9. Files and commits
+
+- **Commits (local only):**
+  - `b9c1b01`: Phase-6 freeze (protocol, config, schema, fingerprints, libraries, SYNTHETIC tests).
+  - The boundary commit follows; its id is recorded in `CHANGELOG.md` and `PROJECT_STATUS.md`.
+- **Reproduce:** `reports/phase6_commands.md`.
+- **Progress records:** `PROJECT_STATUS.md`, `TASKS.md`, `BLOCKERS.md`, `DECISIONS.md` (D-046–D-048), `CHANGELOG.md`,
+  `research/research_readiness.md` (gate G6).

@@ -1,0 +1,94 @@
+block_id,product,searches,reads,item,read_utc
+B00,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N12E078,2026-12-19T13:06:57+00:00
+B00,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N12E078,2026-12-19T13:07:00+00:00
+B00,glcluc2020,0,1,"cached Phase-2 block grid (data/intermediate/benchmark/block_B00.npz, epoch 2020)",
+B01,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N12E078,2026-12-19T13:07:01+00:00
+B01,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N12E078,2026-12-19T13:07:02+00:00
+B01,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_B01.npz, epoch 2020)",
+B02,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N12E078,2026-12-19T13:07:04+00:00
+B02,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N12E078,2026-12-19T13:07:05+00:00
+B02,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_B02.npz, epoch 2020)",
+B03,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N12E078,2026-12-19T13:07:06+00:00
+B03,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N12E078,2026-12-19T13:07:07+00:00
+B03,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_B03.npz, epoch 2020)",
+B04,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N12E075,2026-12-19T13:07:10+00:00
+B04,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N12E075,2026-12-19T13:07:12+00:00
+B04,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_B04.npz, epoch 2020)",
+B05,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N12E075,2026-12-19T13:07:13+00:00
+B05,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N12E075,2026-12-19T13:07:15+00:00
+B05,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_B05.npz, epoch 2020)",
+B06,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N12E075,2026-12-19T13:07:16+00:00
+B06,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N12E075,2026-12-19T13:07:17+00:00
+B06,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_B06.npz, epoch 2020)",
+B07,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N12E075,2026-12-19T13:07:18+00:00
+B07,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N12E075,2026-12-19T13:07:20+00:00
+B07,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_B07.npz, epoch 2020)",
+B08,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N12E078,2026-12-19T13:07:22+00:00
+B08,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N12E078,2026-12-19T13:07:24+00:00
+B08,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_B08.npz, epoch 2020)",
+B09,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N12E078,2026-12-19T13:07:25+00:00
+B09,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N12E078,2026-12-19T13:07:26+00:00
+B09,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_B09.npz, epoch 2020)",
+B10,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N12E075,2026-12-19T13:07:28+00:00
+B10,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N12E075,2026-12-19T13:07:29+00:00
+B10,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_B10.npz, epoch 2020)",
+B11,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N12E075,2026-12-19T13:07:30+00:00
+B11,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N12E075,2026-12-19T13:07:31+00:00
+B11,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_B11.npz, epoch 2020)",
+X00,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N12E075,2026-12-19T13:07:33+00:00
+X00,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N12E075,2026-12-19T13:07:34+00:00
+X00,glcluc2020,0,1,"cached Phase-2 block grid (data/intermediate/benchmark/block_X00.npz, epoch 2020)",
+X01,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N12E075,2026-12-19T13:07:36+00:00
+X01,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N12E075,2026-12-19T13:07:37+00:00
+X01,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_X01.npz, epoch 2020)",
+X02,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N12E075,2026-12-19T13:07:38+00:00
+X02,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N12E075,2026-12-19T13:07:41+00:00
+X02,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_X02.npz, epoch 2020)",
+X03,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N12E075,2026-12-19T13:07:42+00:00
+X03,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N12E075,2026-12-19T13:07:43+00:00
+X03,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_X03.npz, epoch 2020)",
+X04,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N12E075,2026-12-19T13:07:45+00:00
+X04,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N12E075,2026-12-19T13:07:47+00:00
+X04,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_X04.npz, epoch 2020)",
+X05,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N12E075,2026-12-19T13:07:48+00:00
+X05,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N12E075,2026-12-19T13:07:49+00:00
+X05,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_X05.npz, epoch 2020)",
+X06,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N12E075,2026-12-19T13:07:51+00:00
+X06,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N12E075,2026-12-19T13:07:52+00:00
+X06,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_X06.npz, epoch 2020)",
+X07,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N12E075,2026-12-19T13:07:53+00:00
+X07,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N12E075,2026-12-19T13:07:54+00:00
+X07,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_X07.npz, epoch 2020)",
+X08,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N15E075,2026-12-19T13:07:56+00:00
+X08,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N15E075,2026-12-19T13:07:59+00:00
+X08,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_X08.npz, epoch 2020)",
+X09,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N15E075,2026-12-19T13:07:59+00:00
+X09,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N15E075,2026-12-19T13:08:00+00:00
+X09,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_X09.npz, epoch 2020)",
+X10,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N15E075,2026-12-19T13:08:02+00:00
+X10,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N15E075,2026-12-19T13:08:03+00:00
+X10,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_X10.npz, epoch 2020)",
+X11,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N15E075,2026-12-19T13:08:05+00:00
+X11,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N15E075,2026-12-19T13:08:06+00:00
+X11,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_X11.npz, epoch 2020)",
+X12,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N15E075,2026-12-19T13:08:08+00:00
+X12,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N15E075,2026-12-19T13:08:10+00:00
+X12,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_X12.npz, epoch 2020)",
+X13,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N15E075,2026-12-19T13:08:11+00:00
+X13,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N15E075,2026-12-19T13:08:12+00:00
+X13,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_X13.npz, epoch 2020)",
+X14,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N15E075,2026-12-19T13:08:14+00:00
+X14,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N15E075,2026-12-19T13:08:15+00:00
+X14,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_X14.npz, epoch 2020)",
+X15,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N15E075,2026-12-19T13:08:16+00:00
+X15,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N15E075,2026-12-19T13:08:18+00:00
+X15,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_X15.npz, epoch 2020)",
+X16,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N15E075,2026-12-19T13:08:19+00:00
+X16,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N15E075,2026-12-19T13:08:21+00:00
+X16,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_X16.npz, epoch 2020)",
+X17,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N12E075,2026-12-19T13:08:22+00:00
+X17,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N12E075,2026-12-19T13:08:24+00:00
+X17,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_X17.npz, epoch 2020)",
+X18,wc2020,1,1,ESA_WorldCover_10m_2020_v100_N12E078,2026-12-19T13:08:26+00:00
+X18,wc2021,1,1,ESA_WorldCover_10m_2021_v200_N12E078,2026-12-19T13:08:30+00:00
+X18,glcluc2020,0,0,"cached Phase-2 block grid (data/intermediate/benchmark/block_X18.npz, epoch 2020)",

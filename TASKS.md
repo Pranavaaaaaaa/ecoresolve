@@ -111,3 +111,15 @@ Legend: [x] done (artefact exists) · [~] partial · [ ] open · (B-n) blocked, 
 - [x] Verdict, results, lock audit, diagnostics ZIP, handover (Phase-4 handover preserved)
 - [ ] (B-19) Strategist/PI: accept or close the planning prototype; any fieldwork needs approval, ethics and consent
 - [ ] (B-18) PI: confirm Appendix-C acknowledgement facts (incl. ChatGPT/Codex via briefs), authors, APC, submission
+
+## Phase 6: landscape-state engine, temporal replay, bounded replanning (2026-12-19)
+- [x] Part A: ZIP integrity, independent enumeration, exact box regret bounds (proof and brute-force tests), corrected tables (both universes, 4 rules, k = 3/5/8, both radii), pairwise re-check, top-k identification, lineage v2, card links, taluk note; dated errata and Phase-5 amendment notes
+- [x] Freeze: protocol, config, evidence schema, input fingerprints, libraries and tests (`b9c1b01`)
+- [x] State engine (SQLite, append-only, stages, quarantine, snapshots, CLI, export with schema)
+- [x] Streams: maps, monitoring 2020–2022 (real cached Landsat), decisions and corrections, retrospective labels, late arrival
+- [x] Replay demonstrations; Part C stage A reproduction; 111 alternatives; latest-map comparison; SYNTHETIC sandbox
+- [x] Validation design v2 (paper only); manuscript draft 2.2 (Appendix C); verdict, results, access audit, commands, test report, ZIP, handover
+- [ ] Strategist: accept the errata; choose the replanning criterion; Phase-7 authorisation and scope
+- [ ] (B-19) PI: field-validation design choice (ethics, permissions and costs first)
+- [ ] (B-18) PI: Appendix-C facts (OpenAI product and model versions, Phase 0–3 brief origin, authors' checks), authors, APC, submission
+- [ ] Optional: verified release dates for GLCLUC 2020, WorldCover 2020 and 2021 (map stages currently replay conventions)

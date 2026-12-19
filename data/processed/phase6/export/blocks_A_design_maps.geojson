@@ -1,0 +1,2223 @@
+{
+ "features": [
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       78.343683,
+       13.47239
+      ],
+      [
+       78.361392,
+       13.472153
+      ],
+      [
+       78.36115,
+       13.454822
+      ],
+      [
+       78.343442,
+       13.455058
+      ],
+      [
+       78.343683,
+       13.47239
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "B00",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 111.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 38.0
+     }
+    },
+    "district": "Kolar",
+    "eligible": true,
+    "exclusion": "eligible",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": false,
+    "size_m": 1920,
+    "utm43n_origin": [
+     862080.0,
+     1491840.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       78.267048,
+       13.039993
+      ],
+      [
+       78.284727,
+       13.039769
+      ],
+      [
+       78.284498,
+       13.022436
+      ],
+      [
+       78.26682,
+       13.022659
+      ],
+      [
+       78.267048,
+       13.039993
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "B01",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 58.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 9.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     }
+    },
+    "district": "Kolar",
+    "eligible": true,
+    "exclusion": "eligible",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": false,
+    "size_m": 1920,
+    "utm43n_origin": [
+     854400.0,
+     1443840.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       78.0881,
+       12.868798
+      ],
+      [
+       78.10577,
+       12.868589
+      ],
+      [
+       78.105557,
+       12.851253
+      ],
+      [
+       78.087888,
+       12.851461
+      ],
+      [
+       78.0881,
+       12.868798
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "B02",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 155.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 37.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 35.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 6.0
+     }
+    },
+    "district": "Kolar",
+    "eligible": true,
+    "exclusion": "eligible",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": false,
+    "size_m": 1920,
+    "utm43n_origin": [
+     835200.0,
+     1424640.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       78.34129,
+       13.299072
+      ],
+      [
+       78.358986,
+       13.298839
+      ],
+      [
+       78.358747,
+       13.281507
+      ],
+      [
+       78.341052,
+       13.28174
+      ],
+      [
+       78.34129,
+       13.299072
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "B03",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 176.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 69.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 412.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 147.0
+     }
+    },
+    "district": "Kolar",
+    "eligible": true,
+    "exclusion": "eligible",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": true,
+    "size_m": 1920,
+    "utm43n_origin": [
+     862080.0,
+     1472640.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       77.652212,
+       13.428615
+      ],
+      [
+       77.669929,
+       13.428428
+      ],
+      [
+       77.669737,
+       13.411086
+      ],
+      [
+       77.652021,
+       13.411273
+      ],
+      [
+       77.652212,
+       13.428615
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "B04",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 8.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 7.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 1.0
+     }
+    },
+    "district": "Chikkaballapura",
+    "eligible": true,
+    "exclusion": "eligible",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": false,
+    "size_m": 1920,
+    "utm43n_origin": [
+     787200.0,
+     1486080.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       77.65336,
+       13.532671
+      ],
+      [
+       77.671085,
+       13.532483
+      ],
+      [
+       77.670891,
+       13.51514
+      ],
+      [
+       77.653168,
+       13.515329
+      ],
+      [
+       77.65336,
+       13.532671
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "B05",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 52.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 16.0
+     }
+    },
+    "district": "Chikkaballapura",
+    "eligible": true,
+    "exclusion": "eligible",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": false,
+    "size_m": 1920,
+    "utm43n_origin": [
+     787200.0,
+     1497600.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       77.90381,
+       13.720642
+      ],
+      [
+       77.921545,
+       13.720433
+      ],
+      [
+       77.921331,
+       13.703094
+      ],
+      [
+       77.903597,
+       13.703303
+      ],
+      [
+       77.90381,
+       13.720642
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "B06",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 75.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 36.0
+     }
+    },
+    "district": "Chikkaballapura",
+    "eligible": true,
+    "exclusion": "eligible",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": false,
+    "size_m": 1920,
+    "utm43n_origin": [
+     814080.0,
+     1518720.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       77.654906,
+       13.671411
+      ],
+      [
+       77.672641,
+       13.67122
+      ],
+      [
+       77.672446,
+       13.653878
+      ],
+      [
+       77.654712,
+       13.654069
+      ],
+      [
+       77.654906,
+       13.671411
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "B07",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     }
+    },
+    "district": "Chikkaballapura",
+    "eligible": false,
+    "exclusion": "X_ZERO_ALL_SCENARIOS",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": null,
+    "size_m": 1920,
+    "utm43n_origin": [
+     787200.0,
+     1512960.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       78.289844,
+       13.421094
+      ],
+      [
+       78.30755,
+       13.420862
+      ],
+      [
+       78.307313,
+       13.40353
+      ],
+      [
+       78.289608,
+       13.403762
+      ],
+      [
+       78.289844,
+       13.421094
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "B08",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 41.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 10.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 199.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 64.0
+     }
+    },
+    "district": "Kolar",
+    "eligible": true,
+    "exclusion": "eligible",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": false,
+    "size_m": 1920,
+    "utm43n_origin": [
+     856320.0,
+     1486080.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       78.285876,
+       13.126435
+      ],
+      [
+       78.303561,
+       13.126208
+      ],
+      [
+       78.303329,
+       13.108876
+      ],
+      [
+       78.285645,
+       13.109102
+      ],
+      [
+       78.285876,
+       13.126435
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "B09",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 15.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 3.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 51.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 11.0
+     }
+    },
+    "district": "Kolar",
+    "eligible": true,
+    "exclusion": "eligible",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": false,
+    "size_m": 1920,
+    "utm43n_origin": [
+     856320.0,
+     1453440.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       77.760707,
+       13.618225
+      ],
+      [
+       77.778437,
+       13.618028
+      ],
+      [
+       77.778234,
+       13.600687
+      ],
+      [
+       77.760506,
+       13.600884
+      ],
+      [
+       77.760707,
+       13.618225
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "B10",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 2.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 8.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 6.0
+     }
+    },
+    "district": "Chikkaballapura",
+    "eligible": true,
+    "exclusion": "eligible",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": false,
+    "size_m": 1920,
+    "utm43n_origin": [
+     798720.0,
+     1507200.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       77.812669,
+       13.513588
+      ],
+      [
+       77.83039,
+       13.513388
+      ],
+      [
+       77.830186,
+       13.496048
+      ],
+      [
+       77.812466,
+       13.496247
+      ],
+      [
+       77.812669,
+       13.513588
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "B11",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 31.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 7.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 183.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 62.0
+     }
+    },
+    "district": "Chikkaballapura",
+    "eligible": false,
+    "exclusion": "X_SUPPORT_LT_0.90",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": null,
+    "size_m": 1920,
+    "utm43n_origin": [
+     804480.0,
+     1495680.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       76.765166,
+       13.314916
+      ],
+      [
+       76.782885,
+       13.314792
+      ],
+      [
+       76.782759,
+       13.297439
+      ],
+      [
+       76.76504,
+       13.297563
+      ],
+      [
+       76.765166,
+       13.314916
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "X00",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 121.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 56.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 604.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 459.0
+     }
+    },
+    "district": "Tumkur",
+    "eligible": false,
+    "exclusion": "X_SUPPORT_LT_0.90",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": null,
+    "size_m": 1920,
+    "utm43n_origin": [
+     691200.0,
+     1472640.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       76.27182,
+       13.855945
+      ],
+      [
+       76.289584,
+       13.855852
+      ],
+      [
+       76.289488,
+       13.838496
+      ],
+      [
+       76.271725,
+       13.838589
+      ],
+      [
+       76.27182,
+       13.855945
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "X01",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 146.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 52.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 607.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 346.0
+     }
+    },
+    "district": "Chitradurga",
+    "eligible": false,
+    "exclusion": "X_SUPPORT_LT_0.90",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": null,
+    "size_m": 1920,
+    "utm43n_origin": [
+     637440.0,
+     1532160.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       76.308128,
+       13.994608
+      ],
+      [
+       76.325902,
+       13.994511
+      ],
+      [
+       76.325803,
+       13.977155
+      ],
+      [
+       76.30803,
+       13.977251
+      ],
+      [
+       76.308128,
+       13.994608
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "X02",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 21.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 4.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 2.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     }
+    },
+    "district": "Chitradurga",
+    "eligible": true,
+    "exclusion": "eligible",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": false,
+    "size_m": 1920,
+    "utm43n_origin": [
+     641280.0,
+     1547520.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       77.157591,
+       13.606841
+      ],
+      [
+       77.175328,
+       13.606687
+      ],
+      [
+       77.175169,
+       13.589338
+      ],
+      [
+       77.157434,
+       13.589492
+      ],
+      [
+       77.157591,
+       13.606841
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "X03",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 2.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     }
+    },
+    "district": "Tumkur",
+    "eligible": true,
+    "exclusion": "eligible",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": false,
+    "size_m": 1920,
+    "utm43n_origin": [
+     733440.0,
+     1505280.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       76.686805,
+       14.721116
+      ],
+      [
+       76.704633,
+       14.720985
+      ],
+      [
+       76.704498,
+       14.703634
+      ],
+      [
+       76.686671,
+       14.703764
+      ],
+      [
+       76.686805,
+       14.721116
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "X04",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 55.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 13.0
+     }
+    },
+    "district": "Chitradurga",
+    "eligible": true,
+    "exclusion": "eligible",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": false,
+    "size_m": 1920,
+    "utm43n_origin": [
+     681600.0,
+     1628160.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       76.576155,
+       14.20127
+      ],
+      [
+       76.593943,
+       14.201152
+      ],
+      [
+       76.593822,
+       14.183799
+      ],
+      [
+       76.576035,
+       14.183916
+      ],
+      [
+       76.576155,
+       14.20127
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "X05",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 124.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 39.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 399.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 144.0
+     }
+    },
+    "district": "Chitradurga",
+    "eligible": true,
+    "exclusion": "eligible",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": true,
+    "size_m": 1920,
+    "utm43n_origin": [
+     670080.0,
+     1570560.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       77.138614,
+       13.468202
+      ],
+      [
+       77.15634,
+       13.46805
+      ],
+      [
+       77.156185,
+       13.450701
+      ],
+      [
+       77.13846,
+       13.450852
+      ],
+      [
+       77.138614,
+       13.468202
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "X06",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 321.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 88.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 851.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 417.0
+     }
+    },
+    "district": "Tumkur",
+    "eligible": true,
+    "exclusion": "eligible",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": true,
+    "size_m": 1920,
+    "utm43n_origin": [
+     731520.0,
+     1489920.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       76.732735,
+       13.73164
+      ],
+      [
+       76.750486,
+       13.731515
+      ],
+      [
+       76.750357,
+       13.714162
+      ],
+      [
+       76.732608,
+       13.714287
+      ],
+      [
+       76.732735,
+       13.73164
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "X07",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 178.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 46.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 934.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 433.0
+     }
+    },
+    "district": "Tumkur",
+    "eligible": true,
+    "exclusion": "eligible",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": true,
+    "size_m": 1920,
+    "utm43n_origin": [
+     687360.0,
+     1518720.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       77.506138,
+       17.523304
+      ],
+      [
+       77.524209,
+       17.523075
+      ],
+      [
+       77.52397,
+       17.505737
+      ],
+      [
+       77.5059,
+       17.505966
+      ],
+      [
+       77.506138,
+       17.523304
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "X08",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 88.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 21.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 330.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 116.0
+     }
+    },
+    "district": "Gulbarga",
+    "eligible": true,
+    "exclusion": "eligible",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": false,
+    "size_m": 1920,
+    "utm43n_origin": [
+     766080.0,
+     1939200.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       77.596491,
+       17.522141
+      ],
+      [
+       77.614561,
+       17.521904
+      ],
+      [
+       77.614313,
+       17.504567
+      ],
+      [
+       77.596245,
+       17.504804
+      ],
+      [
+       77.596491,
+       17.522141
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "X09",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 42.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 22.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 90.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 44.0
+     }
+    },
+    "district": "Gulbarga",
+    "eligible": true,
+    "exclusion": "eligible",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": false,
+    "size_m": 1920,
+    "utm43n_origin": [
+     775680.0,
+     1939200.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       76.582234,
+       15.051571
+      ],
+      [
+       76.600091,
+       15.051446
+      ],
+      [
+       76.599961,
+       15.034094
+      ],
+      [
+       76.582106,
+       15.034219
+      ],
+      [
+       76.582234,
+       15.051571
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "X10",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 102.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 30.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 162.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 63.0
+     }
+    },
+    "district": "Bellary",
+    "eligible": true,
+    "exclusion": "eligible",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": false,
+    "size_m": 1920,
+    "utm43n_origin": [
+     670080.0,
+     1664640.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       76.550871,
+       15.641794
+      ],
+      [
+       76.568778,
+       15.641667
+      ],
+      [
+       76.568646,
+       15.624315
+      ],
+      [
+       76.550741,
+       15.624442
+      ],
+      [
+       76.550871,
+       15.641794
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "X11",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 3.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 184.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 54.0
+     }
+    },
+    "district": "Koppal",
+    "eligible": true,
+    "exclusion": "eligible",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": false,
+    "size_m": 1920,
+    "utm43n_origin": [
+     666240.0,
+     1729920.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       76.012573,
+       15.436669
+      ],
+      [
+       76.030466,
+       15.436587
+      ],
+      [
+       76.030381,
+       15.419231
+      ],
+      [
+       76.012489,
+       15.419313
+      ],
+      [
+       76.012573,
+       15.436669
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "X12",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 9.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     }
+    },
+    "district": "Koppal",
+    "eligible": true,
+    "exclusion": "eligible",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": false,
+    "size_m": 1920,
+    "utm43n_origin": [
+     608640.0,
+     1706880.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       76.455953,
+       17.325594
+      ],
+      [
+       76.474016,
+       17.325462
+      ],
+      [
+       76.473878,
+       17.308113
+      ],
+      [
+       76.455816,
+       17.308245
+      ],
+      [
+       76.455953,
+       17.325594
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "X13",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 79.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 20.0
+     }
+    },
+    "district": "Gulbarga",
+    "eligible": true,
+    "exclusion": "eligible",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": false,
+    "size_m": 1920,
+    "utm43n_origin": [
+     654720.0,
+     1916160.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       76.727209,
+       17.358136
+      ],
+      [
+       76.745274,
+       17.357979
+      ],
+      [
+       76.745109,
+       17.340632
+      ],
+      [
+       76.727047,
+       17.340789
+      ],
+      [
+       76.727209,
+       17.358136
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "X14",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 256.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 76.0
+     }
+    },
+    "district": "Gulbarga",
+    "eligible": true,
+    "exclusion": "eligible",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": false,
+    "size_m": 1920,
+    "utm43n_origin": [
+     683520.0,
+     1920000.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       77.07334,
+       17.615032
+      ],
+      [
+       77.091426,
+       17.614841
+      ],
+      [
+       77.091226,
+       17.597498
+      ],
+      [
+       77.073142,
+       17.597689
+      ],
+      [
+       77.07334,
+       17.615032
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "X15",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 0.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 217.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 49.0
+     }
+    },
+    "district": "Gulbarga",
+    "eligible": true,
+    "exclusion": "eligible",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": false,
+    "size_m": 1920,
+    "utm43n_origin": [
+     720000.0,
+     1948800.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       76.870517,
+       15.344343
+      ],
+      [
+       76.888395,
+       15.344192
+      ],
+      [
+       76.88824,
+       15.326843
+      ],
+      [
+       76.870363,
+       15.326994
+      ],
+      [
+       76.870517,
+       15.344343
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "X16",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 97.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 23.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 185.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 73.0
+     }
+    },
+    "district": "Bellary",
+    "eligible": true,
+    "exclusion": "eligible",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": false,
+    "size_m": 1920,
+    "utm43n_origin": [
+     700800.0,
+     1697280.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       77.97065,
+       13.39038
+      ],
+      [
+       77.98836,
+       13.390171
+      ],
+      [
+       77.988146,
+       13.372833
+      ],
+      [
+       77.970438,
+       13.373042
+      ],
+      [
+       77.97065,
+       13.39038
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "X17",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 165.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 48.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 200.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 76.0
+     }
+    },
+    "district": "Chikkaballapura",
+    "eligible": true,
+    "exclusion": "eligible",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": true,
+    "size_m": 1920,
+    "utm43n_origin": [
+     821760.0,
+     1482240.0
+    ]
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       78.238828,
+       13.577784
+      ],
+      [
+       78.256547,
+       13.577553
+      ],
+      [
+       78.256311,
+       13.56022
+      ],
+      [
+       78.238593,
+       13.56045
+      ],
+      [
+       78.238828,
+       13.577784
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "block_id": "X18",
+    "crop_tree_proximity_px_by_scenario": {
+     "glcluc_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 28.0
+     },
+     "glcluc_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 6.0
+     },
+     "wc2020_120m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 11.0
+     },
+     "wc2020_60m": {
+      "hi": null,
+      "lo": null,
+      "missing": null,
+      "value": 3.0
+     }
+    },
+    "district": "Kolar",
+    "eligible": true,
+    "exclusion": "eligible",
+    "field_verification": "unknown",
+    "monitoring_last_month": "2022-12",
+    "monitoring_months_visible": 36,
+    "planned_visit_k5_phase5": false,
+    "size_m": 1920,
+    "utm43n_origin": [
+     850560.0,
+     1503360.0
+    ]
+   },
+   "type": "Feature"
+  }
+ ],
+ "metadata": {
+  "conventions": {
+   "crs_geometry": "EPSG:4326 (lon, lat)",
+   "crs_grid": "EPSG:32643",
+   "field_verification": "unknown unless a field record exists",
+   "missing": "null + missing reason; zero is a measured value",
+   "pixel_ha": 0.09,
+   "quality": "per-record quality_flag in the store",
+   "time": "stages are ordered replay steps; availability is a replay convention unless stated"
+  },
+  "export": "ecoresolve_state",
+  "nature": "historical replay; planning prototype; not an operational digital twin; aggregate 1.92 km block footprints only",
+  "schema": "configs/phase6_evidence_schema.json",
+  "stage": "A_design_maps",
+  "state_sha256": "1bdc33a4930a7adb1de899dd439c2461372848d650630689958339c9c9fd4750",
+  "version": "1.0.0"
+ },
+ "type": "FeatureCollection"
+}

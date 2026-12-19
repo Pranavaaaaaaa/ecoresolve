@@ -62,3 +62,22 @@
   Amendment A2 (Mysuru/Chamarajanagar inventory).
 - Manuscript draft 2.1: §2 literature notes, §4.2 method-specific counts, and Appendix C as an IEEE
   acknowledgements proposal.
+
+---
+
+## Amendment P6-1 (dated 2026-12-19, Phase 6; the text above is kept as originally published)
+
+- **What changed.** The WorldCover-2021 "lower–upper bounds" above are the regrets of two **scenarios**: all unknown
+  tie labels set to "not opportunity" (all-low) or to "opportunity" (all-high). They do **not** bracket regret, because
+  the 2021 optimum's denominator depends on the same unknowns.
+- **Corrected values.**
+  - Exact conservative box bounds over the per-block intervals: k = 5 minimax 9.68–11.85 % (60 m) and 9.71–12.49 %
+    (120 m); WC-2020-only 18.55–21.06 % and 18.69–21.83 %.
+  - The remaining corrected tables, the pairwise re-check of every ordering claim and the identification of the 2021
+    top five are in `reports/phase6_errata.md` (E2–E4).
+- **Other corrections.**
+  - Planning-record lineage: E5, `data/processed/phase6/planning_record_v2.json`.
+  - Site-card links inside the diagnostics ZIP: E6.
+  - The taluk-restriction "mechanical limit" statement: E7.
+- **What did not change.** The frozen shortlists, the enumeration result (unique winner, 65/1463) and the INCOMPLETE
+  status.

@@ -1,0 +1,1662 @@
+{
+ "blocks": [
+  {
+   "block_id": "B00",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 111.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 38.0
+    },
+    "wc2021_120m": {
+     "hi": 11.0,
+     "lo": 8.0,
+     "missing": "3 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    },
+    "wc2021_60m": {
+     "hi": 9.0,
+     "lo": 6.0,
+     "missing": "3 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    }
+   },
+   "district": "Kolar",
+   "eligible": true,
+   "exclusion": "eligible",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": false,
+   "size_m": 1920,
+   "utm43n_origin": [
+    862080.0,
+    1491840.0
+   ]
+  },
+  {
+   "block_id": "B01",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 58.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 9.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "wc2021_120m": {
+     "hi": 148.0,
+     "lo": 147.0,
+     "missing": "1 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    },
+    "wc2021_60m": {
+     "hi": 72.0,
+     "lo": 71.0,
+     "missing": "1 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    }
+   },
+   "district": "Kolar",
+   "eligible": true,
+   "exclusion": "eligible",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": false,
+   "size_m": 1920,
+   "utm43n_origin": [
+    854400.0,
+    1443840.0
+   ]
+  },
+  {
+   "block_id": "B02",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 155.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 37.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 35.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 6.0
+    },
+    "wc2021_120m": {
+     "hi": 123.0,
+     "lo": 58.0,
+     "missing": "65 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    },
+    "wc2021_60m": {
+     "hi": 26.0,
+     "lo": 8.0,
+     "missing": "18 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    }
+   },
+   "district": "Kolar",
+   "eligible": true,
+   "exclusion": "eligible",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": false,
+   "size_m": 1920,
+   "utm43n_origin": [
+    835200.0,
+    1424640.0
+   ]
+  },
+  {
+   "block_id": "B03",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 176.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 69.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 412.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 147.0
+    },
+    "wc2021_120m": {
+     "hi": 768.0,
+     "lo": 761.0,
+     "missing": "7 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    },
+    "wc2021_60m": {
+     "hi": 357.0,
+     "lo": 353.0,
+     "missing": "4 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    }
+   },
+   "district": "Kolar",
+   "eligible": true,
+   "exclusion": "eligible",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": true,
+   "size_m": 1920,
+   "utm43n_origin": [
+    862080.0,
+    1472640.0
+   ]
+  },
+  {
+   "block_id": "B04",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 8.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 7.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 1.0
+    },
+    "wc2021_120m": {
+     "hi": 42.0,
+     "lo": 38.0,
+     "missing": "4 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    },
+    "wc2021_60m": {
+     "hi": 16.0,
+     "lo": 12.0,
+     "missing": "4 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    }
+   },
+   "district": "Chikkaballapura",
+   "eligible": true,
+   "exclusion": "eligible",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": false,
+   "size_m": 1920,
+   "utm43n_origin": [
+    787200.0,
+    1486080.0
+   ]
+  },
+  {
+   "block_id": "B05",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 52.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 16.0
+    },
+    "wc2021_120m": {
+     "hi": 14.0,
+     "lo": 10.0,
+     "missing": "4 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    },
+    "wc2021_60m": {
+     "hi": 12.0,
+     "lo": 8.0,
+     "missing": "4 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    }
+   },
+   "district": "Chikkaballapura",
+   "eligible": true,
+   "exclusion": "eligible",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": false,
+   "size_m": 1920,
+   "utm43n_origin": [
+    787200.0,
+    1497600.0
+   ]
+  },
+  {
+   "block_id": "B06",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 75.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 36.0
+    },
+    "wc2021_120m": {
+     "hi": 72.0,
+     "lo": 63.0,
+     "missing": "9 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    },
+    "wc2021_60m": {
+     "hi": 31.0,
+     "lo": 25.0,
+     "missing": "6 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    }
+   },
+   "district": "Chikkaballapura",
+   "eligible": true,
+   "exclusion": "eligible",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": false,
+   "size_m": 1920,
+   "utm43n_origin": [
+    814080.0,
+    1518720.0
+   ]
+  },
+  {
+   "block_id": "B07",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "wc2021_120m": {
+     "hi": 63.0,
+     "lo": 57.0,
+     "missing": "6 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    },
+    "wc2021_60m": {
+     "hi": 18.0,
+     "lo": 12.0,
+     "missing": "6 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    }
+   },
+   "district": "Chikkaballapura",
+   "eligible": false,
+   "exclusion": "X_ZERO_ALL_SCENARIOS",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": null,
+   "size_m": 1920,
+   "utm43n_origin": [
+    787200.0,
+    1512960.0
+   ]
+  },
+  {
+   "block_id": "B08",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 41.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 10.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 199.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 64.0
+    },
+    "wc2021_120m": {
+     "hi": 302.0,
+     "lo": 295.0,
+     "missing": "7 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    },
+    "wc2021_60m": {
+     "hi": 124.0,
+     "lo": 123.0,
+     "missing": "1 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    }
+   },
+   "district": "Kolar",
+   "eligible": true,
+   "exclusion": "eligible",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": false,
+   "size_m": 1920,
+   "utm43n_origin": [
+    856320.0,
+    1486080.0
+   ]
+  },
+  {
+   "block_id": "B09",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 15.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 3.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 51.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 11.0
+    },
+    "wc2021_120m": {
+     "hi": 271.0,
+     "lo": 250.0,
+     "missing": "21 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    },
+    "wc2021_60m": {
+     "hi": 99.0,
+     "lo": 91.0,
+     "missing": "8 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    }
+   },
+   "district": "Kolar",
+   "eligible": true,
+   "exclusion": "eligible",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": false,
+   "size_m": 1920,
+   "utm43n_origin": [
+    856320.0,
+    1453440.0
+   ]
+  },
+  {
+   "block_id": "B10",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 2.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 8.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 6.0
+    },
+    "wc2021_120m": {
+     "hi": 171.0,
+     "lo": 128.0,
+     "missing": "43 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    },
+    "wc2021_60m": {
+     "hi": 55.0,
+     "lo": 42.0,
+     "missing": "13 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    }
+   },
+   "district": "Chikkaballapura",
+   "eligible": true,
+   "exclusion": "eligible",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": false,
+   "size_m": 1920,
+   "utm43n_origin": [
+    798720.0,
+    1507200.0
+   ]
+  },
+  {
+   "block_id": "B11",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 31.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 7.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 183.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 62.0
+    },
+    "wc2021_120m": {
+     "hi": 352.0,
+     "lo": 289.0,
+     "missing": "63 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    },
+    "wc2021_60m": {
+     "hi": 107.0,
+     "lo": 88.0,
+     "missing": "19 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    }
+   },
+   "district": "Chikkaballapura",
+   "eligible": false,
+   "exclusion": "X_SUPPORT_LT_0.90",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": null,
+   "size_m": 1920,
+   "utm43n_origin": [
+    804480.0,
+    1495680.0
+   ]
+  },
+  {
+   "block_id": "X00",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 121.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 56.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 604.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 459.0
+    },
+    "wc2021_120m": {
+     "hi": 357.0,
+     "lo": 357.0,
+     "missing": null,
+     "value": 357.0
+    },
+    "wc2021_60m": {
+     "hi": 239.0,
+     "lo": 239.0,
+     "missing": null,
+     "value": 239.0
+    }
+   },
+   "district": "Tumkur",
+   "eligible": false,
+   "exclusion": "X_SUPPORT_LT_0.90",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": null,
+   "size_m": 1920,
+   "utm43n_origin": [
+    691200.0,
+    1472640.0
+   ]
+  },
+  {
+   "block_id": "X01",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 146.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 52.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 607.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 346.0
+    },
+    "wc2021_120m": {
+     "hi": 473.0,
+     "lo": 469.0,
+     "missing": "4 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    },
+    "wc2021_60m": {
+     "hi": 272.0,
+     "lo": 268.0,
+     "missing": "4 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    }
+   },
+   "district": "Chitradurga",
+   "eligible": false,
+   "exclusion": "X_SUPPORT_LT_0.90",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": null,
+   "size_m": 1920,
+   "utm43n_origin": [
+    637440.0,
+    1532160.0
+   ]
+  },
+  {
+   "block_id": "X02",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 21.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 4.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 2.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "wc2021_120m": {
+     "hi": 0.0,
+     "lo": 0.0,
+     "missing": null,
+     "value": 0.0
+    },
+    "wc2021_60m": {
+     "hi": 0.0,
+     "lo": 0.0,
+     "missing": null,
+     "value": 0.0
+    }
+   },
+   "district": "Chitradurga",
+   "eligible": true,
+   "exclusion": "eligible",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": false,
+   "size_m": 1920,
+   "utm43n_origin": [
+    641280.0,
+    1547520.0
+   ]
+  },
+  {
+   "block_id": "X03",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 2.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "wc2021_120m": {
+     "hi": 1.0,
+     "lo": 0.0,
+     "missing": "1 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    },
+    "wc2021_60m": {
+     "hi": 1.0,
+     "lo": 0.0,
+     "missing": "1 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    }
+   },
+   "district": "Tumkur",
+   "eligible": true,
+   "exclusion": "eligible",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": false,
+   "size_m": 1920,
+   "utm43n_origin": [
+    733440.0,
+    1505280.0
+   ]
+  },
+  {
+   "block_id": "X04",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 55.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 13.0
+    },
+    "wc2021_120m": {
+     "hi": 318.0,
+     "lo": 273.0,
+     "missing": "45 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    },
+    "wc2021_60m": {
+     "hi": 109.0,
+     "lo": 95.0,
+     "missing": "14 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    }
+   },
+   "district": "Chitradurga",
+   "eligible": true,
+   "exclusion": "eligible",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": false,
+   "size_m": 1920,
+   "utm43n_origin": [
+    681600.0,
+    1628160.0
+   ]
+  },
+  {
+   "block_id": "X05",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 124.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 39.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 399.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 144.0
+    },
+    "wc2021_120m": {
+     "hi": 555.0,
+     "lo": 486.0,
+     "missing": "69 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    },
+    "wc2021_60m": {
+     "hi": 222.0,
+     "lo": 199.0,
+     "missing": "23 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    }
+   },
+   "district": "Chitradurga",
+   "eligible": true,
+   "exclusion": "eligible",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": true,
+   "size_m": 1920,
+   "utm43n_origin": [
+    670080.0,
+    1570560.0
+   ]
+  },
+  {
+   "block_id": "X06",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 321.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 88.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 851.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 417.0
+    },
+    "wc2021_120m": {
+     "hi": 894.0,
+     "lo": 823.0,
+     "missing": "71 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    },
+    "wc2021_60m": {
+     "hi": 443.0,
+     "lo": 415.0,
+     "missing": "28 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    }
+   },
+   "district": "Tumkur",
+   "eligible": true,
+   "exclusion": "eligible",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": true,
+   "size_m": 1920,
+   "utm43n_origin": [
+    731520.0,
+    1489920.0
+   ]
+  },
+  {
+   "block_id": "X07",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 178.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 46.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 934.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 433.0
+    },
+    "wc2021_120m": {
+     "hi": 969.0,
+     "lo": 891.0,
+     "missing": "78 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    },
+    "wc2021_60m": {
+     "hi": 471.0,
+     "lo": 452.0,
+     "missing": "19 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    }
+   },
+   "district": "Tumkur",
+   "eligible": true,
+   "exclusion": "eligible",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": true,
+   "size_m": 1920,
+   "utm43n_origin": [
+    687360.0,
+    1518720.0
+   ]
+  },
+  {
+   "block_id": "X08",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 88.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 21.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 330.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 116.0
+    },
+    "wc2021_120m": {
+     "hi": 286.0,
+     "lo": 286.0,
+     "missing": null,
+     "value": 286.0
+    },
+    "wc2021_60m": {
+     "hi": 110.0,
+     "lo": 110.0,
+     "missing": null,
+     "value": 110.0
+    }
+   },
+   "district": "Gulbarga",
+   "eligible": true,
+   "exclusion": "eligible",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": false,
+   "size_m": 1920,
+   "utm43n_origin": [
+    766080.0,
+    1939200.0
+   ]
+  },
+  {
+   "block_id": "X09",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 42.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 22.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 90.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 44.0
+    },
+    "wc2021_120m": {
+     "hi": 89.0,
+     "lo": 88.0,
+     "missing": "1 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    },
+    "wc2021_60m": {
+     "hi": 50.0,
+     "lo": 49.0,
+     "missing": "1 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    }
+   },
+   "district": "Gulbarga",
+   "eligible": true,
+   "exclusion": "eligible",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": false,
+   "size_m": 1920,
+   "utm43n_origin": [
+    775680.0,
+    1939200.0
+   ]
+  },
+  {
+   "block_id": "X10",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 102.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 30.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 162.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 63.0
+    },
+    "wc2021_120m": {
+     "hi": 296.0,
+     "lo": 294.0,
+     "missing": "2 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    },
+    "wc2021_60m": {
+     "hi": 109.0,
+     "lo": 107.0,
+     "missing": "2 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    }
+   },
+   "district": "Bellary",
+   "eligible": true,
+   "exclusion": "eligible",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": false,
+   "size_m": 1920,
+   "utm43n_origin": [
+    670080.0,
+    1664640.0
+   ]
+  },
+  {
+   "block_id": "X11",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 3.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 184.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 54.0
+    },
+    "wc2021_120m": {
+     "hi": 189.0,
+     "lo": 104.0,
+     "missing": "85 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    },
+    "wc2021_60m": {
+     "hi": 70.0,
+     "lo": 43.0,
+     "missing": "27 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    }
+   },
+   "district": "Koppal",
+   "eligible": true,
+   "exclusion": "eligible",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": false,
+   "size_m": 1920,
+   "utm43n_origin": [
+    666240.0,
+    1729920.0
+   ]
+  },
+  {
+   "block_id": "X12",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 9.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "wc2021_120m": {
+     "hi": 330.0,
+     "lo": 162.0,
+     "missing": "168 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    },
+    "wc2021_60m": {
+     "hi": 90.0,
+     "lo": 48.0,
+     "missing": "42 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    }
+   },
+   "district": "Koppal",
+   "eligible": true,
+   "exclusion": "eligible",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": false,
+   "size_m": 1920,
+   "utm43n_origin": [
+    608640.0,
+    1706880.0
+   ]
+  },
+  {
+   "block_id": "X13",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 79.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 20.0
+    },
+    "wc2021_120m": {
+     "hi": 1004.0,
+     "lo": 970.0,
+     "missing": "34 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    },
+    "wc2021_60m": {
+     "hi": 428.0,
+     "lo": 413.0,
+     "missing": "15 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    }
+   },
+   "district": "Gulbarga",
+   "eligible": true,
+   "exclusion": "eligible",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": false,
+   "size_m": 1920,
+   "utm43n_origin": [
+    654720.0,
+    1916160.0
+   ]
+  },
+  {
+   "block_id": "X14",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 256.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 76.0
+    },
+    "wc2021_120m": {
+     "hi": 571.0,
+     "lo": 521.0,
+     "missing": "50 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    },
+    "wc2021_60m": {
+     "hi": 218.0,
+     "lo": 206.0,
+     "missing": "12 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    }
+   },
+   "district": "Gulbarga",
+   "eligible": true,
+   "exclusion": "eligible",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": false,
+   "size_m": 1920,
+   "utm43n_origin": [
+    683520.0,
+    1920000.0
+   ]
+  },
+  {
+   "block_id": "X15",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 0.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 217.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 49.0
+    },
+    "wc2021_120m": {
+     "hi": 474.0,
+     "lo": 392.0,
+     "missing": "82 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    },
+    "wc2021_60m": {
+     "hi": 147.0,
+     "lo": 125.0,
+     "missing": "22 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    }
+   },
+   "district": "Gulbarga",
+   "eligible": true,
+   "exclusion": "eligible",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": false,
+   "size_m": 1920,
+   "utm43n_origin": [
+    720000.0,
+    1948800.0
+   ]
+  },
+  {
+   "block_id": "X16",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 97.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 23.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 185.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 73.0
+    },
+    "wc2021_120m": {
+     "hi": 321.0,
+     "lo": 321.0,
+     "missing": null,
+     "value": 321.0
+    },
+    "wc2021_60m": {
+     "hi": 129.0,
+     "lo": 129.0,
+     "missing": null,
+     "value": 129.0
+    }
+   },
+   "district": "Bellary",
+   "eligible": true,
+   "exclusion": "eligible",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": false,
+   "size_m": 1920,
+   "utm43n_origin": [
+    700800.0,
+    1697280.0
+   ]
+  },
+  {
+   "block_id": "X17",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 165.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 48.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 200.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 76.0
+    },
+    "wc2021_120m": {
+     "hi": 675.0,
+     "lo": 669.0,
+     "missing": "6 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    },
+    "wc2021_60m": {
+     "hi": 289.0,
+     "lo": 284.0,
+     "missing": "5 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    }
+   },
+   "district": "Chikkaballapura",
+   "eligible": true,
+   "exclusion": "eligible",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": true,
+   "size_m": 1920,
+   "utm43n_origin": [
+    821760.0,
+    1482240.0
+   ]
+  },
+  {
+   "block_id": "X18",
+   "crop_tree_proximity_px_by_scenario": {
+    "glcluc_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 28.0
+    },
+    "glcluc_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 6.0
+    },
+    "wc2020_120m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 11.0
+    },
+    "wc2020_60m": {
+     "hi": null,
+     "lo": null,
+     "missing": null,
+     "value": 3.0
+    },
+    "wc2021_120m": {
+     "hi": 130.0,
+     "lo": 84.0,
+     "missing": "46 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    },
+    "wc2021_60m": {
+     "hi": 47.0,
+     "lo": 40.0,
+     "missing": "7 pixels undetermined (unknown 2021 tie labels)",
+     "value": null
+    }
+   },
+   "district": "Kolar",
+   "eligible": true,
+   "exclusion": "eligible",
+   "field_verification": "unknown",
+   "monitoring_last_month": "2022-12",
+   "monitoring_months_visible": 36,
+   "planned_visit_k5_phase5": false,
+   "size_m": 1920,
+   "utm43n_origin": [
+    850560.0,
+    1503360.0
+   ]
+  }
+ ],
+ "conventions": {
+  "crs_geometry": "EPSG:4326 (lon, lat)",
+  "crs_grid": "EPSG:32643",
+  "field_verification": "unknown unless a field record exists",
+  "missing": "null + missing reason; zero is a measured value",
+  "pixel_ha": 0.09,
+  "quality": "per-record quality_flag in the store",
+  "time": "stages are ordered replay steps; availability is a replay convention unless stated"
+ },
+ "export": "ecoresolve_state",
+ "nature": "historical replay; planning prototype; not an operational digital twin; aggregate 1.92 km block footprints only",
+ "schema": "configs/phase6_evidence_schema.json",
+ "stage": "B_wc2021",
+ "state_sha256": "08b86e6f4ca3b96fb94b91a2a37abf12507b32fc8237a96977057402ebb91412",
+ "version": "1.0.0"
+}

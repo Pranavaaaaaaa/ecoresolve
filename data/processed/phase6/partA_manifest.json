@@ -1,0 +1,82 @@
+{
+  "artefact": "phase6_partA_regret_correction",
+  "created_utc": "2026-12-19T14:12:13+00:00",
+  "sources": [
+    "C:\\Users\\prana\\ecoresolve\\data\\processed\\phase5\\frozen_shortlists.json",
+    "C:\\Users\\prana\\ecoresolve\\data\\processed\\phase5\\per_block_design.csv",
+    "C:\\Users\\prana\\ecoresolve\\data\\processed\\phase5\\per_block_stress_wc2021.csv",
+    "C:\\Users\\prana\\ecoresolve\\data\\processed\\phase5\\acquisition_log.jsonl",
+    "C:\\Users\\prana\\ecoresolve\\data\\processed\\phase5\\planning_record_v1.json",
+    "C:\\Users\\prana\\ecoresolve\\data\\processed\\phase5\\stress_summary.json",
+    "C:\\Users\\prana\\ecoresolve\\ECORESOLVE_Phase_5_regret_audit.csv"
+  ],
+  "parameters": {
+    "exact": "fractions.Fraction",
+    "budgets": [
+      3,
+      5,
+      8
+    ],
+    "radii": [
+      60,
+      120
+    ]
+  },
+  "outputs": [
+    {
+      "path": "data/processed/phase6/partA_enumeration.json",
+      "sha256": "0d2a14f9294667ca64d5bb2460629fa10f829d76bf4c537f0a32a44599034ca4"
+    },
+    {
+      "path": "data/processed/phase6/partA_interval_regret.csv",
+      "sha256": "47cb400f6b46ca74843f281debd3eaea7146998e883d4a7b657ace66e5e70bfc"
+    },
+    {
+      "path": "data/processed/phase6/partA_crosscheck_audit.csv",
+      "sha256": "49527e2b80cc64a2983fdb5110628af294af0db79cb6e724c44e7499d2544123"
+    },
+    {
+      "path": "data/processed/phase6/partA_dominance.csv",
+      "sha256": "9c8073aaa69bf216e1587d27d71ed97aaf2634339e644d1e7a66e28093dba229"
+    },
+    {
+      "path": "data/processed/phase6/partA_topk_identification.csv",
+      "sha256": "78c6aab2f2ea2e53a6c4b44f9890bd488098c154999e8f0bb3c232b0af002955"
+    },
+    {
+      "path": "data/processed/phase6/partA_random_sets_wc2021.json",
+      "sha256": "9e37361581525592f1009d315e36765d6e9ef3b663cdc9d0a1fcb9db796f9e4d"
+    },
+    {
+      "path": "data/processed/phase6/partA_lineage.csv",
+      "sha256": "452cefe7692c36f20c2078612f2a8e3e7dbf488e6acec353b4ace6d7381a400f"
+    },
+    {
+      "path": "data/processed/phase6/planning_record_v2.json",
+      "sha256": "47d3445370ba63098335300f6c1cb4de690ca067227862cec26d8b7acbc716c0"
+    },
+    {
+      "path": "data/processed/phase6/partA_summary.json",
+      "sha256": "d4f102e117f037924e47dba05252db7998fb8f5eefb63403d7bf236a3cc73494"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows 11",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": "Phase 6 dated correction; Phase-5 run unchanged"
+}

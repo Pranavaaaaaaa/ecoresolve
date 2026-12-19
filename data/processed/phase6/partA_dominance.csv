@@ -1,0 +1,73 @@
+universe,k,radius_m,first,second,result,only_first,only_second,sum_L_only_first,sum_U_only_first,sum_L_only_second,sum_U_only_second
+main,3,60,minimax,glcluc_only_60m,first_never_worse_strict,X07,X17,452,471,284,289
+main,3,60,minimax,wc2020_only_60m,identical,,,0,0,0,0
+main,3,60,minimax,mean_normalised,identical,,,0,0,0,0
+main,3,60,glcluc_only_60m,wc2020_only_60m,second_never_worse_strict,X17,X07,284,289,452,471
+main,3,60,glcluc_only_60m,mean_normalised,second_never_worse_strict,X17,X07,284,289,452,471
+main,3,60,wc2020_only_60m,mean_normalised,identical,,,0,0,0,0
+main,3,120,minimax,glcluc_only_60m,first_never_worse_strict,X07,X17,891,969,669,675
+main,3,120,minimax,wc2020_only_60m,identical,,,0,0,0,0
+main,3,120,minimax,mean_normalised,identical,,,0,0,0,0
+main,3,120,glcluc_only_60m,wc2020_only_60m,second_never_worse_strict,X17,X07,669,675,891,969
+main,3,120,glcluc_only_60m,mean_normalised,second_never_worse_strict,X17,X07,669,675,891,969
+main,3,120,wc2020_only_60m,mean_normalised,identical,,,0,0,0,0
+main,5,60,minimax,glcluc_only_60m,identical,,,0,0,0,0
+main,5,60,minimax,wc2020_only_60m,first_never_worse_strict,X17,X08,284,289,110,110
+main,5,60,minimax,mean_normalised,identical,,,0,0,0,0
+main,5,60,glcluc_only_60m,wc2020_only_60m,first_never_worse_strict,X17,X08,284,289,110,110
+main,5,60,glcluc_only_60m,mean_normalised,identical,,,0,0,0,0
+main,5,60,wc2020_only_60m,mean_normalised,second_never_worse_strict,X08,X17,110,110,284,289
+main,5,120,minimax,glcluc_only_60m,identical,,,0,0,0,0
+main,5,120,minimax,wc2020_only_60m,first_never_worse_strict,X17,X08,669,675,286,286
+main,5,120,minimax,mean_normalised,identical,,,0,0,0,0
+main,5,120,glcluc_only_60m,wc2020_only_60m,first_never_worse_strict,X17,X08,669,675,286,286
+main,5,120,glcluc_only_60m,mean_normalised,identical,,,0,0,0,0
+main,5,120,wc2020_only_60m,mean_normalised,second_never_worse_strict,X08,X17,286,286,669,675
+main,8,60,minimax,glcluc_only_60m,first_never_worse_strict,X08,B02,110,110,8,26
+main,8,60,minimax,wc2020_only_60m,second_never_worse_strict,X10,X14,107,109,206,218
+main,8,60,minimax,mean_normalised,first_never_worse_strict,X16,B02,129,129,8,26
+main,8,60,glcluc_only_60m,wc2020_only_60m,second_never_worse_strict,B02 X10,X08 X14,115,135,316,328
+main,8,60,glcluc_only_60m,mean_normalised,first_never_worse_strict,X16,X08,129,129,110,110
+main,8,60,wc2020_only_60m,mean_normalised,first_never_worse_strict,X14 X16,B02 X10,335,347,115,135
+main,8,120,minimax,glcluc_only_60m,first_never_worse_strict,X08,B02,286,286,58,123
+main,8,120,minimax,wc2020_only_60m,second_never_worse_strict,X10,X14,294,296,521,571
+main,8,120,minimax,mean_normalised,first_never_worse_strict,X16,B02,321,321,58,123
+main,8,120,glcluc_only_60m,wc2020_only_60m,second_never_worse_strict,B02 X10,X08 X14,352,419,807,857
+main,8,120,glcluc_only_60m,mean_normalised,first_never_worse_strict,X16,X08,321,321,286,286
+main,8,120,wc2020_only_60m,mean_normalised,first_never_worse_strict,X14 X16,B02 X10,842,892,352,419
+taluk_rerun,3,60,minimax,glcluc_only_60m,first_never_worse_strict,X07,X17,452,471,284,289
+taluk_rerun,3,60,minimax,wc2020_only_60m,identical,,,0,0,0,0
+taluk_rerun,3,60,minimax,mean_normalised,identical,,,0,0,0,0
+taluk_rerun,3,60,glcluc_only_60m,wc2020_only_60m,second_never_worse_strict,X17,X07,284,289,452,471
+taluk_rerun,3,60,glcluc_only_60m,mean_normalised,second_never_worse_strict,X17,X07,284,289,452,471
+taluk_rerun,3,60,wc2020_only_60m,mean_normalised,identical,,,0,0,0,0
+taluk_rerun,3,120,minimax,glcluc_only_60m,first_never_worse_strict,X07,X17,891,969,669,675
+taluk_rerun,3,120,minimax,wc2020_only_60m,identical,,,0,0,0,0
+taluk_rerun,3,120,minimax,mean_normalised,identical,,,0,0,0,0
+taluk_rerun,3,120,glcluc_only_60m,wc2020_only_60m,second_never_worse_strict,X17,X07,669,675,891,969
+taluk_rerun,3,120,glcluc_only_60m,mean_normalised,second_never_worse_strict,X17,X07,669,675,891,969
+taluk_rerun,3,120,wc2020_only_60m,mean_normalised,identical,,,0,0,0,0
+taluk_rerun,5,60,minimax,glcluc_only_60m,identical,,,0,0,0,0
+taluk_rerun,5,60,minimax,wc2020_only_60m,first_never_worse_strict,X17,X08,284,289,110,110
+taluk_rerun,5,60,minimax,mean_normalised,identical,,,0,0,0,0
+taluk_rerun,5,60,glcluc_only_60m,wc2020_only_60m,first_never_worse_strict,X17,X08,284,289,110,110
+taluk_rerun,5,60,glcluc_only_60m,mean_normalised,identical,,,0,0,0,0
+taluk_rerun,5,60,wc2020_only_60m,mean_normalised,second_never_worse_strict,X08,X17,110,110,284,289
+taluk_rerun,5,120,minimax,glcluc_only_60m,identical,,,0,0,0,0
+taluk_rerun,5,120,minimax,wc2020_only_60m,first_never_worse_strict,X17,X08,669,675,286,286
+taluk_rerun,5,120,minimax,mean_normalised,identical,,,0,0,0,0
+taluk_rerun,5,120,glcluc_only_60m,wc2020_only_60m,first_never_worse_strict,X17,X08,669,675,286,286
+taluk_rerun,5,120,glcluc_only_60m,mean_normalised,identical,,,0,0,0,0
+taluk_rerun,5,120,wc2020_only_60m,mean_normalised,second_never_worse_strict,X08,X17,286,286,669,675
+taluk_rerun,8,60,minimax,glcluc_only_60m,first_never_worse_strict,B08 X08,X09 X10,233,234,156,159
+taluk_rerun,8,60,minimax,wc2020_only_60m,second_never_worse_strict,B02,X14,8,26,206,218
+taluk_rerun,8,60,minimax,mean_normalised,first_never_worse_strict,B08,X10,123,124,107,109
+taluk_rerun,8,60,glcluc_only_60m,wc2020_only_60m,second_never_worse_strict,B02 X09 X10,B08 X08 X14,164,185,439,452
+taluk_rerun,8,60,glcluc_only_60m,mean_normalised,second_never_worse_strict,X09,X08,49,50,110,110
+taluk_rerun,8,60,wc2020_only_60m,mean_normalised,first_never_worse_strict,B08 X14,B02 X10,329,342,115,135
+taluk_rerun,8,120,minimax,glcluc_only_60m,first_never_worse_strict,B08 X08,X09 X10,581,588,382,385
+taluk_rerun,8,120,minimax,wc2020_only_60m,second_never_worse_strict,B02,X14,58,123,521,571
+taluk_rerun,8,120,minimax,mean_normalised,undetermined,B08,X10,295,302,294,296
+taluk_rerun,8,120,glcluc_only_60m,wc2020_only_60m,second_never_worse_strict,B02 X09 X10,B08 X08 X14,440,508,1102,1159
+taluk_rerun,8,120,glcluc_only_60m,mean_normalised,second_never_worse_strict,X09,X08,88,89,286,286
+taluk_rerun,8,120,wc2020_only_60m,mean_normalised,first_never_worse_strict,B08 X14,B02 X10,816,873,352,419

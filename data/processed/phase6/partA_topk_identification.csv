@@ -1,0 +1,9 @@
+universe,k,radius_m,identified,top_by_lower,min_lower_inside,max_upper_outside,overlap_with_frozen_minimax,frozen_minimax_box_min_pct
+main,5,60,True,B03 X06 X07 X13 X17,284,222,4,9.6807
+main,5,120,True,B03 X06 X07 X13 X17,669,571,4,9.7053
+main,8,60,False,B03 X05 X06 X07 X13 X14 X16 X17,129,147,6,15.8103
+main,8,120,True,B03 X05 X06 X07 X13 X14 X15 X17,392,330,5,17.0613
+taluk_rerun,5,60,True,B03 X06 X07 X13 X17,284,222,4,9.6807
+taluk_rerun,5,120,True,B03 X06 X07 X13 X17,669,571,4,9.7053
+taluk_rerun,8,60,True,B03 B08 X05 X06 X07 X13 X14 X17,123,110,6,19.1287
+taluk_rerun,8,120,False,B03 B08 X05 X06 X07 X13 X14 X17,295,318,6,19.1369

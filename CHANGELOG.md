@@ -162,3 +162,29 @@ seeded random sets and the taluk rerun. Frozen lists were hashed and committed b
   `RESEARCH_HANDOVER_phase4.md`).
 - 203 tests pass, 1 skipped (D-045).
 - Boundary commit: `3dc2c3d` (local only; not pushed).
+
+## 2026-12-19 — Phase 6 (landscape-state engine, temporal replay, bounded replanning; regret correction)
+**Freeze** (`b9c1b01`): protocol, config, evidence schema, input fingerprints, libraries (`ecoresolve.state`,
+`planning.regret_bounds`, `planning.replan`) and SYNTHETIC tests, all before any Phase-6 result.
+
+**Part A** (`scripts/phase6_audit.py`; dated errata `reports/phase6_errata.md`; Phase-5 amendment notes appended).
+- ZIP integrity 42/42 and the frozen hash reproduced.
+- Enumeration: unique winner 65/1463; runner-up 6.8011 %.
+- Phase-5 2021 "bounds" relabelled as scenarios, with exact conservative box bounds added for both universes, 4 rules,
+  k = 3/5/8 and both radii.
+- Pairwise re-check of the ordering claims; identification of the 2021 top five.
+- Lineage v2, card links and the taluk note.
+- Strategist audit CSV agrees 48/48.
+
+**Parts B–C** (`scripts/phase6_build_evidence.py`, `scripts/phase6_replay.py`).
+- Real store with 5 streams and 39 stages.
+- Monitoring from cached Landsat: 822/1,116 block-months reportable.
+- Replay demonstrations, all passing.
+- Stage A reproduces the plan; stage B (111 candidates): no change preferred (12.49 % vs 15.58 %).
+- SYNTHETIC sandbox (X05 unavailable and retracted; one field record); exports with schema.
+
+**Parts D–E.** Validation design v2 (paper only); manuscript draft 2.2 (Appendix C only) and its changelog.
+
+**Records.** Verdict, results, access audit, commands, test report, figures, diagnostics ZIP; handover (Phase-5 handover
+preserved as `RESEARCH_HANDOVER_phase5.md`); progress files (D-046–D-048, gate G6). 245 tests pass, 1 skipped.
+Nothing pushed.

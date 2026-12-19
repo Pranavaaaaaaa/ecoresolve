@@ -1,0 +1,218 @@
+{
+ "main_k3": {
+  "n_sets": 2925,
+  "winner": [
+   "B03",
+   "X06",
+   "X07"
+  ],
+  "max_regret": "2/205",
+  "mean_regret": "1/410",
+  "ties_at_optimum": 1,
+  "runner_up": [
+   "X06",
+   "X07",
+   "X17"
+  ],
+  "runner_up_max_regret": "23/205",
+  "max_regret_pct": 0.9756,
+  "runner_up_max_regret_pct": 11.2195,
+  "frozen_minimax": [
+   "B03",
+   "X06",
+   "X07"
+  ],
+  "matches_frozen": true,
+  "frozen_max_regret_exact": "2/205",
+  "simpler_rules_equal_winner": [
+   "wc2020_only_60m",
+   "mean_normalised"
+  ]
+ },
+ "main_k5": {
+  "n_sets": 80730,
+  "winner": [
+   "B03",
+   "X05",
+   "X06",
+   "X07",
+   "X17"
+  ],
+  "max_regret": "65/1463",
+  "mean_regret": "49133149/1829796045",
+  "ties_at_optimum": 1,
+  "runner_up": [
+   "B03",
+   "X06",
+   "X07",
+   "X08",
+   "X17"
+  ],
+  "runner_up_max_regret": "199/2926",
+  "max_regret_pct": 4.4429,
+  "runner_up_max_regret_pct": 6.8011,
+  "frozen_minimax": [
+   "B03",
+   "X05",
+   "X06",
+   "X07",
+   "X17"
+  ],
+  "matches_frozen": true,
+  "frozen_max_regret_exact": "65/1463",
+  "simpler_rules_equal_winner": [
+   "glcluc_only_60m",
+   "mean_normalised"
+  ]
+ },
+ "main_k8": {
+  "n_sets": 2220075,
+  "winner": [
+   "B03",
+   "X05",
+   "X06",
+   "X07",
+   "X08",
+   "X10",
+   "X16",
+   "X17"
+  ],
+  "max_regret": "67/1318",
+  "mean_regret": "92416387/2703784740",
+  "ties_at_optimum": 1,
+  "runner_up": [
+   "B02",
+   "B03",
+   "B08",
+   "X05",
+   "X06",
+   "X07",
+   "X08",
+   "X17"
+  ],
+  "runner_up_max_regret": "239/3599",
+  "max_regret_pct": 5.0835,
+  "runner_up_max_regret_pct": 6.6407,
+  "frozen_minimax": [
+   "B03",
+   "X05",
+   "X06",
+   "X07",
+   "X08",
+   "X10",
+   "X16",
+   "X17"
+  ],
+  "matches_frozen": true,
+  "frozen_max_regret_exact": "67/1318",
+  "simpler_rules_equal_winner": []
+ },
+ "taluk_rerun_k3": {
+  "n_sets": 1540,
+  "winner": [
+   "B03",
+   "X06",
+   "X07"
+  ],
+  "max_regret": "2/205",
+  "mean_regret": "1/410",
+  "ties_at_optimum": 1,
+  "runner_up": [
+   "X06",
+   "X07",
+   "X17"
+  ],
+  "runner_up_max_regret": "23/205",
+  "max_regret_pct": 0.9756,
+  "runner_up_max_regret_pct": 11.2195,
+  "frozen_minimax": [
+   "B03",
+   "X06",
+   "X07"
+  ],
+  "matches_frozen": true,
+  "frozen_max_regret_exact": "2/205",
+  "simpler_rules_equal_winner": [
+   "wc2020_only_60m",
+   "mean_normalised"
+  ]
+ },
+ "taluk_rerun_k5": {
+  "n_sets": 26334,
+  "winner": [
+   "B03",
+   "X05",
+   "X06",
+   "X07",
+   "X17"
+  ],
+  "max_regret": "65/1463",
+  "mean_regret": "49133149/1829796045",
+  "ties_at_optimum": 1,
+  "runner_up": [
+   "B03",
+   "X06",
+   "X07",
+   "X08",
+   "X17"
+  ],
+  "runner_up_max_regret": "199/2926",
+  "max_regret_pct": 4.4429,
+  "runner_up_max_regret_pct": 6.8011,
+  "frozen_minimax": [
+   "B03",
+   "X05",
+   "X06",
+   "X07",
+   "X17"
+  ],
+  "matches_frozen": true,
+  "frozen_max_regret_exact": "65/1463",
+  "simpler_rules_equal_winner": [
+   "glcluc_only_60m",
+   "mean_normalised"
+  ]
+ },
+ "taluk_rerun_k8": {
+  "n_sets": 319770,
+  "winner": [
+   "B02",
+   "B03",
+   "B08",
+   "X05",
+   "X06",
+   "X07",
+   "X08",
+   "X17"
+  ],
+  "max_regret": "221/3581",
+  "mean_regret": "552808382837/10467571008972",
+  "ties_at_optimum": 1,
+  "runner_up": [
+   "B02",
+   "B03",
+   "X05",
+   "X06",
+   "X07",
+   "X08",
+   "X10",
+   "X17"
+  ],
+  "runner_up_max_regret": "258/3581",
+  "max_regret_pct": 6.1715,
+  "runner_up_max_regret_pct": 7.2047,
+  "frozen_minimax": [
+   "B02",
+   "B03",
+   "B08",
+   "X05",
+   "X06",
+   "X07",
+   "X08",
+   "X17"
+  ],
+  "matches_frozen": true,
+  "frozen_max_regret_exact": "221/3581",
+  "simpler_rules_equal_winner": []
+ }
+}

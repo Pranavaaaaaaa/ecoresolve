@@ -340,3 +340,31 @@ Only P202010 has usable baselines (the 1999 and 2000 windows lack 8-year Landsat
   - §4.2: M0 193/99, M2 83/46, M3 150/71.
   - Appendix C: IEEE acknowledgements proposal.
 - **Phase 6.** Not started.
+
+**D-046 · 2026-12-19 · Phase 6 freeze before any Phase-6 result.**
+- **Committed at `b9c1b01`, before any comparison, monitoring summary or replanning result:** protocol, config, evidence
+  schema, input fingerprints (87 files), the state engine, the interval-regret and replanning libraries, and SYNTHETIC
+  tests.
+- **The only real-data operation before the freeze:** the Phase-5 ZIP integrity check.
+- **Map stages are explicit replay stages.** Release dates are not verified, so `availability_known = 0` and the maps
+  are placed after the monitoring window.
+- **Monitoring rules:** GLCLUC-2015 tall-tree cohort; published Jensen path; past-only 2012–2019 reference; at least 10
+  valid pixels.
+
+**D-047 · 2026-12-19 · Phase-5 regret interpretation corrected (dated errata; run unchanged).**
+- **Relabelled.** The Phase-5 WorldCover-2021 "bounds" are all-low / all-high scenarios.
+- **Added.** Exact conservative box bounds: post hoc, not confidence intervals.
+- **Re-checked.** Ordering claims, by pairwise comparison under a shared completion. All hold in the main universe. Taluk
+  k = 8: minimax vs mean-normalised is undetermined at 120 m.
+- **Identified.** The 2021 top five, for v200 only; the cause is unidentified and the status stays INCOMPLETE.
+- **Corrected.** Lineage (planning record v2), card links (Phase-6 ZIP) and the taluk "mechanical limit" statement.
+- **Cross-check.** The strategist's audit CSV agrees 48/48, compared only after the independent computation.
+
+**D-048 · 2026-12-19 · Phase 6 boundary.**
+- **State engine.** Works locally (historical replay; not an operational digital twin).
+- **Stage B.** Under the frozen six-loss rule, the conservative replanning choice after WorldCover 2021 is **no change**
+  (12.49 % vs 15.58 % for the latest-map list). This is a preference, not a probability or cost.
+- **Validation design v2.** Paper only: the permutation interval is withdrawn, and a restricted design and a
+  probability design are specified. Neither is authorised.
+- **Manuscript draft 2.2.** Appendix C only; scientific text unchanged.
+- **Phase 7.** Not started.

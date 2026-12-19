@@ -104,3 +104,16 @@ started.
 **Recommendation.** Treat the shortlist as a map-robust survey planning prototype for these development blocks only.
 Any field validation is a new PI decision. No Phase 6 started.
 
+
+## Gate after Phase 6 (2026-12-19)
+| Gate | Criterion | Evidence | Verdict |
+|---|---|---|---|
+| G6.1 Correction verified | Independent exact recomputation; audit cross-check after | 48/48 agree; enumeration unique; brute-force tests | **PASS** (Phase-5 2021 interpretation corrected) |
+| G6.2 Freeze before results | Protocol, config, schema, fingerprints committed first | `b9c1b01` | **PASS** |
+| G6.3 Engine behaviour | Idempotent, quarantine, order-invariant, earlier views protected, corrections non-destructive | `replay_results.json`; 42 tests | **PASS** |
+| G6.4 Reproducible decision | Stage A re-derives the frozen plan without 2021 data | 65/1463, unique | **PASS** |
+| G6.5 Replanning | 111 candidates, frozen rule, no tuning | No change preferred (12.49 % vs 15.58 %) | **DEMONSTRATED** (planning preference only) |
+| G6.6 Field validity | Observed management | None | **NOT ESTABLISHED** |
+
+**Recommendation.** The engine is a usable local data contract and replay tool for these development blocks. Any
+consumer (Phase 7), field validation or new data stream is a new strategist or PI decision.

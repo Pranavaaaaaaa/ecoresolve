@@ -1,0 +1,16 @@
+{
+ "zip": "reports\\phase6\\phase6_diagnostics.zip",
+ "bytes": 1199273,
+ "zip_sha256": "78942e4a079b44521e1696534adeaa26df25239b6d1d73945a23082069d4577e",
+ "files": 64,
+ "checksum_failures": [],
+ "relative_links_checked": 5,
+ "broken_links": [],
+ "card_links": [
+  "maps/B03_map.png",
+  "maps/X05_map.png",
+  "maps/X06_map.png",
+  "maps/X07_map.png",
+  "maps/X17_map.png"
+ ]
+}

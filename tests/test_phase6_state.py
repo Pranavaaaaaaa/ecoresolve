@@ -185,3 +185,41 @@ def test_replan_ranking_prefers_no_change_on_ties():
     lo = {s: [5, 4, 3, 2, 1] for s in RP.LATER}
     rows = RP.evaluate(RP.candidates(["A", "B"], universe), universe, design, lo, lo, 2)
     assert rows[0]["swaps"] == 0 and rows[0]["max_loss"] == 0
+
+
+# ------------------------------------------------------------------------------------------------ CLI + committed evidence
+from pathlib import Path  # noqa: E402
+
+from ecoresolve.state import cli as CLI  # noqa: E402
+from ecoresolve.state import views as VW  # noqa: E402
+
+EVD = Path(__file__).resolve().parents[1] / "data/processed/phase6/evidence"
+
+
+def test_cli_init_import_replay(tmp_path, capsys):
+    dbp = str(tmp_path / "c.db")
+    assert CLI.main(["init", "--db", dbp]) == 0
+    f = tmp_path / "r.jsonl"
+    f.write_text(ST.canonical(rec(block="B03", stage="A_design_maps")) + "\n", encoding="utf-8")
+    assert CLI.main(["import", "--db", dbp, str(f)]) == 0
+    assert CLI.main(["import", "--db", dbp, str(f)]) == 0
+    assert CLI.main(["replay", "--db", dbp, "--stages", "M2020-01,A_design_maps"]) == 0
+    out = capsys.readouterr().out
+    assert "'duplicate': 1" in out and "A_design_maps snap_" in out
+
+
+@pytest.mark.skipif(not (EVD / "map.jsonl").exists(), reason="Phase-6 evidence files not built")
+def test_committed_evidence_reproduces_stage_A_and_B(tmp_path):
+    con = CLI.open_db(tmp_path / "real.db")
+    import json
+    for name in ("retrospective.jsonl", "monitoring.jsonl", "map.jsonl", "decisions.jsonl", "corrections.jsonl", "late.jsonl"):
+        ST.ingest(con, [json.loads(l) for l in (EVD / name).read_text(encoding="utf-8").splitlines() if l.strip()])
+    pa = VW.planning_inputs(ST.derive(ST.visible(con, "A_design_maps")))
+    assert not pa["later_lo"] and len(pa["universe"]) == 27
+    from ecoresolve.planning import regret_bounds as RB
+    V = [[pa["design"][s][i] for s in RP.DESIGN] for i in range(27)]
+    e = RB.exact_minimax(pa["universe"], V, 5)
+    assert e["winner"] == pa["planned_k5"] == ["B03", "X05", "X06", "X07", "X17"] and str(e["max_regret"]) == "65/1463"
+    rows = CLI.simulate(con, "B_wc2021")
+    assert len(rows) == 111 and rows[0]["swaps"] == 0 and rows[0]["max_loss"] == "259/2074"
+    assert con.execute("SELECT COUNT(*) FROM evidence WHERE synthetic=1").fetchone()[0] == 0

@@ -1,0 +1,8 @@
+stage,retrospective_labels,monitoring_months,latest_month,latest_ndvi_median,latest_status,map_scenarios,planned_visit,field_verification
+S00_archive,12,0,,,,,,unknown
+M2020-01,12,1,2020-01,0.65625,reported,,,unknown
+M2020-06,12,6,2020-06,0.470703125,reported,,,unknown
+M2021-06,15,18,2021-06,0.707275390625,reported,,,unknown
+M2022-12,15,36,2022-12,0.69287109375,reported,,,unknown
+A_design_maps,15,36,2022-12,0.69287109375,reported,"glcluc_120m,glcluc_60m,wc2020_120m,wc2020_60m",1.0,unknown
+B_wc2021,15,36,2022-12,0.69287109375,reported,"glcluc_120m,glcluc_60m,wc2020_120m,wc2020_60m,wc2021_120m,wc2021_60m",1.0,unknown

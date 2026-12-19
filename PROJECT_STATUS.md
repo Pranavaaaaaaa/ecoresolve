@@ -1,4 +1,27 @@
-# Project status: 2026-12-19 (end of Phase 5)
+# Project status: 2026-12-19 (end of Phase 6)
+
+**Phase 6 is complete and stopped at the phase boundary.** No Phase-7 work was started. Next step: strategist review
+of `RESEARCH_HANDOVER.md` and `reports/phase6_verdict.md`.
+
+## Phase 6 in brief (landscape-state engine, temporal replay, bounded replanning; retrospective, exploratory)
+- **Regret correction (Part A).** Independently confirmed: 48/48 rows of the strategist audit reproduced. The Phase-5
+  WorldCover-2021 "bounds" were all-low / all-high scenarios; exact conservative box bounds were added (k = 5 minimax
+  9.68–11.85 % at 60 m, 9.71–12.49 % at 120 m). The ordering claims hold in the main universe. The 2021 top five is
+  identified for v200 only. Lineage was corrected (planning record v2) and the card links fixed. Dated errata:
+  `reports/phase6_errata.md`.
+- **State engine (Part B).** Local SQLite, append-only, 39 replay stages, CLI and JSON/GeoJSON export with schema. All
+  engine checks pass: idempotency, quarantine, arrival-order invariance, earlier-view protection, late arrival and
+  non-destructive correction. Monitoring: 822/1,116 block-months reportable from real cached Landsat.
+- **Replanning (Part C).** Stage A reproduces B03 X05 X06 X07 X17 (65/1463) with no 2021 data visible. Stage B: the best
+  of 111 candidates is **no change** (12.49 % largest loss); following the latest map (X05 → X13) costs 15.58 % against
+  the original maps. Sandbox: SYNTHETIC only.
+- **Paper-only designs.** Validation design v2 (Part D) and manuscript draft 2.2 with Appendix C (Part E).
+- **Locks.** All unchanged; no network; nothing after 2022-12.
+- **Tests.** 245 passed, 1 skipped.
+- **Commits.** Freeze `b9c1b01`; boundary commit recorded in `CHANGELOG.md`.
+
+---
+# Previous status: end of Phase 5 (kept for reference)
 
 **Phase 5 is complete and stopped at the phase boundary.** No Phase-6 work was started. The next step is the
 strategist's review of `RESEARCH_HANDOVER.md` and `reports/phase5_verdict.md`.

@@ -1,0 +1,71 @@
+{
+  "artefact": "phase6_replay_and_replanning",
+  "created_utc": "2026-12-19T14:15:46+00:00",
+  "sources": [
+    "C:\\Users\\prana\\ecoresolve\\data\\processed\\phase6\\evidence\\retrospective.jsonl",
+    "C:\\Users\\prana\\ecoresolve\\data\\processed\\phase6\\evidence\\monitoring.jsonl",
+    "C:\\Users\\prana\\ecoresolve\\data\\processed\\phase6\\evidence\\map.jsonl",
+    "C:\\Users\\prana\\ecoresolve\\data\\processed\\phase6\\evidence\\decisions.jsonl",
+    "C:\\Users\\prana\\ecoresolve\\data\\processed\\phase6\\evidence\\corrections.jsonl",
+    "C:\\Users\\prana\\ecoresolve\\data\\processed\\phase6\\evidence\\late.jsonl",
+    "C:\\Users\\prana\\ecoresolve\\configs\\phase6_config.json"
+  ],
+  "parameters": {
+    "recorded_time": "2026-12-19T00:00:00+00:00",
+    "shuffle_seed": 20261219,
+    "k": 5
+  },
+  "outputs": [
+    {
+      "path": "data/processed/phase6/replay_results.json",
+      "sha256": "5d32b5e327159e2fab674b994e44e7628845cf08de166854c08974a240fb9f20"
+    },
+    {
+      "path": "data/processed/phase6/partC_111_alternatives.csv",
+      "sha256": "b4e19c0489e1f1b2542c1fb52bd36cfdfc57e8d9243f4e9ce9db78c83baadbf5"
+    },
+    {
+      "path": "data/processed/phase6/replay_timeline_B03.csv",
+      "sha256": "140b3fd2e2d19d450e61fd00daf86369c0e4773a4ffc45fe80b31ce5f88d45ee"
+    },
+    {
+      "path": "data/processed/phase6/export/state_A_design_maps.json",
+      "sha256": "bc5a1d59fb686a1c9645c4fc59c698dfdb3bb979e906aebb17c8375ab814d689"
+    },
+    {
+      "path": "data/processed/phase6/export/state_B_wc2021.json",
+      "sha256": "ba1e975616773c8b7c0bcb4dc2b36081b05d56894521ea4011cfcb80c121eeb0"
+    },
+    {
+      "path": "data/processed/phase6/export/blocks_A_design_maps.geojson",
+      "sha256": "f44ecec1102471895265503038a7bfec52fa0701636716d36fd1f80a27ef1eaa"
+    },
+    {
+      "path": "data/processed/phase6/export/blocks_B_wc2021.geojson",
+      "sha256": "a66001a7e8c85bb8cf4d6cd88da0be6a6e77a2365fa53b7369563b09c8b4d1bd"
+    },
+    {
+      "path": "data/processed/phase6/export/evidence_record.schema.json",
+      "sha256": "a480f13e6773792447b851863a7d04a5258a81efe32cb5152a2fa07d6c5692c5"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows 11",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": "Retrospective replay; SYNTHETIC records only in sandbox.db (never exported)"
+}

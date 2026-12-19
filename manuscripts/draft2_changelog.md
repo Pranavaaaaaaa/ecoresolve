@@ -75,3 +75,15 @@
    - It marks frozen, exploratory and post-hoc status per section, and asserts no unverified human action.
 6. **Header.** In a clean journal copy, the draft history and the appendices for the PI move out of the scientific text.
 7. **Unchanged.** The signed A₂ correction (draft 2) and every number.
+
+# Draft 2.2 (2026-12-19, Phase 6; `manuscripts/landsat_recovery_limits_draft2_2.md`; draft 2.1 unchanged)
+
+| # | change | source |
+|---|---|---|
+| C1 | Header: draft 2.2 note; drafts 1, 2 and 2.1 preserved; the Phase 5–6 planning study is stated to be separate from this paper. | Phase-6 brief, Part E |
+| C2 | Appendix C, systems: the OpenAI assistant's role as stated in the Phase-6 brief (generated the Phase 4–6 briefs; reviewed analyses and recalculated selected diagnostics; identified errors incl. the signed A₂ definition; supplied the Anwer and De Vos notes; audited the Phase-5 tables; did not run the repository or perform human verification). | Phase-6 brief, Part E |
+| C3 | Appendix C, table: §2, §3.7, §4.2 and the taluk sensitivity marked "incorporated, supported" (re-derived from saved files). | repository records |
+| C4 | Appendix C: analyses outside the manuscript (Phase-5 prioritisation, Phase-6 regret correction, state engine) listed separately and not disclosed as paper content. | Phase-6 brief, Part E |
+| C5 | Proposed acknowledgement text no longer implies a separate human methodological reviewer; Phase 0–3 brief origin, human-written parts, model versions, authors' checks, author order, funding and submission left to the PI. | Phase-6 brief, Part E |
+
+No scientific text, number, figure or table changed.

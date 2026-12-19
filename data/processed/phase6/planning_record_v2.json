@@ -1,0 +1,197 @@
+{
+ "record": "planning_record_v2",
+ "supersedes": "planning_record_v1 (kept unchanged)",
+ "date": "2026-12-19",
+ "corrections": [
+  "per-block source lineage traced from acquisition_log.jsonl (v1 repeated a project-wide tile list per block)",
+  "GLCLUC opportunity comes from cached Phase-2 grids; the two GLCLUC reads (B00, X00) were registration checks",
+  "WorldCover 2021 'bounds' relabelled as all-low / all-high scenarios; exact box extremes added"
+ ],
+ "shortlist": [
+  "B03",
+  "X05",
+  "X06",
+  "X07",
+  "X17"
+ ],
+ "frozen_sha256": "86ad8e90e8a8a36be3e5de3ef8cfce86d4d275a2d6e378a436c5666d5c139fee",
+ "blocks": {
+  "B00": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N12E078",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N12E078",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "B01": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N12E078",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N12E078",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "B02": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N12E078",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N12E078",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "B03": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N12E078",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N12E078",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "B04": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N12E075",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N12E075",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "B05": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N12E075",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N12E075",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "B06": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N12E075",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N12E075",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "B07": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N12E075",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N12E075",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "B08": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N12E078",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N12E078",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "B09": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N12E078",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N12E078",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "B10": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N12E075",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N12E075",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "B11": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N12E075",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N12E075",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "X00": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N12E075",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N12E075",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "X01": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N12E075",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N12E075",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "X02": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N12E075",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N12E075",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "X03": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N12E075",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N12E075",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "X04": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N12E075",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N12E075",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "X05": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N12E075",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N12E075",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "X06": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N12E075",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N12E075",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "X07": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N12E075",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N12E075",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "X08": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N15E075",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N15E075",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "X09": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N15E075",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N15E075",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "X10": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N15E075",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N15E075",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "X11": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N15E075",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N15E075",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "X12": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N15E075",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N15E075",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "X13": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N15E075",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N15E075",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "X14": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N15E075",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N15E075",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "X15": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N15E075",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N15E075",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "X16": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N15E075",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N15E075",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "X17": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N12E075",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N12E075",
+   "glcluc_source": "cached grid, epoch 2020"
+  },
+  "X18": {
+   "wc2020_item": "ESA_WorldCover_10m_2020_v100_N12E078",
+   "wc2021_item": "ESA_WorldCover_10m_2021_v200_N12E078",
+   "glcluc_source": "cached grid, epoch 2020"
+  }
+ },
+ "wc2021_k5_minimax_regret": {
+  "60m": {
+   "scenario_all_low_pct": 11.1633,
+   "scenario_all_high_pct": 10.3622,
+   "box_min_pct": 9.6807,
+   "box_max_pct": 11.853
+  },
+  "120m": {
+   "scenario_all_low_pct": 11.7647,
+   "scenario_all_high_pct": 10.4176,
+   "box_min_pct": 9.7053,
+   "box_max_pct": 12.4879
+  }
+ },
+ "v1_keys": [
+  "blocks",
+  "estimand",
+  "frozen_shortlist_sha256",
+  "record",
+  "status",
+  "version"
+ ]
+}

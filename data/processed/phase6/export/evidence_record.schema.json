@@ -1,0 +1,161 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "ecoresolve/phase6/evidence-record/1.0.0",
+ "title": "ECORESOLVE evidence record (Phase 6)",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "stream",
+  "block_id",
+  "grid_ref",
+  "source",
+  "source_version",
+  "available_stage",
+  "availability_known",
+  "variable",
+  "unit",
+  "quality_flag",
+  "provenance"
+ ],
+ "properties": {
+  "stream": {
+   "enum": [
+    "map",
+    "monitoring",
+    "decision",
+    "field",
+    "retrospective_label"
+   ]
+  },
+  "block_id": {
+   "type": "string",
+   "description": "development block id (B00-B11, X00-X18) or 'SET' for set-level planning records"
+  },
+  "grid_ref": {
+   "type": "string",
+   "description": "EPSG:32643 origin x0,y1 of the 64x64x30 m block grid"
+  },
+  "source": {
+   "type": "string"
+  },
+  "source_version": {
+   "type": "string"
+  },
+  "ref_year": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "map reference year (NOT acquisition or release time)"
+  },
+  "obs_start": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "format": "date"
+  },
+  "obs_end": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "format": "date"
+  },
+  "available_stage": {
+   "type": "string",
+   "description": "replay stage at which the record is first visible"
+  },
+  "availability_known": {
+   "type": "integer",
+   "enum": [
+    0,
+    1
+   ],
+   "description": "1 if the historical availability time is known; 0 = replay convention"
+  },
+  "variable": {
+   "type": "string"
+  },
+  "scenario": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "value": {
+   "type": [
+    "number",
+    "null"
+   ]
+  },
+  "value_lo": {
+   "type": [
+    "number",
+    "null"
+   ]
+  },
+  "value_hi": {
+   "type": [
+    "number",
+    "null"
+   ]
+  },
+  "unit": {
+   "type": "string"
+  },
+  "support": {
+   "type": [
+    "number",
+    "null"
+   ]
+  },
+  "support_unit": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "missing_reason": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "required when value and value_lo are null: unknown is explicit, never zero"
+  },
+  "quality_flag": {
+   "type": "string"
+  },
+  "provenance": {
+   "type": "string",
+   "description": "JSON string: file, sha256, phase, method"
+  },
+  "supersedes": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "evidence_id of the record this one corrects"
+  },
+  "synthetic": {
+   "type": "integer",
+   "enum": [
+    0,
+    1
+   ],
+   "description": "1 only in sandbox stores"
+  },
+  "label": {
+   "type": [
+    "string",
+    "null"
+   ]
+  }
+ },
+ "x-conventions": {
+  "crs": "EPSG:32643 for grids; GeoJSON exports in EPSG:4326 (lon, lat)",
+  "time": "ISO 8601 dates; months as first day; stages are ordered replay steps, not release dates",
+  "missing": "null value + missing_reason; zero is a measured value",
+  "ids": "evidence_id = 'ev_' + first 24 hex of sha256(canonical JSON of content fields)"
+ }
+}
