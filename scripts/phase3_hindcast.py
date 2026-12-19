@@ -217,9 +217,14 @@ def stage_clusters() -> None:
     cl = cl[cl.role == "development"]
     rows = []
     for _, c in cl.iterrows():
+        chirps_files = [ROOT / "data" / "intermediate" / "global_design" / "phase2c" / f"chirps_native_{c.lon:+.1f}_{c.lat:+.1f}.npy",
+                        CACHE / f"chirps_native_{c.lon:+.1f}_{c.lat:+.1f}.npy"]
         if c.biome == "boreal":
             sub = rs.era5_cell(c.lon, c.lat)
             source = "era5"
+        elif not any(f.exists() for f in chirps_files):   # pre-declared CHIRPS-outage fallback (protocol section 8 item 6)
+            sub = rs.era5_cell(c.lon, c.lat)
+            source = "era5_fallback"
         else:
             st = np.load(ROOT / "data" / "intermediate" / "global_design" / "phase2c" / f"chirps_native_{c.lon:+.1f}_{c.lat:+.1f}.npy") \
                 if (ROOT / "data" / "intermediate" / "global_design" / "phase2c" / f"chirps_native_{c.lon:+.1f}_{c.lat:+.1f}.npy").exists() \
@@ -543,6 +548,14 @@ def stage_evaluate() -> None:
     ol = ol[(ol.design_stratum == "tall_tree") & ol.scored & (ol.period >= "2013-H1")].reset_index(drop=True)
     add("OLI-only target and feature windows (2013+)", run_forward(ol))
     add("well-observed subset (scoring)", pr[wo])
+    fb = set()
+    for b in prim.drop_duplicates("block_id").itertuples():
+        rf = CACHE / f"rain_{b.block_id}.csv"
+        if rf.exists() and "fallback" in str(pd.read_csv(rf, nrows=1).source.iloc[0]):
+            fb.add(b.cell_id)
+    res["rain_fallback_cells"] = sorted(fb)
+    if fb:
+        add("frozen rainfall source only (fallback cells removed, refit)", run_forward(prim[~prim.cell_id.isin(fb)]))
     pd.DataFrame(sens).to_csv(REP / "sensitivity_table.csv", index=False)
     # ---------------- decision (frozen rule)
     era_ok = all((v["M4_full"] - v[best]) < 0 for k, v in res["era"].items() if v["periods"] >= 3)

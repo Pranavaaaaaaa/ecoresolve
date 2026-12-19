@@ -238,3 +238,18 @@ been computed. **None of these changes a frozen rule.**
 5. **Extraction logistics.** Non-check extraction ran in parallel with the check cells. Extraction logging moved from CSV
    to JSON lines (`extraction_log.jsonl`); the legacy CSV is kept. CHIRPS reads go through a per-month cache with more
    retries. None of this changes any value.
+6. **Pre-declared rainfall fallback** (recorded 13:15 IST, 2026-12-19, before any label).
+   - **Status.** The CHIRPS data server (data.chc.ucsb.edu) has refused connections since about 11:58 IST. CHIRPS
+     native series exist for 42 of 94 blocks. Seven non-boreal development cells are missing:
+     - savanna (−56.5, −22.5);
+     - temperate (−71.5, −44.5);
+     - rainforest (+103.5, +20.5), (+81.5, +19.5), (−49.5, −26.5), (+102.5, +25.5) and (+110.5, +30.5).
+   - **Rule.** If CHIRPS is still unreachable when the Landsat extraction completes, these cells use the frozen boreal
+     source instead:
+     - ERA5 via Open-Meteo, at the block centre for block series and over the cell lattice for clusters;
+     - the same 1981–2010 SPI reference;
+     - the same 2011+ issues.
+   - **Flag.** Each block carries `rain_source`.
+   - **Sensitivity.** A frozen sensitivity restricted to cells on their frozen rainfall source (CHIRPS or boreal ERA5)
+     is added to the sensitivity table. It changes no other rule.
+   - **If CHIRPS returns first,** the frozen source is used and this item is void.

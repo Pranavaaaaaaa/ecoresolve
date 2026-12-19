@@ -358,17 +358,25 @@ def era5_series(lon, lat):
     return s.resample("MS").sum(min_count=25).reindex(MONTHS), (d.get("latitude"), d.get("longitude"))
 
 
-def stage_rain() -> None:
+def chirps_cached(lon, lat) -> bool:
+    return (GD_INT / f"chirps_native_{lon:+.1f}_{lat:+.1f}.npy").exists() or (CACHE / f"chirps_native_{lon:+.1f}_{lat:+.1f}.npy").exists()
+
+
+def stage_rain(fallback: str | None = None) -> None:
+    """fallback='era5': pre-declared rule (protocol section 8 item 6) for non-boreal cells whose CHIRPS stack is
+    unavailable because the CHIRPS server is unreachable."""
     sel = pd.read_csv(P3 / "blocks_phase3.csv")
     cl = pd.read_csv(P3 / "cells_phase3.csv").set_index("cell_id")
     for cid, g in sel.groupby("cell_id"):
         c = cl.loc[cid]
         if all((CACHE / f"rain_{b}.csv").exists() for b in g.block_id):
             continue
-        if c.biome == "boreal":
+        use_era5 = c.biome == "boreal" or (fallback == "era5" and not chirps_cached(c.lon, c.lat))
+        if use_era5:
+            src = "ERA5 Open-Meteo era5" if c.biome == "boreal" else "ERA5 Open-Meteo era5 (pre-declared CHIRPS-outage fallback)"
             for _, b in g.iterrows():
                 s, grid_pt = era5_series(b.lon, b.lat)
-                pd.DataFrame({"month": MONTHS.strftime("%Y-%m-%d"), "precip_mm": s.values, "source": "ERA5 Open-Meteo era5",
+                pd.DataFrame({"month": MONTHS.strftime("%Y-%m-%d"), "precip_mm": s.values, "source": src,
                               "grid_lat": grid_pt[0], "grid_lon": grid_pt[1]}).to_csv(CACHE / f"rain_{b.block_id}.csv", index=False)
         else:
             st = chirps_stack(c.lon, c.lat)
@@ -389,6 +397,12 @@ def stage_rain() -> None:
 FIRE_MONTHS = pd.date_range("2010-01-01", "2022-12-01", freq="MS")
 
 
+def _item_month(it) -> pd.Timestamp:
+    """MCD64A1 items carry start_datetime/end_datetime and datetime=None."""
+    d = it.datetime or pd.Timestamp(it.properties["start_datetime"])
+    return pd.Timestamp(pd.Timestamp(d).date()).to_period("M").to_timestamp()
+
+
 def stage_fire(workers: int) -> None:
     import planetary_computer as pc
     sel = pd.read_csv(P3 / "blocks_phase3.csv")
@@ -406,7 +420,7 @@ def stage_fire(workers: int) -> None:
             lo, la = to_ll.transform(*np.meshgrid(px, py))
             pts[b.block_id] = sinu.transform(lo.ravel(), la.ravel())
         lon, lat = float(g.lon.mean()), float(g.lat.mean())
-        items = []
+        items = None
         for attempt in range(5):
             try:
                 items = list(client.search(collections=["modis-64A1-061"], bbox=[lon - .6, lat - .6, lon + .6, lat + .6],
@@ -414,17 +428,26 @@ def stage_fire(workers: int) -> None:
                 break
             except Exception:  # noqa: BLE001
                 time.sleep(20)
+        if items is None:   # never cache an all-unknown series because the catalogue was unreachable
+            log({"stage": "fire", "cell_id": cid, "status": "failed", "error": "STAC search failed"})
+            print("fire", cid, "search failed", flush=True)
+            continue
         by_month = {}
         for it in items:
-            by_month.setdefault(pd.Timestamp(it.datetime.date()).to_period("M").to_timestamp(), []).append(it)
+            by_month.setdefault(_item_month(it), []).append(it)
         out = {bid: np.full((len(FIRE_MONTHS), len(p[0])), np.nan, np.float32) for bid, p in pts.items()}
+
+        allx = np.concatenate([np.asarray(x) for x, _ in pts.values()])
+        ally = np.concatenate([np.asarray(y) for _, y in pts.values()])
+        bnds = (allx.min() - 1000, ally.min() - 1000, allx.max() + 1000, ally.max() + 1000)   # window only, not the tile
 
         def read(it):
             for attempt in range(3):
                 try:
                     with rasterio.Env(**GENV), rasterio.open(it.assets["Burn_Date"].href) as s:
-                        a = s.read(1)
-                        return it, a, s.transform, s.shape
+                        w = from_bounds(*bnds, s.transform).round_offsets().round_lengths()
+                        a = s.read(1, window=w, boundless=True, fill_value=-1)
+                        return it, a, s.window_transform(w), a.shape
                 except Exception:  # noqa: BLE001
                     time.sleep(5)
             return it, None, None, None
@@ -434,7 +457,7 @@ def stage_fire(workers: int) -> None:
         for it, a, tr, shp in res:
             if a is None:
                 continue
-            m = pd.Timestamp(it.datetime.date()).to_period("M").to_timestamp()
+            m = _item_month(it)
             if m not in FIRE_MONTHS:
                 continue
             k = FIRE_MONTHS.get_loc(m)
@@ -457,12 +480,13 @@ def stage_fire(workers: int) -> None:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--stage", required=True)
+    ap.add_argument("--rain-fallback", default=None, choices=[None, "era5"])
     ap.add_argument("--cells", default="all")
     ap.add_argument("--workers", type=int, default=20)
     a = ap.parse_args()
     P3.mkdir(parents=True, exist_ok=True)
     CACHE.mkdir(parents=True, exist_ok=True)
-    {"select": stage_select, "landsat": lambda: stage_landsat(a.cells, a.workers), "rain": stage_rain,
+    {"select": stage_select, "landsat": lambda: stage_landsat(a.cells, a.workers), "rain": lambda: stage_rain(a.rain_fallback),
      "fire": lambda: stage_fire(a.workers)}[a.stage]()
     return 0
 

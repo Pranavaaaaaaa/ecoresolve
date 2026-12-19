@@ -6,3 +6,59 @@
 {"utc": "2026-12-19T06:25:35+00:00", "stage": "landsat", "block_id": "I063", "status": "ok", "scenes": 555, "scenes_with_clear": 439, "read_errors": 0, "seconds": 193}
 {"utc": "2026-12-19T06:33:51+00:00", "stage": "landsat", "block_id": "I083", "status": "ok", "scenes": 1579, "scenes_with_clear": 1252, "read_errors": 2, "seconds": 506}
 {"utc": "2026-12-19T06:33:59+00:00", "stage": "landsat", "block_id": "I022", "status": "ok", "scenes": 1487, "scenes_with_clear": 1303, "read_errors": 1, "seconds": 503}
+{"utc": "2026-12-19T06:37:27+00:00", "stage": "landsat", "block_id": "I038", "status": "ok", "scenes": 634, "scenes_with_clear": 535, "read_errors": 1, "seconds": 216}
+{"utc": "2026-12-19T06:39:25+00:00", "stage": "landsat", "block_id": "I042", "status": "ok", "scenes": 1480, "scenes_with_clear": 667, "read_errors": 0, "seconds": 327}
+{"utc": "2026-12-19T06:40:52+00:00", "stage": "fire", "cell_id": "boreal|Palearctic|+126.5|+65.5", "status": "ok", "blocks": 4, "items": 468, "known_share": 0.99}
+{"utc": "2026-12-19T06:40:59+00:00", "stage": "landsat", "block_id": "I062", "status": "ok", "scenes": 557, "scenes_with_clear": 440, "read_errors": 0, "seconds": 212}
+{"utc": "2026-12-19T06:41:23+00:00", "stage": "fire", "cell_id": "boreal|Palearctic|+158.5|+68.5", "status": "ok", "blocks": 4, "items": 312, "known_share": 0.0}
+{"utc": "2026-12-19T06:42:45+00:00", "stage": "fire", "cell_id": "mediterranean|Afrotropic|+20.5|-32.5", "status": "ok", "blocks": 2, "items": 156, "known_share": 1.0}
+{"utc": "2026-12-19T06:42:59+00:00", "stage": "fire", "cell_id": "mediterranean|Afrotropic|+22.5|-33.5", "status": "ok", "blocks": 4, "items": 156, "known_share": 1.0}
+{"utc": "2026-12-19T06:43:10+00:00", "stage": "landsat", "block_id": "I082", "status": "ok", "scenes": 819, "scenes_with_clear": 640, "read_errors": 0, "seconds": 225}
+{"utc": "2026-12-19T06:43:19+00:00", "stage": "fire", "cell_id": "mediterranean|Nearctic|-120.5|+36.5", "status": "ok", "blocks": 4, "items": 156, "known_share": 1.0}
+{"utc": "2026-12-19T06:43:53+00:00", "stage": "fire", "cell_id": "mediterranean|Nearctic|-122.5|+39.5", "status": "ok", "blocks": 4, "items": 312, "known_share": 1.0}
+{"utc": "2026-12-19T06:44:23+00:00", "stage": "fire", "cell_id": "mediterranean|Neotropic|-70.5|-28.5", "status": "ok", "blocks": 2, "items": 156, "known_share": 1.0}
+{"utc": "2026-12-19T06:45:11+00:00", "stage": "fire", "cell_id": "mediterranean|Neotropic|-71.5|-31.5", "status": "ok", "blocks": 6, "items": 312, "known_share": 1.0}
+{"utc": "2026-12-19T06:45:15+00:00", "stage": "landsat", "block_id": "I076", "status": "ok", "scenes": 528, "scenes_with_clear": 353, "read_errors": 0, "seconds": 177}
+{"utc": "2026-12-19T06:45:35+00:00", "stage": "fire", "cell_id": "mediterranean|Palearctic|-5.5|+32.5", "status": "ok", "blocks": 4, "items": 156, "known_share": 1.0}
+{"utc": "2026-12-19T06:46:09+00:00", "stage": "fire", "cell_id": "savanna|Afrotropic|+36.5|-1.5", "status": "ok", "blocks": 4, "items": 156, "known_share": 0.997}
+{"utc": "2026-12-19T06:46:43+00:00", "stage": "fire", "cell_id": "savanna|Neotropic|-44.5|-7.5", "status": "ok", "blocks": 4, "items": 156, "known_share": 0.999}
+{"utc": "2026-12-19T06:47:34+00:00", "stage": "fire", "cell_id": "savanna|Neotropic|-56.5|-22.5", "status": "ok", "blocks": 4, "items": 156, "known_share": 1.0}
+{"utc": "2026-12-19T06:48:07+00:00", "stage": "landsat", "block_id": "I021", "status": "ok", "scenes": 1417, "scenes_with_clear": 1211, "read_errors": 1, "seconds": 297}
+{"utc": "2026-12-19T06:48:08+00:00", "stage": "fire", "cell_id": "temperate_forest|Australasia|+148.5|-36.5", "status": "ok", "blocks": 4, "items": 156, "known_share": 0.937}
+{"utc": "2026-12-19T06:48:37+00:00", "stage": "landsat", "block_id": "I075", "status": "ok", "scenes": 503, "scenes_with_clear": 357, "read_errors": 1, "seconds": 202}
+{"utc": "2026-12-19T06:49:02+00:00", "stage": "fire", "cell_id": "temperate_forest|Neotropic|-71.5|-44.5", "status": "ok", "blocks": 4, "items": 312, "known_share": 0.999}
+{"utc": "2026-12-19T06:50:25+00:00", "stage": "fire", "cell_id": "temperate_forest|Palearctic|+16.5|+53.5", "status": "ok", "blocks": 4, "items": 312, "known_share": 0.982}
+{"utc": "2026-12-19T06:51:04+00:00", "stage": "fire", "cell_id": "temperate_forest|Palearctic|+17.5|+54.5", "status": "ok", "blocks": 4, "items": 312, "known_share": 0.979}
+{"utc": "2026-12-19T06:51:09+00:00", "stage": "landsat", "block_id": "I037", "status": "ok", "scenes": 633, "scenes_with_clear": 510, "read_errors": 1, "seconds": 181}
+{"utc": "2026-12-19T06:51:26+00:00", "stage": "fire", "cell_id": "tropical_dry_forest|Afrotropic|+47.5|-15.5", "status": "ok", "blocks": 4, "items": 156, "known_share": 1.0}
+{"utc": "2026-12-19T06:52:24+00:00", "stage": "fire", "cell_id": "tropical_dry_forest|Indomalayan|+103.5|+14.5", "status": "ok", "blocks": 4, "items": 312, "known_share": 0.997}
+{"utc": "2026-12-19T06:52:53+00:00", "stage": "fire", "cell_id": "tropical_dry_forest|Indomalayan|+108.5|+13.5", "status": "ok", "blocks": 4, "items": 156, "known_share": 0.973}
+{"utc": "2026-12-19T06:53:33+00:00", "stage": "fire", "cell_id": "tropical_rainforest|Indomalayan|+103.5|+20.5", "status": "ok", "blocks": 4, "items": 156, "known_share": 0.948}
+{"utc": "2026-12-19T06:54:30+00:00", "stage": "fire", "cell_id": "tropical_rainforest|Indomalayan|+81.5|+19.5", "status": "ok", "blocks": 4, "items": 312, "known_share": 0.95}
+{"utc": "2026-12-19T06:55:06+00:00", "stage": "fire", "cell_id": "tropical_rainforest|Neotropic|-49.5|-26.5", "status": "ok", "blocks": 4, "items": 156, "known_share": 0.997}
+{"utc": "2026-12-19T06:55:13+00:00", "stage": "landsat", "block_id": "I074", "status": "ok", "scenes": 1259, "scenes_with_clear": 952, "read_errors": 1, "seconds": 396}
+{"utc": "2026-12-19T06:55:23+00:00", "stage": "fire", "cell_id": "tropical_rainforest|Palearctic|+102.5|+25.5", "status": "ok", "blocks": 4, "items": 156, "known_share": 0.998}
+{"utc": "2026-12-19T06:55:58+00:00", "stage": "landsat", "block_id": "I041", "status": "ok", "scenes": 1338, "scenes_with_clear": 926, "read_errors": 0, "seconds": 289}
+{"utc": "2026-12-19T06:55:58+00:00", "stage": "fire", "cell_id": "tropical_rainforest|Palearctic|+110.5|+30.5", "status": "ok", "blocks": 4, "items": 312, "known_share": 0.983}
+{"utc": "2026-12-19T06:57:30+00:00", "stage": "landsat", "block_id": "I073", "status": "ok", "scenes": 503, "scenes_with_clear": 325, "read_errors": 1, "seconds": 137}
+{"utc": "2026-12-19T06:58:26+00:00", "stage": "landsat", "block_id": "I061", "status": "ok", "scenes": 556, "scenes_with_clear": 441, "read_errors": 0, "seconds": 148}
+{"utc": "2026-12-19T06:59:46+00:00", "stage": "landsat", "block_id": "I072", "status": "ok", "scenes": 503, "scenes_with_clear": 354, "read_errors": 0, "seconds": 135}
+{"utc": "2026-12-19T07:05:38+00:00", "stage": "landsat", "block_id": "I081", "status": "ok", "scenes": 1584, "scenes_with_clear": 1300, "read_errors": 2, "seconds": 432}
+{"utc": "2026-12-19T07:07:51+00:00", "stage": "landsat", "block_id": "I071", "status": "ok", "scenes": 1181, "scenes_with_clear": 1042, "read_errors": 1, "seconds": 486}
+{"utc": "2026-12-19T07:08:36+00:00", "stage": "landsat", "block_id": "I020", "status": "ok", "scenes": 757, "scenes_with_clear": 555, "read_errors": 1, "seconds": 178}
+{"utc": "2026-12-19T07:11:07+00:00", "stage": "landsat", "block_id": "I070", "status": "ok", "scenes": 593, "scenes_with_clear": 526, "read_errors": 0, "seconds": 196}
+{"utc": "2026-12-19T07:11:12+00:00", "stage": "landsat", "block_id": "I036", "status": "ok", "scenes": 634, "scenes_with_clear": 527, "read_errors": 1, "seconds": 155}
+{"utc": "2026-12-19T07:17:38+00:00", "stage": "landsat", "block_id": "I040", "status": "ok", "scenes": 1856, "scenes_with_clear": 1358, "read_errors": 3, "seconds": 387}
+{"utc": "2026-12-19T07:19:41+00:00", "stage": "landsat", "block_id": "I069", "status": "ok", "scenes": 1636, "scenes_with_clear": 1409, "read_errors": 2, "seconds": 513}
+{"utc": "2026-12-19T07:20:03+00:00", "stage": "landsat", "block_id": "I060", "status": "ok", "scenes": 557, "scenes_with_clear": 441, "read_errors": 0, "seconds": 144}
+{"utc": "2026-12-19T07:23:46+00:00", "stage": "landsat", "block_id": "I080", "status": "ok", "scenes": 573, "scenes_with_clear": 446, "read_errors": 1, "seconds": 223}
+{"utc": "2026-12-19T07:27:38+00:00", "stage": "landsat", "block_id": "I068", "status": "ok", "scenes": 1179, "scenes_with_clear": 1024, "read_errors": 0, "seconds": 477}
+{"utc": "2026-12-19T07:31:11+00:00", "stage": "landsat", "block_id": "I067", "status": "ok", "scenes": 523, "scenes_with_clear": 396, "read_errors": 0, "seconds": 213}
+{"utc": "2026-12-19T07:33:41+00:00", "stage": "landsat", "block_id": "I091", "status": "ok", "scenes": 2252, "scenes_with_clear": 2016, "read_errors": 1, "seconds": 594}
+{"utc": "2026-12-19T07:33:52+00:00", "stage": "landsat", "block_id": "I066", "status": "ok", "scenes": 524, "scenes_with_clear": 373, "read_errors": 0, "seconds": 161}
+{"utc": "2026-12-19T07:36:43+00:00", "stage": "landsat", "block_id": "I090", "status": "ok", "scenes": 716, "scenes_with_clear": 517, "read_errors": 1, "seconds": 182}
+{"utc": "2026-12-19T07:36:54+00:00", "stage": "landsat", "block_id": "I065", "status": "ok", "scenes": 517, "scenes_with_clear": 375, "read_errors": 0, "seconds": 182}
+{"utc": "2026-12-19T07:39:23+00:00", "stage": "landsat", "block_id": "I064", "status": "ok", "scenes": 517, "scenes_with_clear": 351, "read_errors": 0, "seconds": 149}
+{"utc": "2026-12-19T07:40:08+00:00", "stage": "landsat", "block_id": "I001", "status": "ok", "scenes": 1100, "scenes_with_clear": 536, "read_errors": 0, "seconds": 205}
+{"utc": "2026-12-19T07:42:39+00:00", "stage": "landsat", "block_id": "I002", "status": "ok", "scenes": 792, "scenes_with_clear": 413, "read_errors": 0, "seconds": 151}
+{"utc": "2026-12-19T07:42:55+00:00", "stage": "landsat", "block_id": "I059", "status": "ok", "scenes": 583, "scenes_with_clear": 518, "read_errors": 0, "seconds": 212}
