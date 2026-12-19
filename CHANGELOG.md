@@ -161,4 +161,4 @@ seeded random sets and the taluk rerun. Frozen lists were hashed and committed b
 - Verdict, results, lock audit, diagnostics ZIP and handover (Phase-4 handover preserved as
   `RESEARCH_HANDOVER_phase4.md`).
 - 203 tests pass, 1 skipped (D-045).
-
+- Boundary commit: `3dc2c3d` (local only; not pushed).

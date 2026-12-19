@@ -135,8 +135,7 @@
 - **Commits (local only, not pushed):**
   - `0ab5db3`: freeze;
   - `d7e6aad`: design stage and frozen lists;
-  - the boundary commit (stress, monitoring, field material, amendments, draft 2.1, ZIP, records) is recorded in
-    CHANGELOG.md.
+  - `3dc2c3d`: boundary (stress, monitoring, field material, amendments, draft 2.1, ZIP, records).
 - **Run order:**
   1. `scripts/phase5_acquire.py`
   2. `scripts/phase5_preflight.py`
