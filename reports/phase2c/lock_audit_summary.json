@@ -1,0 +1,39 @@
+{
+ "locked_districts_found": [
+  "Bagalkot",
+  "Bijapur",
+  "Chamarajanagar",
+  "Chikmagalur",
+  "Davanagere",
+  "Gadag",
+  "Kodagu",
+  "Mysore",
+  "Raichur",
+  "Shimoga",
+  "Uttara Kannada"
+ ],
+ "locked_districts_missing_in_boundaries": [],
+ "blocks": 31,
+ "blocks_inside_locked_footprint": 0,
+ "blocks_within_buffer": [
+  "X11"
+ ],
+ "min_distance_km": 4.93,
+ "cached_scenes_from_lock": 373,
+ "blocks_with_cached_lock_scenes": [
+  "B00",
+  "B01",
+  "B02",
+  "B03",
+  "B04",
+  "B05",
+  "B06",
+  "B07",
+  "B08",
+  "B09",
+  "B10",
+  "B11"
+ ],
+ "expansion_blocks_last_scene_max": "2023-05-30",
+ "exposures_with_inspected_values": 2
+}

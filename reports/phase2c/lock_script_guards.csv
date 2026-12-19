@@ -1,0 +1,10 @@
+script,constant
+scripts/analyze_pilot_h1a.py,"MONTHS = pd.date_range(""1994-01-01"", ""2023-10-01"", freq=""MS"")"
+scripts/build_expansion_benchmark.py,"DATES = ""1994-01-01/2023-05-31"""
+scripts/build_pilot_benchmark.py,"DATES = ""1994-01-01/2023-10-31"""
+scripts/global_design_screen.py,"datetime=""2000-01-01/2023-05-31"""
+scripts/harmonization_diagnostics.py,"datetime=""2000-01-01/2025-12-31"""
+scripts/ndmi_harmonization_validation.py,"datetime=""2013-04-01/2022-12-31"""
+scripts/phase2c_lock_audit.py,"datetime=""[^"""
+scripts/regional_feasibility.py,"datetime=""2000-01-01/2023-05-31"""
+scripts/revised_h1a_analysis.py,"MONTHS = pd.date_range(""1994-01-01"", ""2023-05-01"", freq=""MS"")"

@@ -150,3 +150,13 @@ Only P202010 has usable baselines (the 1999 and 2000 windows lack 8-year Landsat
 - Savanna, Mediterranean and boreal held-out realms have no passing candidate yet.
 - Options A and B are put to the strategist (`research/global_benchmark_design.md` §4.5) rather than
   re-chosen by the RA.
+
+**D-027 · 2026-12-19 · Phase-2C protocol and split manifest frozen before any Phase-2C modelling.**
+- Files: `research/phase2c_protocol.md`, `configs/phase2c_split_manifest.json`.
+- Moisture-later hypothesis closed as unsupported (development sample); paired lag is not forecast.
+- Mysore and Chamarajanagar are now LOCKED.
+- Global vegetation-outcome seal from 2023-06-01.
+- Hindcast trigger: IMD 1951–2000 regional SPI-6 episodes; issue = end + 4 months; 11 eligible events in 5
+  clusters; 4 forward-chain test clusters.
+- One trajectory-model family, one fitting pass, with acceptance and failure rules fixed in protocol §3.3.
+- Global: Option A, as chosen by the strategist.

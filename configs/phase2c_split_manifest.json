@@ -1,0 +1,311 @@
+{
+ "_doc": "Phase-2C split manifest, frozen 2026-12-19 BEFORE any Phase-2C modelling (DECISIONS D-027). Machine-readable; read by scripts/phase2c_*.py. Changing it after modelling requires a new DECISIONS entry.",
+ "frozen_utc": "2026-12-19",
+ "temporal_lock": {
+  "vegetation_outcomes_sealed_from": "2023-06-01",
+  "scope": "global (every region, every product)",
+  "last_usable_month": "2023-05"
+ },
+ "spatial_buffer_km": 10,
+ "locked_regions": {
+  "holdout_northern_dry": {
+   "districts": [
+    "Bijapur",
+    "Bagalkot",
+    "Gadag"
+   ],
+   "role": "LOCKED final test"
+  },
+  "holdout_ne_dry_raichur": {
+   "districts": [
+    "Raichur"
+   ],
+   "role": "LOCKED final test"
+  },
+  "holdout_central_dry_davanagere": {
+   "districts": [
+    "Davanagere"
+   ],
+   "role": "LOCKED final test"
+  },
+  "external_western_ghats": {
+   "districts": [
+    "Kodagu",
+    "Chikmagalur",
+    "Shimoga",
+    "Uttara Kannada"
+   ],
+   "role": "LOCKED external transfer"
+  },
+  "locked_southern_dry": {
+   "districts": [
+    "Mysore",
+    "Chamarajanagar"
+   ],
+   "role": "LOCKED (newly locked in Phase 2C; previously rainfall/metadata screening only)"
+  }
+ },
+ "development_regions": {
+  "dev_eastern_dry": {
+   "districts": [
+    "Kolar",
+    "Chikkaballapura"
+   ],
+   "blocks": [
+    "B00",
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "B06",
+    "B07",
+    "B08",
+    "B09",
+    "B10",
+    "B11",
+    "X17",
+    "X18"
+   ]
+  },
+  "dev_central_dry": {
+   "districts": [
+    "Tumkur",
+    "Chitradurga"
+   ],
+   "blocks": [
+    "X00",
+    "X01",
+    "X02",
+    "X03",
+    "X04",
+    "X05",
+    "X06",
+    "X07"
+   ]
+  },
+  "dev_ne_dry": {
+   "districts": [
+    "Bellary",
+    "Koppal",
+    "Gulbarga",
+    "Yadgir"
+   ],
+   "blocks": [
+    "X08",
+    "X09",
+    "X10",
+    "X11",
+    "X12",
+    "X13",
+    "X14",
+    "X15",
+    "X16"
+   ]
+  }
+ },
+ "exposure_rule": "Every block listed above stays development forever (all were exposed in Phase 2/2B), whatever zone the taluk crosswalk assigns.",
+ "hindcast": {
+  "trigger_product": "imd_ref1951_2000 regional SPI-6 episodes (>=50% cells < -1, merge gap 2, >=2 months)",
+  "issue_rule": "issue month = episode end + 4 (2-month merge gap to confirm cessation + 1 month data latency + start of next month); state uses observations in months <= issue-1",
+  "horizon_months": 6,
+  "target_months": "issue .. issue+5 (recovery-run start month)",
+  "max_gap_months": 3,
+  "persistence": 2,
+  "confirmation_last_month": "issue+9 (latest second observation of a run starting at issue+5 with a 3-month gap)",
+  "episodes": [
+   {
+    "region": "dev_ne_dry",
+    "episode_id": "E200106",
+    "cluster_id": "C200104",
+    "onset": "2001-06",
+    "end": "2001-08",
+    "issue": "2001-12",
+    "horizon_last_month": "2002-05",
+    "confirmation_last_month": "2002-09",
+    "next_onset": "2002-09",
+    "status": "eligible"
+   },
+   {
+    "region": "dev_ne_dry",
+    "episode_id": "E200209",
+    "cluster_id": "C200104",
+    "onset": "2002-09",
+    "end": "2002-12",
+    "issue": "2003-04",
+    "horizon_last_month": "2003-09",
+    "confirmation_last_month": "2004-01",
+    "next_onset": "2003-05",
+    "status": "excluded: next IMD onset 2003-05 within horizon"
+   },
+   {
+    "region": "dev_eastern_dry",
+    "episode_id": "E200210",
+    "cluster_id": "C200104",
+    "onset": "2002-10",
+    "end": "2003-09",
+    "issue": "2004-01",
+    "horizon_last_month": "2004-06",
+    "confirmation_last_month": "2004-10",
+    "next_onset": "2017-01",
+    "status": "eligible"
+   },
+   {
+    "region": "dev_central_dry",
+    "episode_id": "E200305",
+    "cluster_id": "C200104",
+    "onset": "2003-05",
+    "end": "2003-09",
+    "issue": "2004-01",
+    "horizon_last_month": "2004-06",
+    "confirmation_last_month": "2004-10",
+    "next_onset": "2006-10",
+    "status": "eligible"
+   },
+   {
+    "region": "dev_ne_dry",
+    "episode_id": "E200305",
+    "cluster_id": "C200104",
+    "onset": "2003-05",
+    "end": "2004-02",
+    "issue": "2004-06",
+    "horizon_last_month": "2004-11",
+    "confirmation_last_month": "2005-03",
+    "next_onset": "2004-11",
+    "status": "excluded: next IMD onset 2004-11 within horizon"
+   },
+   {
+    "region": "dev_ne_dry",
+    "episode_id": "E200411",
+    "cluster_id": "C200411",
+    "onset": "2004-11",
+    "end": "2005-01",
+    "issue": "2005-05",
+    "horizon_last_month": "2005-10",
+    "confirmation_last_month": "2006-02",
+    "next_onset": "2006-08",
+    "status": "eligible"
+   },
+   {
+    "region": "dev_ne_dry",
+    "episode_id": "E200608",
+    "cluster_id": "C200608",
+    "onset": "2006-08",
+    "end": "2007-01",
+    "issue": "2007-05",
+    "horizon_last_month": "2007-10",
+    "confirmation_last_month": "2008-02",
+    "next_onset": "2016-12",
+    "status": "eligible"
+   },
+   {
+    "region": "dev_central_dry",
+    "episode_id": "E200610",
+    "cluster_id": "C200608",
+    "onset": "2006-10",
+    "end": "2007-01",
+    "issue": "2007-05",
+    "horizon_last_month": "2007-10",
+    "confirmation_last_month": "2008-02",
+    "next_onset": "2016-11",
+    "status": "eligible"
+   },
+   {
+    "region": "dev_central_dry",
+    "episode_id": "E201611",
+    "cluster_id": "C201610",
+    "onset": "2016-11",
+    "end": "2017-03",
+    "issue": "2017-07",
+    "horizon_last_month": "2017-12",
+    "confirmation_last_month": "2018-04",
+    "next_onset": null,
+    "status": "eligible"
+   },
+   {
+    "region": "dev_ne_dry",
+    "episode_id": "E201612",
+    "cluster_id": "C201610",
+    "onset": "2016-12",
+    "end": "2017-03",
+    "issue": "2017-07",
+    "horizon_last_month": "2017-12",
+    "confirmation_last_month": "2018-04",
+    "next_onset": "2018-10",
+    "status": "eligible"
+   },
+   {
+    "region": "dev_eastern_dry",
+    "episode_id": "E201701",
+    "cluster_id": "C201610",
+    "onset": "2017-01",
+    "end": "2017-02",
+    "issue": "2017-06",
+    "horizon_last_month": "2017-11",
+    "confirmation_last_month": "2018-03",
+    "next_onset": "2018-11",
+    "status": "eligible"
+   },
+   {
+    "region": "dev_ne_dry",
+    "episode_id": "E201810",
+    "cluster_id": "C201807",
+    "onset": "2018-10",
+    "end": "2019-03",
+    "issue": "2019-07",
+    "horizon_last_month": "2019-12",
+    "confirmation_last_month": "2020-04",
+    "next_onset": null,
+    "status": "eligible"
+   },
+   {
+    "region": "dev_eastern_dry",
+    "episode_id": "E201811",
+    "cluster_id": "C201807",
+    "onset": "2018-11",
+    "end": "2019-03",
+    "issue": "2019-07",
+    "horizon_last_month": "2019-12",
+    "confirmation_last_month": "2020-04",
+    "next_onset": null,
+    "status": "eligible"
+   }
+  ],
+  "forward_chain_test_clusters_in_order": [
+   "C200411",
+   "C200608",
+   "C201610",
+   "C201807"
+  ],
+  "all_clusters_in_order": [
+   "C200104",
+   "C200411",
+   "C200608",
+   "C201610",
+   "C201807"
+  ],
+  "fold_rule": "for test cluster c: training = block-events of clusters whose confirmation_last_month < earliest issue in c (labels fully available); synchronised events of one cluster are always together",
+  "loco": "separate transfer diagnostic: train on all other clusters regardless of time"
+ },
+ "trajectory_experiment": {
+  "simulator_seed_base": 20261219,
+  "repetitions": 5,
+  "blocks_per_scenario_per_rep": 60,
+  "pixels_per_sim_block": 120,
+  "bootstrap_reps": 200,
+  "interval": 0.9
+ },
+ "global": {
+  "option": "A",
+  "holdout_realms": {
+   "tropical_rainforest": "Australasia",
+   "savanna": "Australasia",
+   "mediterranean": "Australasia",
+   "temperate_forest": "Nearctic",
+   "boreal": "Nearctic",
+   "tropical_dry_forest": "Neotropic"
+  },
+  "draw_seed": 20261218,
+  "no_30m_vegetation_extraction": true
+ }
+}
