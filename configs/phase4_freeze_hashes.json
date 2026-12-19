@@ -1,0 +1,52 @@
+{
+ "_doc": "SHA-256 (CRLF normalised) of every frozen Phase-4 file; scripts/phase4_confirm.py refuses to run a stage if any differs. Written after the code was final and committed in the freeze commit.",
+ "parent_commit": "87d4a7a29a69647d2a19ef42c7339cc7785a1e17",
+ "python": "3.13.0",
+ "packages": {
+  "numpy": "2.5.5",
+  "pandas": "2.3.3",
+  "scipy": "1.18.1",
+  "rasterio": "1.5.2",
+  "pystac-client": "0.9.1",
+  "pyproj": "3.8.0",
+  "planetary-computer": "1.0.0",
+  "pyarrow": "26.0.1"
+ },
+ "files": {
+  "configs/phase3_manifest.json": "f601a8d058460b839f05d137eb3a3f7adc49d8b4a5fa0675472892b73aa68c01",
+  "configs/phase4_manifest.json": "c6ded0bbda20e67680bc0ccd0f79822dd93141558fcb39b874b5ae1cf66ac178",
+  "research/phase4_protocol.md": "830f565ba73a5aa7426d421f9f6399fbd4e78558110ba1c4ed059e38cdc6a600",
+  "data/processed/phase3/cells_phase3.csv": "d4f134a4cf9f68ca5befae14cee24a82f9b65034d0f7efa363881e8b5c830d50",
+  "data/processed/phase3/lock_lists.json": "8b6ef194db66d2712628f81e02c33497d8639e489af30d398c7d85e2a401363e",
+  "data/processed/phase3/blocks_phase3.csv": "f3193dca6c8b1d92df997eb441de8b89c6f361f621232451d8040bd1d7084cd1",
+  "data/processed/phase3/cell_episodes.csv": "1df9d7641abdfdc97ebd47afce45ef6ee00047130273a87628421f162bcb4f95",
+  "data/processed/phase3/cell_calendar.csv": "46f4d9bc6a8a464c8460c74b7a09474d8c34770ac8dcb4a41ccd7cfc8036a989",
+  "data/processed/benchmark/pilot_blocks.csv": "bae8d66657927a59fbf9c7ac17ea1ee710d4ae249a7ead83b035c2b37eace565",
+  "data/processed/benchmark_v2/expansion_blocks.csv": "45c499b335ed1e9a6283a412810a68db7d71bc5edeeb4fb33f497ff7966de351",
+  "scripts/phase3_extract.py": "6d502bc64a5efa656f9c51b88ba52cc60ea52a5a38b4c2027b114d5959260097",
+  "scripts/phase3_hindcast.py": "96aac78ee46aca96aac8f7f60902c9a9f2366b898d7712a197e50c585a4f22a7",
+  "scripts/phase2c_global_rescreen.py": "a74ad78e4738423766845bc9a08f44b08f4f3ce21ef32ae69fb7ab98f9870467",
+  "scripts/phase4_confirm.py": "f9d0529c00d1d12dd92ab914dd8083a76b87ffc9e62157649a41ab9c8f3f3df8",
+  "scripts/phase4_setup.py": "17827151d8599dea17dd7b8f47f4df467a8d2f3894dc66d393b2280c93c0c4d3",
+  "tests/test_stress.py": "63e415287917fa11ef385aadf815d4635c6c09c043ba622415133b55e5347688",
+  "src/ecoresolve/recovery/stress.py": "fb32af89be6c0ba41188a525f5152b0550d47ee78ad073f2cdff748495e194cf",
+  "src/ecoresolve/recovery/baseline.py": "709c5eed33a8f2becd9ef33740736a7792aa7c362a3dc49991093e30372a83bd",
+  "src/ecoresolve/landsat/extract.py": "808f10746b387d49dca11acd50c688c5a0d5420fccfaadd0b47cc0c89053baad",
+  "src/ecoresolve/landsat/harmonize.py": "2bc31e5ffcfc4d8748c232dab42798f8fd3ac12bba685fff2d30b813421fb204",
+  "src/ecoresolve/landsat/qa.py": "d0f0c73a3ed63d287ea674818e58127a86bfc7f07a290efbcf0606f33a7690b8",
+  "src/ecoresolve/drought/spi.py": "9d3d2a9aaca176f5601a45affedf65fa38e8a7ef6d23a566949f05f3d0fb40d7",
+  "src/ecoresolve/drought/regional.py": "498dacfce8ccc0a1c15cf73cbe1b520d85d481c5d44a3095dfb4bca8accee619",
+  "src/ecoresolve/evaluation/hierarchical.py": "7491cca1ea9d9207a5eff6bb7c995016f195f5c129c2c316f82c418ee79828b2",
+  "src/ecoresolve/evaluation/holdout_guard.py": "0f681a798f9b321d409562c323387eb148654fbe96bfd8d836fd3b2117d4b52b",
+  "src/ecoresolve/evaluation/confirmation.py": "992022d5fad6516e374dc9de6715fab8ba133dc8e477364e6e383b75c6f35044"
+ },
+ "data": {
+  "data/intermediate/phase3/records.parquet": "91de224628d9b3358a04c5687c08940b5d44f9b0764f791dd21cf3c0d0750fa3",
+  "data/intermediate/phase3/records_oli_only.parquet": "fb4e2a846845d2360485f241110fb821837f595affae457eccadac9817892c10"
+ },
+ "seeds": {
+  "sampling": 20261220,
+  "bootstrap": 20261220,
+  "invariance": 20261220
+ }
+}

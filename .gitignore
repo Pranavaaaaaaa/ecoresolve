@@ -29,6 +29,9 @@ data/processed/benchmark_v2/outcomes_v2_primary.parquet
 # Phase 3 small design and summary tables (block caches stay in data/intermediate/)
 !data/processed/phase3/
 data/processed/phase3/*.parquet
+# Phase 4 small design and summary tables (held-out caches stay in data/intermediate/phase4/)
+!data/processed/phase4/
+data/processed/phase4/*.parquet
 data/processed/feasibility/*.parquet
 !data/processed/feasibility/chirps_v3_district_monthly_precip.parquet
 !data/processed/feasibility/district_spi.parquet

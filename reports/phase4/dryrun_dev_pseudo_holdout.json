@@ -1,0 +1,177 @@
+{
+ "DRY_RUN": "development data only; code-path check; NOT a result",
+ "pseudo_held_out_cells": [
+  "boreal|Palearctic|+158.5|+68.5",
+  "mediterranean|Neotropic|-71.5|-31.5",
+  "savanna|Neotropic|-44.5|-7.5",
+  "temperate_forest|Australasia|+148.5|-36.5",
+  "tropical_dry_forest|Indomalayan|+103.5|+14.5",
+  "tropical_rainforest|Palearctic|+102.5|+25.5"
+ ],
+ "records": 346,
+ "periods": 18,
+ "verdict_code_path": "INCONCLUSIVE (coverage failure)",
+ "coverage": {
+  "biomes_scored": [
+   "boreal",
+   "mediterranean",
+   "savanna",
+   "temperate_forest",
+   "tropical_dry_forest",
+   "tropical_rainforest"
+  ],
+  "periods_scored": [
+   "2014-H1",
+   "2014-H2",
+   "2015-H1",
+   "2015-H2",
+   "2016-H1",
+   "2016-H2",
+   "2017-H1",
+   "2017-H2",
+   "2018-H1",
+   "2018-H2",
+   "2019-H1",
+   "2019-H2",
+   "2020-H1",
+   "2020-H2",
+   "2021-H1",
+   "2021-H2",
+   "2022-H1",
+   "2022-H2"
+  ],
+  "all_biomes": true,
+  "all_periods": true
+ },
+ "evaluable": false,
+ "periods_log": [
+  {
+   "period": "2014-H1",
+   "status": "ok",
+   "n_test": 19,
+   "n_train": 251,
+   "n_train_before_cluster_block": 272
+  },
+  {
+   "period": "2014-H2",
+   "status": "ok",
+   "n_test": 20,
+   "n_train": 316,
+   "n_train_before_cluster_block": 316
+  },
+  {
+   "period": "2015-H1",
+   "status": "ok",
+   "n_test": 20,
+   "n_train": 380,
+   "n_train_before_cluster_block": 380
+  },
+  {
+   "period": "2015-H2",
+   "status": "ok",
+   "n_test": 20,
+   "n_train": 424,
+   "n_train_before_cluster_block": 424
+  },
+  {
+   "period": "2016-H1",
+   "status": "ok",
+   "n_test": 20,
+   "n_train": 488,
+   "n_train_before_cluster_block": 488
+  },
+  {
+   "period": "2016-H2",
+   "status": "ok",
+   "n_test": 20,
+   "n_train": 532,
+   "n_train_before_cluster_block": 532
+  },
+  {
+   "period": "2017-H1",
+   "status": "ok",
+   "n_test": 20,
+   "n_train": 596,
+   "n_train_before_cluster_block": 596
+  },
+  {
+   "period": "2017-H2",
+   "status": "ok",
+   "n_test": 20,
+   "n_train": 640,
+   "n_train_before_cluster_block": 640
+  },
+  {
+   "period": "2018-H1",
+   "status": "ok",
+   "n_test": 20,
+   "n_train": 704,
+   "n_train_before_cluster_block": 704
+  },
+  {
+   "period": "2018-H2",
+   "status": "ok",
+   "n_test": 20,
+   "n_train": 747,
+   "n_train_before_cluster_block": 747
+  },
+  {
+   "period": "2019-H1",
+   "status": "ok",
+   "n_test": 20,
+   "n_train": 798,
+   "n_train_before_cluster_block": 810
+  },
+  {
+   "period": "2019-H2",
+   "status": "ok",
+   "n_test": 20,
+   "n_train": 826,
+   "n_train_before_cluster_block": 854
+  },
+  {
+   "period": "2020-H1",
+   "status": "ok",
+   "n_test": 16,
+   "n_train": 874,
+   "n_train_before_cluster_block": 918
+  },
+  {
+   "period": "2020-H2",
+   "status": "ok",
+   "n_test": 18,
+   "n_train": 897,
+   "n_train_before_cluster_block": 961
+  },
+  {
+   "period": "2021-H1",
+   "status": "ok",
+   "n_test": 18,
+   "n_train": 937,
+   "n_train_before_cluster_block": 1025
+  },
+  {
+   "period": "2021-H2",
+   "status": "ok",
+   "n_test": 19,
+   "n_train": 969,
+   "n_train_before_cluster_block": 1069
+  },
+  {
+   "period": "2022-H1",
+   "status": "ok",
+   "n_test": 17,
+   "n_train": 1082,
+   "n_train_before_cluster_block": 1130
+  },
+  {
+   "period": "2022-H2",
+   "status": "ok",
+   "n_test": 19,
+   "n_train": 1043,
+   "n_train_before_cluster_block": 1171
+  }
+ ],
+ "m2a_lag_used_share": 1.0,
+ "train_heldout_cells_max": 0
+}
