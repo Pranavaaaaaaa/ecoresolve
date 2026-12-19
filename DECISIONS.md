@@ -399,3 +399,29 @@ Only P202010 has usable baselines (the 1999 and 2000 windows lack 8-year Landsat
 - **Verified.** In headless Chrome (64/64), by launch tests (7/7) and by pytest parity tests.
 - **Not built.** No stand-alone executable is built or claimed.
 - **Phase 8.** Not started.
+
+**D-052 · 2026-12-19 · Phase 8 settled decisions recorded (from the brief).**
+- P7-E1 to P7-E5 accepted with their qualifications. Six-loss rule, tie breaks and exact arithmetic kept; 27 of 31
+  eligible; plan B03 X05 X06 X07 X17 retained; scientific inputs frozen; selection not rerun.
+- Local read-only replay and the Windows Python launcher accepted; no signed executable, redesign, new model,
+  integration, field module, extra scenario or live feed. X05-unavailable stays the only simulation.
+- All geographic and temporal locks preserved; no download, rainfall work or holdout access. Design B stays a paper
+  proposal. Authorship, funding, disclosures and submission stay with the PI.
+
+**D-053 · 2026-12-19 · Application release 7.0.1 (data 7.0.0 unchanged).**
+- Map world transform corrected to `translate(w/2 − cx·k, hh/2 + cy·k)` with one projection for screen and print.
+- `resolveView` is the single state for every view and export; CSV columns carry their unit; a hidden comparator is
+  stated, never replaced.
+- Stage loading uses a generation guard; failed requests are evicted; CSV and print are disabled while loading; print
+  pauses playback.
+- Built by `scripts/phase8_package_app.py` as `dist/ECORESOLVE-7.0.1.zip`, separately from 7.0.0 (untouched).
+- Verdict: READY FOR LOCAL RESEARCH DEMONSTRATION (`reports/phase8_verdict.md`).
+
+**D-054 · 2026-12-19 · Manuscript draft 3 and final handover.**
+- Draft 3 is a clean review copy from draft 2.2: workflow narration removed; signed matched contrast separated from
+  the unmatched 21.7% vs 5.8% comparison; limited resolution distinguished from zero lag; abstract recounted (240
+  words); unread externally supplied notes removed from claims; M2 weighting-dependent sign and M2/M3 level intervals
+  added from the source files. No analysis rerun. Status: ready for PI review, not for submission.
+- Appendix C stays provisional; the OpenAI assistant's Phase-7 review and Phase-8 brief are recorded in
+  `reports/phase8_contribution_log.md`, separately from article drafting.
+- Phase 8 is the final planned phase; no Phase 9 is started.

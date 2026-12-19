@@ -126,3 +126,14 @@ consumer (Phase 7), field validation or new data stream is a new strategist or P
   - **Not claimed:** no new scientific claim. The separation statement is a post-hoc audit.
   - **Unchanged:** field validation, causal benefit, current conditions and forecasting stay out of scope.
 - **Next gate (Phase 8):** strategist decision; not started.
+
+## Gate after Phase 8 (2026-12-19)
+- **G8 (local release) PASSED: READY FOR LOCAL RESEARCH DEMONSTRATION.**
+  - Map, export, replay, integrity and packaged-launch checks all pass on the extracted 7.0.1 ZIP
+    (`reports/phase8_verdict.md`).
+  - Research values re-verified (46/46) and protected inputs unchanged (47/47); no selection rerun.
+  - Not claimed: field validity, causal benefit, current conditions, forecasting, geographic generalisation.
+- **Manuscript gate:** draft 3 ready for PI review; NOT ready for submission (PI checklist).
+- **Scientific gates unchanged:** international hindcast exploratory (worst-case gain spans zero); Phase-4
+  INCONCLUSIVE (coverage); no held-out performance measured; rainfall sensitivity incomplete.
+- **Next gate:** none planned. No Phase 9.

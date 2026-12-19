@@ -29,7 +29,7 @@ HERE = Path(__file__).resolve().parent
 WEB = HERE / "web"
 DATA = HERE / "data"
 EXPECTED_DATA_VERSION = "7.0.0"
-APP_VERSION = "7.0.0"
+APP_VERSION = "7.0.1"
 CSP = ("default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; "
        "font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'")
 TYPES = {".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8",

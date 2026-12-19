@@ -1,0 +1,80 @@
+{
+ "protected_research_inputs": {
+  "n_before": 47,
+  "n_after": 47,
+  "changed": [],
+  "added": []
+ },
+ "phase7_release": {
+  "n_before": 1,
+  "n_after": 1,
+  "changed": [],
+  "added": []
+ },
+ "phase7_reports": {
+  "n_before": 7,
+  "n_after": 7,
+  "changed": [],
+  "added": []
+ },
+ "phase6_reports": {
+  "n_before": 6,
+  "n_after": 6,
+  "changed": [],
+  "added": []
+ },
+ "handover": {
+  "n_before": 8,
+  "n_after": 9,
+  "changed": [
+   "RESEARCH_HANDOVER.md"
+  ],
+  "added": [
+   "RESEARCH_HANDOVER_phase7.md"
+  ]
+ },
+ "manuscripts": {
+  "n_before": 13,
+  "n_after": 16,
+  "changed": [],
+  "added": [
+   "manuscripts/draft3_changelog.md",
+   "manuscripts/draft3_evidence_table.md",
+   "manuscripts/landsat_recovery_limits_draft3.md"
+  ]
+ },
+ "briefs": {
+  "n_before": 9,
+  "n_after": 9,
+  "changed": [],
+  "added": []
+ },
+ "app_data_bundle": {
+  "n_before": 139,
+  "n_after": 139,
+  "changed": [],
+  "added": []
+ },
+ "app_runtime_code": {
+  "n_before": 10,
+  "n_after": 10,
+  "changed": [
+   "app/server.py",
+   "app/web/css/app.css",
+   "app/web/js/app.js",
+   "app/web/js/export.js",
+   "app/web/js/map.js",
+   "app/web/js/views.js"
+  ],
+  "added": []
+ },
+ "unrelated_untracked": {
+  "n_before": 4,
+  "n_after": 4,
+  "changed": [
+   "reports/phase7/exports.zip",
+   "reports/phase7/screenshots.zip"
+  ],
+  "added": []
+ }
+}

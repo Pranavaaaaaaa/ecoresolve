@@ -133,3 +133,14 @@ Legend: [x] done (artefact exists) · [~] partial · [ ] open · (B-n) blocked, 
 - [x] Demo script, test report, UI parity values, diagnostics ZIP, verdict, handover, records (D-049 to D-051)
 - [ ] Strategist: accept errata P7-E1 to P7-E5 and the app scope; distribution form (Python launcher vs executable); Phase 8
 - [ ] (B-18, B-19) unchanged: PI decisions on Appendix C, authorship and APC; Design B review only if authorised
+
+## Phase 8: final evaluation and local release (2026-12-19)
+- [x] Acceptance plan and initial hashes; reproduction of every brief defect on 7.0.0 (35/95)
+- [x] Map projection repair with geometry and pixel proof; usability fixes (picker, overlay name/legend/states, zoom, wrapping, focus)
+- [x] Single resolved view state (screen, map, CSV, brief); unit-named CSV columns; SIMULATED carried; per-stage print
+- [x] Stage-loading generation guard; CSV/print blocked while loading; print pauses playback
+- [x] Values verification (46/46); release 7.0.1 built separately; launch 11/11, regressions 95/95, Phase-7 suite 64/64, demo 11/11; pytest 266/1 skipped
+- [x] Engineering report, corrected demo, manuscript draft 3 + changelog + evidence table, final project summary, PI checklist, contribution log
+- [x] Diagnostics ZIP verified after extraction; handover (Phase-7 handover archived); records (D-052 to D-054, gate G8)
+- [ ] PI: manuscript checklist (`reports/phase8_pi_checklist.md`); accept 7.0.1; confirm removal of the three Phase-7 ZIP copies
+- [ ] No Phase 9 planned

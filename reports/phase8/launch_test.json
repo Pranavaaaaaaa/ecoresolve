@@ -1,0 +1,66 @@
+{
+ "zip": "dist/ECORESOLVE-7.0.1.zip",
+ "zip_sha256": "4a2a2684be2846bd8c3d430d5b946c3954ab122b5221d54df0704a6d913cd92f",
+ "checks": [
+  {
+   "name": "archive members stay inside one top folder (no absolute or parent paths)",
+   "ok": true,
+   "detail": "153"
+  },
+  {
+   "name": "every extracted file matches SHA256SUMS.txt",
+   "ok": true,
+   "detail": "152 files; mismatches []"
+  },
+  {
+   "name": "cold start from a path with spaces via the double-click launcher",
+   "ok": true,
+   "detail": "['ECORESOLVE: survey planning in Karnataka (historical research prototype)', '  Open http://127.0.0.1:18911/  (local only; no internet needed)', \"  Stop: press Ctrl+C in this window, or use 'Stop the local server' in the app's Sources panel.\"]"
+  },
+  {
+   "name": "versions: app 7.0.1, evidence/data 7.0.0",
+   "ok": true,
+   "detail": "{'status': 'ok', 'app_version': '7.0.1', 'data_version': '7.0.0', 'problems': []}"
+  },
+  {
+   "name": "serves the data bundle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "serves the 7.0.1 client",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "occupied port: second instance falls back to the next free port",
+   "ok": true,
+   "detail": "['ECORESOLVE: survey planning in Karnataka (historical research prototype)', '  Open http://127.0.0.1:18912/  (local only; no internet needed)', '  Port 18911 was busy, so 18912 is used instead.', \"  Stop: press Ctrl+C in this window, or use 'Stop the local server' in the app's Sources panel.\"]"
+  },
+  {
+   "name": "clean shutdown of instance 2 via the API",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "clean shutdown of instance 1 via the API",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "restart on the original port after shutdown",
+   "ok": true,
+   "detail": "['ECORESOLVE: survey planning in Karnataka (historical research prototype)', '  Open http://127.0.0.1:18911/  (local only; no internet needed)', \"  Stop: press Ctrl+C in this window, or use 'Stop the local server' in the app's Sources panel.\"]"
+  },
+  {
+   "name": "altered data file -> actionable error page (503), no partial data",
+   "ok": true,
+   "detail": "['  DATA PROBLEM: 1 data file(s) failed the integrity check (first: changed stages/A_design_maps.json). Rebuild the data or re-extract the distribution; do not edit data files by hand.', 'ECORESOLVE: survey planning in Karnataka (historical research prototype)', '  Open http://127.0.0.1:18911/  (loc"
+  }
+ ],
+ "pristine_copy": "~\\.claude\\jobs\\d493d8c7\\tmp\\release test 7.0.1\\Clean Copy With Spaces\\ECORESOLVE-7.0.1",
+ "folder_has_spaces": true,
+ "passed": 11,
+ "total": 11,
+ "python": "Python 3.13.0"
+}

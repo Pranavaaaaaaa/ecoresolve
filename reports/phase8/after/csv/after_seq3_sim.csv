@@ -1,0 +1,30 @@
+# ECORESOLVE 7.0.1 · data 7.0.0 · historical research prototype; field verification unknown
+# export: feasible replacements when X05 is unavailable (SIMULATED)
+# stage: B_wc2021 (Stage B: WorldCover 2021 v200 revealed)
+# replay order: Replay order is a stated convention: explicit replay stage; release date not verified. Actual product availability dates are not known for every source and are not used to schedule the replay.
+# scenario: SIMULATED: X05 unavailable (what-if; nothing saved)
+# state hash: 08b86e6f4ca3b96fb94b91a2a37abf12507b32fc8237a96977057402ebb91412
+# comparator: SIMULATED best feasible replacement X13 (feasible rank 1), marked is_shown_replacement
+feasible_rank,blocks,in,is_shown_replacement,worst_case_regret_pct,worst_case_regret_exact,mean_regret_pct
+1,B03 X06 X07 X13 X17,X13,true,15.5779,31/199,9.5754
+2,B03 X06 X07 X14 X17,X14,false,15.5779,31/199,11.6805
+3,B03 X06 X07 X15 X17,X15,false,15.6832,101/644,13.4777
+4,B03 X06 X07 X16 X17,X16,false,16.4658,683/4148,10.6459
+5,B03 B08 X06 X07 X17,B08,false,17.0926,709/4148,12.5269
+6,B03 X06 X07 X10 X17,X10,false,17.1167,355/2074,10.7217
+7,B03 X06 X07 X08 X17,X08,false,17.3095,359/2074,9.8201
+8,B03 X04 X06 X07 X17,X04,false,17.623,43/244,15.6148
+9,B03 B09 X06 X07 X17,B09,false,18.1774,377/2074,15.3673
+10,B03 X06 X07 X12 X17,X12,false,20.2989,421/2074,16.8011
+11,B01 B03 X06 X07 X17,B01,false,20.6606,857/4148,15.325
+12,B03 B10 X06 X07 X17,B10,false,21.1186,219/1037,16.9816
+13,B03 X06 X07 X11 X17,X11,false,21.6972,225/1037,15.4137
+14,B03 X06 X07 X09 X17,X09,false,22.0829,229/1037,14.1766
+15,B03 X06 X07 X17 X18,X18,false,22.1794,230/1037,16.418
+16,B03 B06 X06 X07 X17,B06,false,22.6856,941/4148,16.6435
+17,B02 B03 X06 X07 X17,B02,false,22.8062,473/2074,12.7131
+18,B03 B04 X06 X07 X17,B04,false,23.2883,483/2074,17.5735
+19,B03 B05 X06 X07 X17,B05,false,23.9634,497/2074,17.3993
+20,B00 B03 X06 X07 X17,B00,false,24.0116,249/1037,16.7968
+21,B03 X02 X06 X07 X17,X02,false,24.2044,251/1037,17.4238
+22,B03 X03 X06 X07 X17,X03,false,24.2044,251/1037,18.0055

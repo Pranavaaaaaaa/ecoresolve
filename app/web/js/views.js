@@ -33,10 +33,51 @@ export function planFor(ctx) {
   return { blocks: d.kept_plan, label: "Kept plan (six-scenario rule)" };
 }
 
+// the row picked in Compare (S.alt); it is the comparator only on the Compare tab under the six-scenario rule
 export function altRow(ctx) {
   const d = ctx.P.decision;
   if (!d) return null;
   return d.alternatives.find((a) => a.rank === ctx.S.alt) || d.alternatives[1];
+}
+
+const move = (a) => (a.swaps ? `${a.out} → ${a.in}` : "keep all five");
+
+// Exact difference of two regret fractions "a/b", in percentage points (used for every displayed difference).
+export function diffPP(hi, lo) {
+  const [a, b] = hi.split("/").map(Number), [c, d] = lo.split("/").map(Number);
+  return ((a * d - c * b) / (b * d)) * 100;
+}
+
+// THE single resolved view state. Every screen element, the map, the CSV and the printable brief read the
+// recommendation and the comparator from here, so they cannot disagree.
+export function resolveView(ctx) {
+  const { P, S } = ctx;
+  const v = { stage: P.stage.id, tab: S.tab, units: S.units, pref: S.pref, sim: S.sim, filters: { out: S.fOut, in: S.fIn }, sort: { key: S.sortKey || "rank", dir: S.sortDir || "asc" } };
+  if (!P.decision) { v.recommended = planFor(ctx); v.comparator = null; return v; }
+  const d = P.decision;
+  const keep = d.alternatives[0];
+  const best = d.alternatives.find((a) => a.rank === d.conservative_best_swap.rank);
+  v.recommended = { blocks: d.kept_plan, row: keep, label: "Keep all five (six-scenario rule)" };
+  v.best = best;
+  const picked = altRow(ctx);
+  if (S.sim === "x05") {
+    const r = d.x05_unavailable[0];
+    v.comparator = { kind: "simulated", row: d.alternatives.find((a) => a.blocks.join() === r.blocks.join()), simRow: r,
+      label: `SIMULATED: X05 unavailable, best feasible replacement ${r.in}` };
+  } else if (S.pref === "latest") {
+    v.comparator = { kind: "latest", row: d.alternatives.find((a) => a.blocks.join() === d.latest_map_only.top5.join()), label: "2021-only preference (display only)" };
+  } else if (S.tab === "compare") {
+    v.comparator = { kind: "selected", row: picked, label: picked.rank === best.rank ? "Selected in Compare (the conservative best swap)" : "Selected in Compare" };
+  } else {
+    v.comparator = { kind: "best", row: best, label: "Conservative best swap (six-scenario rule)" };
+  }
+  v.comparator.move = move(v.comparator.row);
+  v.comparator.diff_pp = diffPP(v.comparator.row.max_loss.exact, keep.max_loss.exact);
+  // the Compare selection, when it is set aside by the current view
+  v.setAside = picked.rank !== v.comparator.row.rank ? picked : null;
+  v.rows = filteredAlternatives(ctx);
+  v.comparatorVisible = v.rows.some((a) => a.rank === v.comparator.row.rank);
+  return v;
 }
 
 export function blockStatus(ctx) {
@@ -46,12 +87,12 @@ export function blockStatus(ctx) {
   if (!P.design) return st;
   for (const [id, b] of Object.entries(P.design.blocks)) st[id] = b.eligible ? "eligible" : "excluded";
   if (!P.decision) { for (const id of P.design.plan) st[id] = "kept"; return st; }
-  const d = P.decision;
-  for (const id of d.kept_plan) st[id] = "kept";
-  if (S.sim === "x05") { st.X05 = "unavail"; st[d.x05_unavailable[0].in] = "proposed"; }
-  else if (S.pref === "latest") { st.X05 = "out"; st.X13 = "proposed"; }
-  else if (S.tab === "compare") { const a = altRow(ctx); if (a && a.swaps) { st[a.out] = "out"; st[a.in] = "proposed"; } }
-  else if (S.tab === "decision") st[d.conservative_best_swap.in] = "proposed"; // the kept plan stays whole on the decision view
+  const v = resolveView(ctx);
+  for (const id of v.recommended.blocks) st[id] = "kept";
+  const c = v.comparator.row;
+  if (v.comparator.kind === "simulated") { st[c.out] = "unavail"; st[c.in] = "proposed"; }
+  else if (v.comparator.kind === "best") st[c.in] = "proposed"; // the kept plan stays whole on the decision view
+  else if (c.swaps) { st[c.out] = "out"; st[c.in] = "proposed"; }
   return st;
 }
 
@@ -125,7 +166,9 @@ export function renderDecision(ctx, el) {
     h("div", { class: "card", style: "border-left:4px dashed var(--alt)" }, h("div", { class: "kicker" }, `Best swap ${best.out} → ${best.in} · worst case`),
       h("div", { class: "headline num", style: "font-size:1.5rem;color:var(--alt-ink)" }, pct(best.max_loss.pct)),
       h("div", { class: "small muted" }, `exact ${best.max_loss.exact}; tied on worst case with ${best.tied_with.join(", ")}, which has a higher mean`))));
-  el.append(h("p", {}, "Keeping is ", h("strong", { class: "num" }, pp(d.difference_pp)), " better in the worst case."));
+  el.append(h("p", {}, "Keeping is ", h("strong", { class: "num" }, pp(d.difference_pp)), ` better than ${best.out} → ${best.in} in the worst case.`));
+  const v = resolveView(ctx);
+  if (v.setAside) el.append(h("p", { class: "small muted", role: "note" }, `This page always compares with the conservative best swap. Your selection in Compare plans (rank ${v.setAside.rank}, ${v.setAside.out} → ${v.setAside.in}, worst case ${pct(v.setAside.max_loss.pct)}) is kept there and is not shown here.`));
   el.append(regretDef());
   const sep = d.separation;
   el.append(h("details", { class: "why" }, h("summary", {}, "Why this holds even though the 2021 labels are incomplete"),
@@ -209,7 +252,8 @@ export function renderCompare(ctx, el) {
   const d = P.decision;
   if (S.sim === "x05") return renderSim(ctx, el);
   const keep = d.alternatives[0];
-  const alt = S.pref === "latest" ? d.alternatives.find((a) => a.blocks.join() === d.latest_map_only.top5.join()) : altRow(ctx);
+  const v = resolveView(ctx);
+  const alt = v.comparator.row;
   el.append(h("p", { class: "kicker" }, "Compare plans · Stage B"));
   el.append(h("h1", { class: "headline", style: "font-size:1.3rem" }, h("span", { style: "color:var(--kept-ink)" }, "Keep all five"), " vs ",
     h("span", { style: "color:var(--alt-ink)" }, `${alt.out} → ${alt.in}`), h("span", { class: "muted", style: "font-weight:400;font-size:1rem" }, ` (rank ${alt.rank} of 111)`)));
@@ -221,7 +265,8 @@ export function renderCompare(ctx, el) {
       h("button", { type: "button", "aria-pressed": String(S.units !== "ha"), onclick: () => ctx.set({ units: "pct" }) }, "Regret %"),
       h("button", { type: "button", "aria-pressed": String(S.units === "ha"), onclick: () => ctx.set({ units: "ha" }) }, "Hectares"))));
   if (S.pref === "latest") el.append(h("div", { class: "card notice small" }, h("strong", {}, "2021-only preference (display only). "),
-    `Ranked by WorldCover 2021 alone, ${d.latest_map_only.top5.join(" ")} has zero 2021 regret at both radii but a worst original-map regret of ${pct(d.latest_map_only.original_map_max.pct)}. Nothing is saved; the six-scenario rule remains the default.`));
+    `Ranked by WorldCover 2021 alone, ${d.latest_map_only.top5.join(" ")} has zero 2021 regret at both radii but a worst original-map regret of ${pct(d.latest_map_only.original_map_max.pct)}. Nothing is saved; the six-scenario rule remains the default.`,
+    v.setAside ? ` Your selected row (rank ${v.setAside.rank}, ${v.setAside.out} → ${v.setAside.in}) is set aside while this view is on; choose “Six scenarios” to return to it.` : ""));
   el.append(h("div", { class: "legend-inline" }, h("span", {}, h("i", { class: "swatch sw-kept" }), "Keep all five"), h("span", {}, h("i", { class: "swatch sw-alt" }), `${alt.out} → ${alt.in}`),
     h("span", {}, h("i", { class: "swatch sw-unc" }), "2021 range (labels incomplete; not a confidence interval)"),
     S.units === "ha" ? h("span", {}, h("i", { class: "swatch", style: "background:var(--ink)" }), "Best five for that map") : null));
@@ -246,10 +291,14 @@ export function renderCompare(ctx, el) {
   el.append(h("h2", {}, "All 111 choices"));
   el.append(h("p", { class: "small muted" }, "Keep all five, plus every swap of one kept block for one of the 22 other eligible blocks. The rank is frozen (worst case, then mean, then IDs) and does not change when you filter or sort. Select a row to compare it."));
   el.append(rankStrip({ alts: d.alternatives, selectedRank: alt.rank, onPick: (r) => ctx.set({ alt: r, pref: "six" }) }));
+  if (!v.comparatorVisible) el.append(h("div", { class: "card notice small", role: "status" }, h("strong", {}, "The compared plan is hidden by your current filter. "),
+    `Rank ${alt.rank} (${v.comparator.move}) is still the comparison shown above, but no visible row is marked and the CSV will not contain it. `,
+    h("button", { type: "button", class: "btn secondary", onclick: () => ctx.set({ fOut: null, fIn: null }) }, "Show all rows")));
   el.append(table111(ctx, alt.rank));
   el.append(h("h2", {}, "What if a block cannot be visited?"),
     h("p", { class: "small" }, "A visibly simulated exercise: mark X05 unavailable and see the best feasible replacement. Nothing is written."),
-    h("button", { type: "button", class: "btn secondary", onclick: () => ctx.set({ sim: "x05" }) }, "Simulate: X05 unavailable"));
+    h("div", { class: "btnrow" }, h("button", { type: "button", class: "btn secondary", onclick: () => ctx.set({ sim: "x05" }) }, "Simulate: X05 unavailable"),
+      h("button", { type: "button", class: "btn secondary", onclick: () => ctx.set({ alt: 2, pref: "six", sim: null, units: "pct", fOut: null, fIn: null, sortKey: "rank", sortDir: "asc" }) }, "Reset to the default view")));
 }
 
 export function filteredAlternatives(ctx) {
@@ -364,15 +413,15 @@ function drawGrid(kind, g, key) {
 }
 
 export const LAYERS = [
-  { id: "cohort", tier: "archive", label: "Tall-tree cohort, GLCLUC 2015 (≥5 m)", kind: "mask", key: "cohort_2015", from: 0 },
-  { id: "glc20", tier: "A", label: "GLCLUC 2020 land cover", kind: "cat", key: "glcluc2020", from: ORD_A },
-  { id: "wc20", tier: "A", label: "WorldCover 2020 land cover", kind: "cat", key: "wc2020", from: ORD_A },
-  { id: "opp20_60", tier: "A", label: "Crop–tree proximity, WorldCover 2020 · 60 m", kind: "mask", key: "opp_wc2020_60m", from: ORD_A },
-  { id: "opp20_120", tier: "A", label: "Crop–tree proximity, WorldCover 2020 · 120 m", kind: "mask", key: "opp_wc2020_120m", from: ORD_A },
-  { id: "oppglc_60", tier: "A", label: "Crop–tree proximity, GLCLUC 2020 · 60 m", kind: "mask", key: "opp_glcluc_60m", from: ORD_A },
-  { id: "wc21", tier: "B", label: "WorldCover 2021 land cover", kind: "cat", key: "wc2021", from: ORD_B },
-  { id: "opp21_60", tier: "B", label: "Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined)", kind: "opp2021", key: "opp_wc2021_60m", from: ORD_B },
-  { id: "opp21_120", tier: "B", label: "Crop–tree proximity, WorldCover 2021 · 120 m (definite + undetermined)", kind: "opp2021", key: "opp_wc2021_120m", from: ORD_B },
+  { id: "cohort", short: "Tall-tree cohort · GLCLUC 2015", tier: "archive", label: "Tall-tree cohort, GLCLUC 2015 (≥5 m)", kind: "mask", key: "cohort_2015", from: 0 },
+  { id: "glc20", short: "Land cover · GLCLUC 2020", tier: "A", label: "GLCLUC 2020 land cover", kind: "cat", key: "glcluc2020", from: ORD_A },
+  { id: "wc20", short: "Land cover · WorldCover 2020", tier: "A", label: "WorldCover 2020 land cover", kind: "cat", key: "wc2020", from: ORD_A },
+  { id: "opp20_60", short: "Proximity · WorldCover 2020 · 60 m", tier: "A", label: "Crop–tree proximity, WorldCover 2020 · 60 m", kind: "mask", key: "opp_wc2020_60m", from: ORD_A },
+  { id: "opp20_120", short: "Proximity · WorldCover 2020 · 120 m", tier: "A", label: "Crop–tree proximity, WorldCover 2020 · 120 m", kind: "mask", key: "opp_wc2020_120m", from: ORD_A },
+  { id: "oppglc_60", short: "Proximity · GLCLUC 2020 · 60 m", tier: "A", label: "Crop–tree proximity, GLCLUC 2020 · 60 m", kind: "mask", key: "opp_glcluc_60m", from: ORD_A },
+  { id: "wc21", short: "Land cover · WorldCover 2021", tier: "B", label: "WorldCover 2021 land cover", kind: "cat", key: "wc2021", from: ORD_B },
+  { id: "opp21_60", short: "Proximity · WorldCover 2021 · 60 m", tier: "B", label: "Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined)", kind: "opp2021", key: "opp_wc2021_60m", from: ORD_B },
+  { id: "opp21_120", short: "Proximity · WorldCover 2021 · 120 m", tier: "B", label: "Crop–tree proximity, WorldCover 2021 · 120 m (definite + undetermined)", kind: "opp2021", key: "opp_wc2021_120m", from: ORD_B },
 ];
 
 export async function layerImage(ctx, layerId, bid) {
@@ -404,7 +453,7 @@ export function renderEvidence(ctx, el) {
   el.append(h("dl", { class: "kv" },
     h("dt", {}, "District"), h("dd", {}, b.district),
     h("dt", {}, "Sampling group"), h("dd", {}, { dev_eastern_dry: "Eastern dry (development)", dev_central_dry: "Central dry (development)", dev_ne_dry: "North-eastern dry (development)" }[b.group] || b.group),
-    h("dt", {}, "Footprint"), h("dd", { class: "num" }, `1.92 × 1.92 km (64 × 64 Landsat pixels), centre ${b.centroid_lonlat[1].toFixed(4)}°N ${b.centroid_lonlat[0].toFixed(4)}°E`),
+    h("dt", {}, "Footprint"), h("dd", {}, "1.92 × 1.92 km (64 × 64 Landsat pixels); centre ", h("span", { class: "num" }, `${b.centroid_lonlat[1].toFixed(4)}°N`), " ", h("span", { class: "num" }, `${b.centroid_lonlat[0].toFixed(4)}°E`)),
     h("dt", {}, "Field status"), h("dd", {}, h("span", { class: "tag unc" }, "Unknown: never visited or verified")),
     dz ? [h("dt", {}, "Eligibility"), h("dd", {}, dz.eligible ? "Eligible" : `Excluded: ${exclusionText(dz.exclusion)}`),
       h("dt", {}, "Map support"), h("dd", { class: "num" }, `${(dz.support_frac * 100).toFixed(1)}% of interior pixels (${int(dz.support_px)} px, ${ha(dz.support_ha)})`)] :

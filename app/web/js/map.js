@@ -42,6 +42,23 @@ function footprintStyle(kind) {
   }[kind];
 }
 
+// One projection convention for every map element. World paths store (x, −y) so the y axis points down;
+// a UTM point (x, y) lands at screen (w/2 + (x − cx)k, hh/2 + (cy − y)k). The world-group matrix is therefore
+// translate(w/2 − cx·k, hh/2 + cy·k) scale(k): with the stored −y, hh/2 + cy·k − y·k = hh/2 + (cy − y)k.
+export function projection(cx, cy, k, w, hh) {
+  return {
+    toScreen: (x, y) => [w / 2 + (x - cx) * k, hh / 2 + (cy - y) * k],
+    worldTransform: `translate(${w / 2 - cx * k} ${hh / 2 + cy * k}) scale(${k})`,
+  };
+}
+export const worldPath = (pts, close) => "M" + pts.map(([x, y]) => `${x} ${-y}`).join("L") + (close ? "Z" : "");
+
+export const OVERLAY_LEGEND = {
+  mask: [["#1d1d1b", "marked 30 m pixel"], ["#dcd8cf", "outside map support"]],
+  opp2021: [["#1d1d1b", "definite"], ["#f0c46a", "undetermined (label tie)"], ["#dcd8cf", "outside map support"]],
+  cat: [["#e0b84f", "cropland"], ["#2e6b3c", "tree cover"], ["#d9e3ad", "grass/short vegetation"], ["#b4524a", "built-up"]],
+};
+
 export class MapView {
   constructor(container, base, { onSelect }) {
     this.base = base;
@@ -69,14 +86,14 @@ export class MapView {
     const dist = s("g", {});
     for (const d of this.base.districts) {
       for (const ring of d.rings) {
-        dist.append(s("path", { class: `map-district${d.has_blocks ? " has-blocks" : ""}`, d: "M" + ring.map(([x, y]) => `${x} ${-y}`).join("L") + "Z", "vector-effect": "non-scaling-stroke" }));
+        dist.append(s("path", { class: `map-district${d.has_blocks ? " has-blocks" : ""}`, d: worldPath(ring, true), "vector-effect": "non-scaling-stroke" }));
       }
     }
     const grat = s("g", {});
     for (const g of this.base.graticule) {
-      grat.append(s("path", { class: "map-grat", d: "M" + g.line.map(([x, y]) => `${x} ${-y}`).join("L"), "vector-effect": "non-scaling-stroke" }));
+      grat.append(s("path", { class: "map-grat", "data-grat": `${g.kind}:${g.value}`, d: worldPath(g.line, false), "vector-effect": "non-scaling-stroke" }));
     }
-    this.world.append(grat, dist);
+    this.world.append(dist, grat);
     this.ctrl = h("div", { class: "map-ctrl" },
       h("button", { type: "button", "aria-label": "Zoom in", title: "Zoom in", onclick: () => this.zoomBy(1.6) }, "+"),
       h("button", { type: "button", "aria-label": "Zoom out", title: "Zoom out", onclick: () => this.zoomBy(1 / 1.6) }, "−"),
@@ -86,25 +103,49 @@ export class MapView {
     this.scale = h("div", { class: "map-scale", "aria-hidden": "true" });
     this.legend = h("div", { class: "map-legend", role: "group", "aria-label": "Map legend" });
     this.tip = h("div", { class: "map-tip", hidden: true, role: "tooltip" });
-    this.layerBox = h("div", { class: "map-layer", hidden: true });
-    this.stage = h("div", { class: "map-stage" }, this.svg, this.ctrl, this.north, this.scale, this.tip, this.layerBox);
-    el.append(this.stage, this.legend);
+    this.layerBox = h("div", { class: "map-layer", role: "group", "aria-label": "Map tools" });
+    this.stage = h("div", { class: "map-stage" }, this.svg, this.ctrl, this.north, this.scale, this.tip);
+    el.append(this.layerBox, this.stage, this.legend);
     this.bindPanZoom();
     new ResizeObserver(() => { if (!this.view || !this.userMoved) this.fit(); else this.render(); }).observe(this.stage);
   }
 
-  setState({ status, describe, selected, overlay, legendKinds, layerControl }) {
+  setState({ status, describe, selected, overlay, legendKinds, tools }) {
     this.status = status;
     this.describe = describe;
     this.selected = selected;
-    this.overlay = overlay;
+    this.overlay = overlay; // {block, layer, label, kind, state: loading|ok|error|none|unselected, url?, message?}
     this.legendKinds = legendKinds;
-    this.layerBox.replaceChildren();
-    this.layerBox.hidden = !layerControl;
-    if (layerControl) this.layerBox.append(layerControl);
+    const keep = this.layerBox.contains(document.activeElement) ? document.activeElement.id : null;
+    this.layerBox.replaceChildren(...(tools || []), this.statusEl = h("div", { class: "layer-status", role: "status" }));
+    if (keep && document.getElementById(keep)) document.getElementById(keep).focus({ preventScroll: true });
     this.zoomSelBtn.disabled = !selected;
     this.renderLegend();
     this.render();
+  }
+
+  setOverlay(ov) {
+    this.overlay = ov;
+    this.render();
+  }
+
+  renderOverlayStatus(detail) {
+    const ov = this.overlay;
+    if (!this.statusEl) return;
+    const parts = [];
+    if (!ov || ov.state === "none") parts.push(h("span", {}, "No overlay."));
+    else {
+      parts.push(h("strong", {}, ov.label));
+      const st = ov.state === "unselected" ? "Select a block to show it." :
+        ov.state === "loading" ? `Loading for ${ov.block}…` :
+        ov.state === "error" ? `Could not load this layer for ${ov.block}: ${ov.message || "unknown error"}. Nothing is drawn.` :
+        detail ? `Shown on ${ov.block}.` : `Zoom to ${ov.block} (Block button) to see the 30 m cells.`;
+      parts.push(h("span", { class: ov.state === "error" ? "err" : "" }, " · ", st));
+      if (ov.state === "ok" && OVERLAY_LEGEND[ov.kind]) {
+        parts.push(h("span", { class: "layer-legend" }, OVERLAY_LEGEND[ov.kind].map(([c, l]) => h("span", {}, h("i", { class: "swatch", style: `background:${c};border:1px solid #999` }), l))));
+      }
+    }
+    this.statusEl.replaceChildren(...parts);
   }
 
   renderLegend() {
@@ -123,23 +164,49 @@ export class MapView {
     return { w: Math.max(200, r.width), h: Math.max(160, r.height) };
   }
 
-  fit(ext = this.base.extent_utm.blocks) {
+  // The part of the map surface not covered by the controls (zoom column, north arrow, scale bar, edge labels).
+  unobstructed() {
     const { w, h: hh } = this.size();
+    const sr = this.stage.getBoundingClientRect();
+    const rel = (el) => { const r = el.getBoundingClientRect(); return { l: r.left - sr.left, t: r.top - sr.top, r: r.right - sr.left, b: r.bottom - sr.top }; };
+    const c = rel(this.ctrl), n = rel(this.north), sc = rel(this.scale);
+    const L = Math.max(0, c.r) + 8, R = Math.min(w, n.l) - 8;
+    const T = 8, B = Math.min(hh - 24, sc.t) - 4; // bottom edge carries the meridian labels and the scale bar
+    return { L, T, R: Math.max(L + 40, R), B: Math.max(T + 40, B) };
+  }
+
+  // centre the world point (x, y) on the screen point (sx, sy) at scale k
+  centreOn(x, y, k, sx, sy) {
+    const { w, h: hh } = this.size();
+    this.view = { cx: x - (sx - w / 2) / k, cy: y + (sy - hh / 2) / k, k };
+  }
+
+  fit(ext = this.base.extent_utm.blocks) {
+    const u = this.unobstructed();
     const [x0, y0, x1, y1] = ext;
-    const padX = 64, padY = 48;
-    const k = Math.min((w - 2 * padX) / (x1 - x0), (hh - 2 * padY) / (y1 - y0));
-    this.view = { cx: (x0 + x1) / 2, cy: (y0 + y1) / 2, k };
+    const padX = 40, padY = 18; // room for block labels beside the outermost markers
+    const k = Math.min((u.R - u.L - 2 * padX) / (x1 - x0), (u.B - u.T - 2 * padY) / (y1 - y0));
+    this.centreOn((x0 + x1) / 2, (y0 + y1) / 2, k, (u.L + u.R) / 2, (u.T + u.B) / 2);
     this.userMoved = false;
     this.render();
   }
 
+  // Zoom to a block so its 1.92 km footprint fills about 60 % of the shorter unobstructed side.
   zoomTo(id) {
     const b = this.byId[id];
-    const { w, h: hh } = this.size();
-    const k = Math.min(w, hh) / (1920 * 5.5);
-    this.view = { cx: b.centroid_utm[0], cy: b.centroid_utm[1], k };
+    const u = this.unobstructed();
+    const k = (0.6 * Math.min(u.R - u.L, u.B - u.T)) / 1920;
+    this.centreOn(b.centroid_utm[0], b.centroid_utm[1], k, (u.L + u.R) / 2, (u.T + u.B) / 2);
     this.userMoved = true;
     this.render();
+  }
+
+  // bring a block into the unobstructed area without changing the zoom
+  reveal(id) {
+    const b = this.byId[id];
+    const [x, y] = this.toScreen(...b.centroid_utm);
+    const u = this.unobstructed();
+    if (x < u.L || x > u.R || y < u.T || y > u.B) { this.centreOn(b.centroid_utm[0], b.centroid_utm[1], this.view.k, (u.L + u.R) / 2, (u.T + u.B) / 2); this.render(); }
   }
 
   zoomBy(f, sx, sy) {
@@ -156,11 +223,12 @@ export class MapView {
     this.render();
   }
 
-  toScreen(x, y) {
+  proj() {
     const { w, h: hh } = this.size();
-    const v = this.view;
-    return [(x - v.cx) * v.k + w / 2, (v.cy - y) * v.k + hh / 2];
+    return projection(this.view.cx, this.view.cy, this.view.k, w, hh);
   }
+
+  toScreen(x, y) { return this.proj().toScreen(x, y); }
 
   bindPanZoom() {
     const svg = this.svg;
@@ -247,9 +315,7 @@ export class MapView {
       const g = e.target.closest(".mk");
       if (!g || this.restoringFocus) return;
       const b = this.byId[g.dataset.id];
-      const [x, y] = this.toScreen(...b.centroid_utm);
-      const { w, h: hh } = this.size();
-      if (x < 0 || y < 0 || x > w || y > hh) { this.view.cx = b.centroid_utm[0]; this.view.cy = b.centroid_utm[1]; this.render(); }
+      this.reveal(b.id);
       const [x2, y2] = this.toScreen(...b.centroid_utm);
       showTip(this.screen.querySelector(`.mk[data-id="${g.dataset.id}"]`) || g, x2, y2);
     });
@@ -261,7 +327,8 @@ export class MapView {
     const { w, h: hh } = this.size();
     const v = this.view;
     this.svg.setAttribute("viewBox", `0 0 ${w} ${hh}`);
-    this.world.setAttribute("transform", `translate(${w / 2 - v.cx * v.k} ${hh / 2 - v.cy * v.k}) scale(${v.k})`);
+    const P = projection(v.cx, v.cy, v.k, w, hh);
+    this.world.setAttribute("transform", P.worldTransform);
     const side = 1920 * v.k;
     const detail = side >= DETAIL_PX;
     const focused = document.activeElement && document.activeElement.closest && document.activeElement.closest(".mk");
@@ -280,7 +347,7 @@ export class MapView {
         const [x0, y0] = this.toScreen(b.polygon_utm[0][0], b.polygon_utm[0][1]);
         const st = footprintStyle(kind);
         g.append(s("rect", { x: x0, y: y0, width: side, height: side, ...st }));
-        if (this.overlay && this.overlay.block === b.id && this.overlay.url && side >= 40) {
+        if (this.overlay && this.overlay.block === b.id && this.overlay.state === "ok" && this.overlay.url && side >= 40) {
           g.append(s("image", { href: this.overlay.url, x: x0, y: y0, width: side, height: side, preserveAspectRatio: "none", style: "image-rendering:pixelated", opacity: 0.92 }));
           g.append(s("rect", { x: x0, y: y0, width: side, height: side, fill: "none", stroke: st.stroke, "stroke-width": st["stroke-width"] }));
         }
@@ -356,31 +423,41 @@ export class MapView {
     this.scale.replaceChildren(h("div", {}, lab), h("div", { class: "bar", style: `width:${px.toFixed(0)}px` }));
     this.scale.setAttribute("title", `Scale bar: ${lab}`);
     this.svg.dataset.zoom = detail ? "detail" : "overview";
+    this.renderOverlayStatus(detail && side >= 40);
   }
 
   // static copy for the printable brief (overview, fitted to blocks)
   staticSVG(width = 520, height = 560) {
     const [x0, y0, x1, y1] = this.base.extent_utm.blocks;
     const k = Math.min((width - 40) / (x1 - x0), (height - 40) / (y1 - y0));
-    const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
-    const T = (x, y) => [(x - cx) * k + width / 2, (cy - y) * k + height / 2];
+    const T = projection((x0 + x1) / 2, (y0 + y1) / 2, k, width, height).toScreen;
     const out = s("svg", { width, height, viewBox: `0 0 ${width} ${height}`, role: "img", "aria-label": "Overview map of the 31 blocks" });
     out.append(s("rect", { width, height, fill: "#fff" }));
     for (const d of this.base.districts) for (const ring of d.rings) {
       out.append(s("path", { d: "M" + ring.map(([x, y]) => T(x, y).join(" ")).join("L") + "Z", fill: d.has_blocks ? "#f4f1e8" : "none", stroke: "#b9b2a2", "stroke-width": 0.8 }));
     }
-    for (const g of this.base.graticule) out.append(s("path", { d: "M" + g.line.map(([x, y]) => T(x, y).join(" ")).join("L"), fill: "none", stroke: "#ddd", "stroke-dasharray": "3 3" }));
+    for (const g of this.base.graticule) out.append(s("path", { "data-grat": `${g.kind}:${g.value}`, d: "M" + g.line.map(([x, y]) => T(x, y).join(" ")).join("L"), fill: "none", stroke: "#bdb6a6", "stroke-width": 0.7, "stroke-dasharray": "3 3" }));
     const labelled = this.blocks.filter((b) => !["eligible", "excluded", "dev"].includes(this.status[b.id] || "dev")).map((b) => T(...b.centroid_utm));
     for (const d of this.base.districts) if (d.has_blocks) {
       const [x, y] = T(...d.label_utm);
       if (labelled.some(([bx, by]) => Math.abs(bx + 25 - x) < 60 && Math.abs(by - y) < 16)) continue; // keep block IDs legible
       out.append(s("text", { x, y, "font-size": 10, fill: "#666", "font-style": "italic", "text-anchor": "middle" }, d.name));
     }
-    for (const b of this.blocks) {
-      const [x, y] = T(...b.centroid_utm);
-      const kind = this.status[b.id] || "dev";
-      out.append(symbolEl(kind, x, y));
-      if (kind !== "eligible" && kind !== "excluded" && kind !== "dev") out.append(s("text", { x: x + 9, y: y + 4, "font-size": 11, "font-weight": 700, fill: "#1d1d1b" }, b.id));
+    // symbols first, then labels for highlighted blocks, placed where they cover no other symbol or label
+    const pos = this.blocks.map((b) => ({ b, kind: this.status[b.id] || "dev", xy: T(...b.centroid_utm) }));
+    for (const q of pos) out.append(symbolEl(q.kind, ...q.xy));
+    const boxes = pos.map(({ xy: [x, y] }) => [x - 7, y - 7, x + 7, y + 7]);
+    const clash = (bx) => boxes.some((o) => !(bx[2] < o[0] || bx[0] > o[2] || bx[3] < o[1] || bx[1] > o[3]));
+    const prio = { proposed: 0, unavail: 1, out: 1, kept: 2 };
+    for (const q of pos.filter((q) => q.kind in prio).sort((a, c) => prio[a.kind] - prio[c.kind])) {
+      const [x, y] = q.xy, tw = q.b.id.length * 7 + 2;
+      const cands = [[9, 4], [-9 - tw, 4], [-tw / 2, -10], [-tw / 2, 18], [9, -8], [-9 - tw, -8], [9, 16], [-9 - tw, 16]];
+      const own = boxes.findIndex((o) => o[0] === x - 7 && o[1] === y - 7);
+      const ownBox = boxes.splice(own, 1)[0];
+      let placed = cands.map(([dx, dy]) => [x + dx, y + dy]).find(([lx, ly]) => !clash([lx, ly - 10, lx + tw, ly + 2]) && lx > 2 && lx + tw < width - 2);
+      if (!placed) placed = [x + 9, y + 4];
+      boxes.push(ownBox, [placed[0], placed[1] - 10, placed[0] + tw, placed[1] + 2]);
+      out.append(s("text", { x: placed[0], y: placed[1], "font-size": 11, "font-weight": 700, fill: "#1d1d1b", "paint-order": "stroke", stroke: "#fff", "stroke-width": 3 }, q.b.id));
     }
     // scale bar (50 km) and grid-north arrow
     const L = 50000 * k;

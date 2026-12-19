@@ -1,0 +1,12 @@
+# ECORESOLVE 7.0.1 · data 7.0.0 · historical research prototype; field verification unknown
+# export: Stage-A plan on the four design scenarios
+# stage: A_design_maps (Stage A: GLCLUC 2020 and WorldCover 2020 v100 in hand)
+# replay order: Replay order is a stated convention: explicit replay stage; product release dates not verified; placed after the monitoring window so no 2020-dated view contains a map merely labelled 2020. Actual product availability dates are not known for every source and are not used to schedule the replay.
+# scenario: none (no plan comparison at this stage)
+# state hash: 1bdc33a4930a7adb1de899dd439c2461372848d650630689958339c9c9fd4750
+# units: regret in percent; areas in hectares of mapped crop–tree proximity (pixel count × 0.09 ha)
+scenario,plan,regret_pct,regret_exact,plan_px,best5_px,plan_area_ha,best_five_area_ha
+glcluc_60m,B03 X05 X06 X07 X17,0,0/1,290,290,26.10,26.10
+glcluc_120m,B03 X05 X06 X07 X17,3.1156,31/995,964,995,86.76,89.55
+wc2020_60m,B03 X05 X06 X07 X17,3.1822,40/1257,1217,1257,109.53,113.13
+wc2020_120m,B03 X05 X06 X07 X17,4.4429,65/1463,2796,2926,251.64,263.34

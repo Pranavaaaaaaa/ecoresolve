@@ -1,4 +1,19 @@
-# Project status: 2026-12-19 (end of Phase 7)
+# Project status: 2026-12-19 (end of Phase 8, final handover)
+
+**Phase 8 is complete and stopped at the final handover.** No Phase 9 was started. Next step: PI/strategist review of
+`RESEARCH_HANDOVER.md` and `reports/phase8_verdict.md`.
+
+## Phase 8 in brief (final evaluation and local release)
+- **Application: READY FOR LOCAL RESEARCH DEMONSTRATION.** Release `dist/ECORESOLVE-7.0.1.zip` (app 7.0.1, data 7.0.0
+  unchanged; SHA-256 4a2a2684…d92f; full digest in the handover). Map projection repaired and proven (browser matrix vs pyproj
+  0.00 px), one resolved view state for screen/map/CSV/brief, stage-loading generation guard, usability fixes.
+- **Tests on the extracted ZIP.** Launch 11/11; Phase-8 regressions 95/95 (7.0.0: 35/95); Phase-7 suite 64/64; values
+  46/46; demo 11/11; pytest 266 passed, 1 skipped. Protected inputs 47/47 unchanged.
+- **Manuscript.** Draft 3 review copy with changelog and evidence table; ready for PI review, not for submission.
+- **Locks.** All unchanged; no download, no rainfall work, no holdout, no selection rerun.
+
+---
+# Previous status: end of Phase 7 (kept for reference)
 
 **Phase 7 is complete and stopped at the phase boundary.** No Phase-8 work was started. Next step: strategist review
 of `RESEARCH_HANDOVER.md` and `reports/phase7_verdict.md`.

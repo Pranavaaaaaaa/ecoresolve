@@ -1,0 +1,88 @@
+{
+ "base": "http://127.0.0.1:8795",
+ "date": "2026-12-19T16:57:18.545Z",
+ "passed": 11,
+ "total": 11,
+ "all_loopback": true,
+ "requests": 25,
+ "errors": [],
+ "steps": [
+  {
+   "time": "0:00",
+   "action": "Decision · Stage B: headline, five kept IDs, status chips",
+   "ok": true,
+   "detail": "",
+   "screenshot": "demo_01_0m00.png"
+  },
+  {
+   "time": "0:20",
+   "action": "cards 12.49% / 15.58%, 3.09 pp; definition card",
+   "ok": true,
+   "detail": "",
+   "screenshot": "demo_02_0m20.png"
+  },
+  {
+   "time": "0:40",
+   "action": "Compare with X05 → X13: six scenario rows with 2021 ranges",
+   "ok": true,
+   "detail": "6 scenario rows",
+   "screenshot": "demo_03_0m40.png"
+  },
+  {
+   "time": "1:00",
+   "action": "Block evidence · Go to block X13: no tall-tree cohort, missing monitoring",
+   "ok": true,
+   "detail": "",
+   "screenshot": "demo_04_1m00.png"
+  },
+  {
+   "time": "1:15",
+   "action": "Go to block X05 again: 17 cohort pixels, 29 of 36 months reportable",
+   "ok": true,
+   "detail": "selected X05",
+   "screenshot": "demo_05_1m15.png"
+  },
+  {
+   "time": "1:30",
+   "action": "Block zooms to the selected block X05 with the 30 m layer",
+   "ok": true,
+   "detail": "Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined) · Shown on X05. definite undetermined (label tie) outside map support",
+   "screenshot": "demo_06_1m30.png"
+  },
+  {
+   "time": "1:45",
+   "action": "Compare plans → 2021 map only: X13 would replace X05; then Six scenarios",
+   "ok": true,
+   "detail": "",
+   "screenshot": "demo_07_1m45.png"
+  },
+  {
+   "time": "2:05",
+   "action": "Decision · What if X05 is unavailable?: SIMULATED, 22 feasible, X13/X14 tie",
+   "ok": true,
+   "detail": "",
+   "screenshot": "demo_08_2m05.png"
+  },
+  {
+   "time": "2:25",
+   "action": "Reset (end simulation): real view restored",
+   "ok": true,
+   "detail": "banner false; Export CSV · 111 plans · %",
+   "screenshot": "demo_09_2m25.png"
+  },
+  {
+   "time": "2:35",
+   "action": "Print brief: stage, compared plan, six losses, sources, caveats",
+   "ok": true,
+   "detail": "",
+   "screenshot": "demo_10_2m35.png"
+  },
+  {
+   "time": "2:50",
+   "action": "Stage list → End of 2021-06: no plan, no 2021 map",
+   "ok": true,
+   "detail": "Replay · end of 2021-06No survey plan exists yet at this stageIn this replay the design land-cover maps enter at Stage A",
+   "screenshot": "demo_11_2m50.png"
+  }
+ ]
+}

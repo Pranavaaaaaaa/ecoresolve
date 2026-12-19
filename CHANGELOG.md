@@ -205,3 +205,19 @@ Nothing pushed.
   (caveats are now stage-dependent); map fit, legend placement, label collisions and focus-restore panning.
 - Diagnostics ZIP `reports/phase7/phase7_diagnostics.zip` (40 members, 0 checksum failures).
 - Boundary commit `b672ea4` (local only), recorded in RESEARCH_HANDOVER.md and PROJECT_STATUS.md.
+
+## 2026-12-19 — Phase 8 (final evaluation and local release)
+- Acceptance plan and initial hashes (`reports/phase8_acceptance_plan.md`, `scripts/phase8_hashes.py`).
+- Reproduction harness `app/e2e/phase8_regressions.cjs` (95 checks; pyproj fixture via
+  `scripts/phase8_projection_fixture.py`); 7.0.0 run kept in `reports/phase8/before/` (35/95).
+- App 7.0.1: map projection fix and usability (`map.js`), single resolved view state (`views.js`), generation guard and
+  map tools (`app.js`), unit-named CSV and per-stage brief (`export.js`), narrow-screen layout (`app.css`), version
+  (`server.py`). Data bundle unchanged (7.0.0).
+- Release `scripts/phase8_package_app.py` → `dist/ECORESOLVE-7.0.1.zip`; launch tests from the ZIP
+  (`scripts/phase8_launch_test.py`, 11/11); regressions 95/95; Phase-7 suite 64/64; demo walk-through 11/11
+  (`app/e2e/phase8_demo_walkthrough.cjs`); values 46/46 (`scripts/phase8_verify_values.py`); `tests/test_phase8_app.py`
+  (7). Full pytest: 266 passed, 1 skipped.
+- Writing: engineering report with diagram, corrected demo, manuscript draft 3 with changelog and evidence table, final
+  project summary, PI checklist, contribution log, test report, UI parity, commands, verdict.
+- Diagnostics ZIP `reports/phase8/phase8_diagnostics.zip`, verified after extraction.
+- Handover (Phase-7 handover archived as `RESEARCH_HANDOVER_phase7.md`); records D-052 to D-054, gate G8.

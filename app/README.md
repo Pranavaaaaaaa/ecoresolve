@@ -1,4 +1,7 @@
-# ECORESOLVE: survey planning in Karnataka (local application, Phase 7)
+# ECORESOLVE: survey planning in Karnataka (local application, release 7.0.1)
+
+*Release 7.0.1 (Phase 8) repairs the map projection, unifies the comparison state used by every view and export, and
+guards stage loading. The data bundle is unchanged (version 7.0.0). Release 7.0.0 (Phase 7) is kept as built.*
 
 ECORESOLVE answers one question: **should we keep our five survey sites after a new land-cover map arrives?**
 
@@ -14,12 +17,12 @@ attribution, causal benefit or predictive accuracy.
 | Options | `ECORESOLVE.cmd --port 8800 --no-browser` |
 | Stop | Ctrl+C in the window, or **Replay & sources → Stop the local server** |
 | One-time data rebuild (separate setup, needs `.venv` and the local caches) | `ECORESOLVE_setup.cmd` (runs `scripts\phase7_build_app_data.py`) |
-| Build the stand-alone distribution | `.venv\Scripts\python.exe scripts\phase7_package_app.py` → `dist\ECORESOLVE-7.0.0\` and `.zip` |
+| Build the stand-alone distribution | `.venv\Scripts\python.exe scripts\phase8_package_app.py` → `dist\ECORESOLVE-7.0.1\` and `.zip` (the Phase-7 packager built 7.0.0 and is not rerun) |
 
 - **Requirements:** Python 3.9 or newer, standard library only. No admin rights and no internet.
 - **Python lookup:** the launcher uses `.venv` if present, then `py -3`, then `python`.
 - **Port:** the app opens `http://127.0.0.1:8765/` and moves to the next free port if that one is busy.
-- **Distribution:** extract `dist\ECORESOLVE-7.0.0.zip` anywhere (paths with spaces are fine) and double-click
+- **Distribution:** extract `dist\ECORESOLVE-7.0.1.zip` anywhere (paths with spaces are fine) and double-click
   `Start ECORESOLVE.cmd`.
 
 ## What is inside
@@ -29,7 +32,7 @@ attribution, causal benefit or predictive accuracy.
 | Server | `server.py` | Uses only the Python standard library. Binds to 127.0.0.1 and rejects foreign Host headers. Serves only an allowlist: `web/` plus the data files listed in `data/manifest.json`. Checks SHA-256 of every data file at start-up. Sends a strict CSP (`default-src 'self'`). Supports GET/HEAD only, plus a token-protected `POST /api/shutdown`. No uploads, no shell, no outbound requests. |
 | Web app | `web/` | Plain ES modules, SVG and canvas. No libraries, fonts, tiles or CDNs. Views: Decision, Compare plans, Block evidence, Replay & sources. Also a CSV export and a printable brief. |
 | Data bundle | `data/` | Versioned (7.0.0), deterministic and allowlisted. Built by `scripts/phase7_build_app_data.py` from the frozen Phase-6 evidence through the existing state engine, in an isolated temporary store. See below. |
-| Browser tests | `e2e/` | Test-only. Pinned `puppeteer-core` 24.43.1 (Apache-2.0) drives the installed Chrome. Not needed to run the app. |
+| Browser tests | `e2e/` | Test-only. Pinned `puppeteer-core` 24.43.1 (Apache-2.0) drives the installed Chrome. Not needed to run the app; never shipped. `fixtures/projection_points.json` holds independent pyproj positions for the map-geometry checks. |
 
 ### Data contract
 
@@ -49,8 +52,11 @@ labels, tooltips, exports, the brief and network requests.
 
 ```
 .venv\Scripts\python.exe -m pytest -o addopts="" tests\test_phase7_app.py     # parity, gating, integrity, server safety
-cd app\e2e && npm install --ignore-scripts && node run_e2e.cjs http://127.0.0.1:8765 ..\..\reports\phase7
-.venv\Scripts\python.exe scripts\phase7_launch_test.py                         # spaces, busy port, restart, corrupt data
+.venv\Scripts\python.exe -m pytest -o addopts="" tests\test_phase8_app.py     # versions, unchanged bundle, view state, projection
+cd app\e2e && npm install --ignore-scripts && node run_e2e.cjs http://127.0.0.1:8765 ..\..\reports\phase8\after_p7suite
+node phase8_regressions.cjs http://127.0.0.1:8765 ..\..\reports\phase8\after after   # map, selection, print, races
+node phase8_demo_walkthrough.cjs http://127.0.0.1:8765 ..\..\reports\phase8\demo
+.venv\Scripts\python.exe scripts\phase8_launch_test.py "<folder outside the repo>"   # from the 7.0.1 ZIP: spaces, busy port, restart, corrupt data
 ```
 
 ## Licences

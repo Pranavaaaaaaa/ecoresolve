@@ -1,0 +1,26 @@
+........................................................................ [ 26%]
+...............................................s........................ [ 53%]
+........................................................................ [ 80%]
+...................................................                      [100%]
+============================== warnings summary ===============================
+.venv\Lib\site-packages\planetary_computer\sas.py:40
+  <repo>\.venv\Lib\site-packages\planetary_computer\sas.py:40: PydanticDeprecatedSince20: Support for class-based `config` is deprecated, use ConfigDict instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.14/migration/
+    class SASBase(BaseModel):
+
+tests/test_phase3_locks.py: 94 warnings
+  <repo>\tests\test_phase3_locks.py:70: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+    assert pd.to_datetime(s.datetime, utc=True).max().tz_localize(None) <= END + pd.Timedelta(days=1), f.name
+
+tests/test_phase3_locks.py::test_derived_files_respect_lock[folder1]
+tests/test_phase3_locks.py::test_derived_files_respect_lock[folder1]
+  <repo>\tests\test_phase3_locks.py:86: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+    v = pd.to_datetime(d[col].astype(str).str[:10], errors="coerce").dropna()
+
+tests/test_statespace.py::test_summarise_pair_classes
+  <repo>\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1593: RuntimeWarning: All-NaN slice encountered
+    return fnb._ureduce(a,
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+SKIPPED [1] tests\test_phase4_locks.py:38: no Phase-4 cache
+266 passed, 1 skipped, 98 warnings in 41.88s

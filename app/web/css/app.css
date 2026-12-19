@@ -74,6 +74,7 @@ a { color: var(--alt-ink); }
 .tabs-spacer { flex: 1; }
 .tool { border: 1px solid var(--line); background: var(--surface); border-radius: var(--radius); margin: .35rem 0 .35rem .35rem; padding: .2rem .7rem; cursor: pointer; white-space: nowrap; font-size: .88rem; }
 .tool:hover { background: var(--sunk); }
+.tool[disabled], .btn[disabled] { opacity: .45; cursor: default; }
 
 /* ---------- layout ---------- */
 .layout { flex: 1; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(400px, 1fr); min-height: 0; }
@@ -82,12 +83,20 @@ a { color: var(--alt-ink); }
 .mapwrap { position: relative; min-height: 420px; border-right: 1px solid var(--line); background: var(--bg); display: flex; flex-direction: column; min-width: 0; }
 .map-stage { position: relative; flex: 1; min-height: 0; overflow: hidden; }
 .panel { overflow-y: auto; padding: 1rem 1.15rem 2rem; background: var(--surface); }
+.panel[aria-busy=true] { opacity: .55; pointer-events: none; }
+.stage-loading { color: var(--unc-ink); font-weight: 600; }
+.card.alert { border-left: 4px solid var(--error); background: #fbeeec; }
 @media (min-width: 1101px) {
   body { height: 100vh; }
   .layout { height: 0; }
 }
 @media (max-width: 1100px) {
-  .layout, .layout[data-tab] { grid-template-columns: 1fr; }
+  html, body { height: auto; }
+  .layout { flex: none; }
+  .panel { overflow: visible; } /* the page scrolls as one document on narrow screens */
+  .layout, .layout[data-tab] { grid-template-columns: minmax(0, 1fr); }
+  .panel { min-width: 0; }
+  .panel dd.num, .panel .card { white-space: normal; overflow-wrap: anywhere; }
   .mapwrap { height: 52vh; min-height: 340px; border-right: 0; border-bottom: 1px solid var(--line); }
   .stagebar { margin-left: 0; width: 100%; }
 }
@@ -95,12 +104,15 @@ a { color: var(--alt-ink); }
   :root { font-size: 14px; }
   .top { padding: .45rem .6rem; gap: .45rem; }
   .subtitle { display: none; }
-  .mapwrap { height: 46vh; min-height: 300px; }
+  .mapwrap { height: 68vh; min-height: 420px; }
+  .map-layer { padding: .3rem .45rem; gap: .25rem .6rem; }
   .panel { padding: .8rem .75rem 2rem; }
   .tool { padding: .2rem .5rem; }
   .tabs { flex-wrap: wrap; padding: 0 .4rem; }
   .tabs [role=tab] { padding: .5rem .55rem; }
   .tabs-spacer { flex-basis: 100%; height: 0; }
+  .layout[data-tab=decision] .panel { order: -1; } /* the decision comes first on a phone */
+  .layout[data-tab=decision] .mapwrap { border-top: 1px solid var(--line); }
 }
 
 /* ---------- map ---------- */
@@ -132,8 +144,16 @@ a { color: var(--alt-ink); }
 .map-legend li { display: flex; align-items: center; gap: .4rem; }
 .map-legend .attr { color: var(--ink-3); font-size: .7rem; margin-top: .2rem; }
 .map-tip { position: absolute; pointer-events: none; background: var(--ink); color: #fff; font-size: .78rem; padding: .3rem .45rem; border-radius: 4px; z-index: 5; max-width: 16rem; }
-.map-layer { position: absolute; top: .6rem; left: 3.4rem; max-width: calc(100% - 8rem); z-index: 2; font-size: .78rem; background: rgba(255,253,248,.95); border: 1px solid var(--line); border-radius: var(--radius); padding: .15rem .35rem; }
-.map-layer select { font-size: .78rem; border: 0; background: transparent; max-width: min(19rem, 100%); }
+/* map tools sit above the map surface, so they never cover blocks */
+.map-layer { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .9rem; padding: .35rem .6rem; border-bottom: 1px solid var(--line); background: var(--surface); font-size: .8rem; }
+.map-layer label { display: inline-flex; align-items: center; gap: .35rem; color: var(--ink-2); max-width: 100%; }
+.map-layer select { font-size: .8rem; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); padding: .1rem .25rem; max-width: 100%; }
+.layer-status { flex-basis: 100%; color: var(--ink-2); font-size: .76rem; min-height: 1.1em; }
+.layer-status strong { color: var(--ink); font-weight: 600; }
+.layer-status .err { color: var(--error); font-weight: 600; }
+.layer-legend { display: inline-flex; flex-wrap: wrap; gap: .15rem .7rem; margin-left: .6rem; }
+.layer-legend span { display: inline-flex; align-items: center; gap: .25rem; }
+.layer-legend .swatch { width: 10px; height: 10px; }
 @media (max-width: 640px) { .map-legend .attr { display: none; } }
 
 /* ---------- panel typography ---------- */

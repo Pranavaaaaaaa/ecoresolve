@@ -1,0 +1,522 @@
+{
+ "date": "2026-12-19",
+ "nature": "read-only comparison; no reference value altered",
+ "passed": 46,
+ "total": 46,
+ "checks": [
+  {
+   "check": "111 plans recomputed (keep + 110 single swaps)",
+   "expected": 111,
+   "observed": 111,
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "swaps among the 110",
+   "expected": 110,
+   "observed": 110,
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "ranks, blocks, six losses and worst case: recomputation = Phase-6 archive (111/111)",
+   "expected": [],
+   "observed": [],
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "ranks, blocks, six exact losses and worst case: recomputation = app bundle (111/111)",
+   "expected": [],
+   "observed": [],
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "keep worst case (exact)",
+   "expected": "259/2074",
+   "observed": "259/2074",
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "keep worst case (%)",
+   "expected": 12.49,
+   "observed": 12.49,
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "best conservative swap",
+   "expected": "X05 -> X13",
+   "observed": "X05 -> X13",
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "best swap worst case (exact)",
+   "expected": "31/199",
+   "observed": "31/199",
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "best swap worst case (%)",
+   "expected": 15.58,
+   "observed": 15.58,
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "difference (pp, 2 dp)",
+   "expected": 3.09,
+   "observed": 3.09,
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "tie on the maximum: X05 -> X13 and X05 -> X14",
+   "expected": [
+    "X05 -> X13",
+    "X05 -> X14"
+   ],
+   "observed": [
+    "X05 -> X13",
+    "X05 -> X14"
+   ],
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "tie broken by the mean (X13 lower mean than X14)",
+   "expected": true,
+   "observed": true,
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "tie means (%), X13 vs X14",
+   "expected": [
+    9.58,
+    11.68
+   ],
+   "observed": [
+    9.58,
+    11.68
+   ],
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "app decision.difference_pp",
+   "expected": 3.0899,
+   "observed": 3.0899,
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "keep upper bound",
+   "expected": "259/2074",
+   "observed": "259/2074",
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "lowest one-swap lower bound",
+   "expected": "649/4276",
+   "observed": "649/4276",
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "separation comparator",
+   "expected": "X05 -> X16",
+   "observed": "X05 -> X16",
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "separation (pp, 2 dp)",
+   "expected": 2.69,
+   "observed": 2.69,
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "every swap's lower bound exceeds keep's upper bound",
+   "expected": true,
+   "observed": true,
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "app separation values",
+   "expected": [
+    "649/4276",
+    "259/2074"
+   ],
+   "observed": [
+    "649/4276",
+    "259/2074"
+   ],
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "2021-only top five (identified)",
+   "expected": [
+    "B03",
+    "X06",
+    "X07",
+    "X13",
+    "X17"
+   ],
+   "observed": [
+    "B03",
+    "X06",
+    "X07",
+    "X13",
+    "X17"
+   ],
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "app 2021-only top five",
+   "expected": [
+    "B03",
+    "X06",
+    "X07",
+    "X13",
+    "X17"
+   ],
+   "observed": [
+    "B03",
+    "X06",
+    "X07",
+    "X13",
+    "X17"
+   ],
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "X05 unavailable: feasible replacements",
+   "expected": 22,
+   "observed": 22,
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "X05 unavailable: top two tie on 31/199, X13 first",
+   "expected": [
+    "X13",
+    "X14",
+    "31/199",
+    "31/199"
+   ],
+   "observed": [
+    "X13",
+    "X14",
+    "31/199",
+    "31/199"
+   ],
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "replay stages",
+   "expected": 39,
+   "observed": 39,
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "stage order: archive, 36 months, A, B",
+   "expected": [
+    "S00_archive",
+    "M2020-01",
+    "M2022-12",
+    "A_design_maps",
+    "B_wc2021"
+   ],
+   "observed": [
+    "S00_archive",
+    "M2020-01",
+    "M2022-12",
+    "A_design_maps",
+    "B_wc2021"
+   ],
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "31 footprints, each a 1,920 m square",
+   "expected": 31,
+   "observed": 31,
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "four exclusions with codes",
+   "expected": {
+    "B07": "X_ZERO_ALL_SCENARIOS",
+    "B11": "X_SUPPORT_LT_0.90",
+    "X00": "X_SUPPORT_LT_0.90",
+    "X01": "X_SUPPORT_LT_0.90"
+   },
+   "observed": {
+    "B07": "X_ZERO_ALL_SCENARIOS",
+    "B11": "X_SUPPORT_LT_0.90",
+    "X00": "X_SUPPORT_LT_0.90",
+    "X01": "X_SUPPORT_LT_0.90"
+   },
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "27 eligible",
+   "expected": 27,
+   "observed": 27,
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "39 stage hashes = Phase-7 audit",
+   "expected": {
+    "S00_archive": "a010933fadf3042ebce7413cdb877403f5c8c545003910f08be99c662f9e40f5",
+    "M2020-01": "a1052a214d14d0525b9a0b700113f23f5aa86cacee190a6cd41230f416334f5d",
+    "M2020-02": "70766011c079cf46a3e9f5f11a37ddb22fdbe800131964ff72342697fe329c5c",
+    "M2020-03": "f8edc19ea72c328f352309979d2796b64e5118355ea638d1a5dbf78c58102984",
+    "M2020-04": "31bb23de1837c7f616cf80202c99b4ea8556ce71c1e3926d9afa097317c38606",
+    "M2020-05": "9183203e269c1dfefa2e8b379307839ed1a70c1176b6011c7c6e39b1fc6ce8ad",
+    "M2020-06": "87808c8845880d2d87562a0b0d9562ffbcbf96ccb5fbeff1d73c694bad0ae0ee",
+    "M2020-07": "43b53bd4cacf1789f0902c06a1c2bde030dbd718e84d9ba41ac2030ad034c2d3",
+    "M2020-08": "1bbc6d2e91c69a444e2a1baeadfebc838ca808872741505dd774dcf982871ccb",
+    "M2020-09": "65654383465cca3f5b50908c13b1afc8972f2e430f5c056f941ff32b36451074",
+    "M2020-10": "bed16ffe53a18534f30a04edb5f3d168c11a6313ecb86baa1e446aaadca01609",
+    "M2020-11": "66befb026be3353e77692efe306b0dcac7657a112596114024202ae3a61908cc",
+    "M2020-12": "dac47ab28ba4986e4f5c681e7e1869ce9e3e2a62a542c3151777d6a36f6e59e0",
+    "M2021-01": "82f47589729374e017d78328b34f94e3371b20f7fea484a488b57473bb90faec",
+    "M2021-02": "595c4c7a859e03bbb1142daa37fb0c1ad0fefed8bc0b3403f4dcf6270893dcf7",
+    "M2021-03": "572556394cd7249c78409125a89a750a07219376abeba600fb483e10df6fe553",
+    "M2021-04": "df5e0a52d43ad5f6b7b269d83f82f5d3de1ced3bb45dde11e98642c0caf21225",
+    "M2021-05": "c4aed856d48219896a96451d150aea87ba05f9e2192a7bdba77ab7b9d4a76c80",
+    "M2021-06": "6c60eef7d574ad08cfb06b4429c8aa4e7b42f0e8098cb0bf20737a4f0604a5fa",
+    "M2021-07": "20615d059b158cddae84665e131086d4becf3893e2a3989b39c9db324ccd5441",
+    "M2021-08": "1ba29cdefa822c43fa48d9ed388697af14cd17ee8840bec286e8646ecbf41b38",
+    "M2021-09": "c6f1e2d7b1837580e7ae7bc5bc28d6675ad19e52add31eac63bc766d8bb3ce11",
+    "M2021-10": "d7528f2a07eebc91d97c18218e21fb6382e6f15afa6c9c2c7a05053494ab5385",
+    "M2021-11": "df6126825c57f9ba2d938cb3b484bc80880d6652947d1f1fed6a53814c9be5cd",
+    "M2021-12": "b8a62ee998d0a93e521760519879d991fdf16928ec3da4281a2f217aecbf651d",
+    "M2022-01": "d2aadba4906ffbffb604d5eb79f55251dbb4eb363b05aa28ad5e7c81963d75c2",
+    "M2022-02": "489309c74d71238fcfbbe694734a373e76e4102f3cf223d14ec49e95aaf335fe",
+    "M2022-03": "24a609649679a4a8864dab9f3fd5a76e6784b9963b6150f6871fe0a4edfdea7b",
+    "M2022-04": "eabe53bd1f1b9b56bd32b7862eed605ff4e0ccca16295ddf206db35741861217",
+    "M2022-05": "65234f33f266b896997932174019bbea69a9a52aebef8932d8b2989c8371859b",
+    "M2022-06": "2094e7853b621be4a265a1beff1bec0beaeff325a8570ccdf348e3b46935c483",
+    "M2022-07": "714bddce7c09580fb7501e129cde4c041c4ef5f11318a0cd005579826cb02ec4",
+    "M2022-08": "ffe8d47ee5df999a8511d3a4e74d67fe2ada2eb32e06604216597a0d43b9e25c",
+    "M2022-09": "e8ba9a4c8e6ecc769e15ac66fde707554e0c96ccd797a705fccb19664dfc5391",
+    "M2022-10": "b9e2388afa3e6a38f63ffea6773d8b7d515e5b7f462a0922620da6664db467ba",
+    "M2022-11": "8d60bac6af4da82b1469a64bbdf01ae73882de5529b6fcdeb0d6ca6f100c1829",
+    "M2022-12": "0e1644b27560e62beedf8805e4f811d644e4846404eb246deea06d20e3e85711",
+    "A_design_maps": "1bdc33a4930a7adb1de899dd439c2461372848d650630689958339c9c9fd4750",
+    "B_wc2021": "08b86e6f4ca3b96fb94b91a2a37abf12507b32fc8237a96977057402ebb91412"
+   },
+   "observed": {
+    "S00_archive": "a010933fadf3042ebce7413cdb877403f5c8c545003910f08be99c662f9e40f5",
+    "M2020-01": "a1052a214d14d0525b9a0b700113f23f5aa86cacee190a6cd41230f416334f5d",
+    "M2020-02": "70766011c079cf46a3e9f5f11a37ddb22fdbe800131964ff72342697fe329c5c",
+    "M2020-03": "f8edc19ea72c328f352309979d2796b64e5118355ea638d1a5dbf78c58102984",
+    "M2020-04": "31bb23de1837c7f616cf80202c99b4ea8556ce71c1e3926d9afa097317c38606",
+    "M2020-05": "9183203e269c1dfefa2e8b379307839ed1a70c1176b6011c7c6e39b1fc6ce8ad",
+    "M2020-06": "87808c8845880d2d87562a0b0d9562ffbcbf96ccb5fbeff1d73c694bad0ae0ee",
+    "M2020-07": "43b53bd4cacf1789f0902c06a1c2bde030dbd718e84d9ba41ac2030ad034c2d3",
+    "M2020-08": "1bbc6d2e91c69a444e2a1baeadfebc838ca808872741505dd774dcf982871ccb",
+    "M2020-09": "65654383465cca3f5b50908c13b1afc8972f2e430f5c056f941ff32b36451074",
+    "M2020-10": "bed16ffe53a18534f30a04edb5f3d168c11a6313ecb86baa1e446aaadca01609",
+    "M2020-11": "66befb026be3353e77692efe306b0dcac7657a112596114024202ae3a61908cc",
+    "M2020-12": "dac47ab28ba4986e4f5c681e7e1869ce9e3e2a62a542c3151777d6a36f6e59e0",
+    "M2021-01": "82f47589729374e017d78328b34f94e3371b20f7fea484a488b57473bb90faec",
+    "M2021-02": "595c4c7a859e03bbb1142daa37fb0c1ad0fefed8bc0b3403f4dcf6270893dcf7",
+    "M2021-03": "572556394cd7249c78409125a89a750a07219376abeba600fb483e10df6fe553",
+    "M2021-04": "df5e0a52d43ad5f6b7b269d83f82f5d3de1ced3bb45dde11e98642c0caf21225",
+    "M2021-05": "c4aed856d48219896a96451d150aea87ba05f9e2192a7bdba77ab7b9d4a76c80",
+    "M2021-06": "6c60eef7d574ad08cfb06b4429c8aa4e7b42f0e8098cb0bf20737a4f0604a5fa",
+    "M2021-07": "20615d059b158cddae84665e131086d4becf3893e2a3989b39c9db324ccd5441",
+    "M2021-08": "1ba29cdefa822c43fa48d9ed388697af14cd17ee8840bec286e8646ecbf41b38",
+    "M2021-09": "c6f1e2d7b1837580e7ae7bc5bc28d6675ad19e52add31eac63bc766d8bb3ce11",
+    "M2021-10": "d7528f2a07eebc91d97c18218e21fb6382e6f15afa6c9c2c7a05053494ab5385",
+    "M2021-11": "df6126825c57f9ba2d938cb3b484bc80880d6652947d1f1fed6a53814c9be5cd",
+    "M2021-12": "b8a62ee998d0a93e521760519879d991fdf16928ec3da4281a2f217aecbf651d",
+    "M2022-01": "d2aadba4906ffbffb604d5eb79f55251dbb4eb363b05aa28ad5e7c81963d75c2",
+    "M2022-02": "489309c74d71238fcfbbe694734a373e76e4102f3cf223d14ec49e95aaf335fe",
+    "M2022-03": "24a609649679a4a8864dab9f3fd5a76e6784b9963b6150f6871fe0a4edfdea7b",
+    "M2022-04": "eabe53bd1f1b9b56bd32b7862eed605ff4e0ccca16295ddf206db35741861217",
+    "M2022-05": "65234f33f266b896997932174019bbea69a9a52aebef8932d8b2989c8371859b",
+    "M2022-06": "2094e7853b621be4a265a1beff1bec0beaeff325a8570ccdf348e3b46935c483",
+    "M2022-07": "714bddce7c09580fb7501e129cde4c041c4ef5f11318a0cd005579826cb02ec4",
+    "M2022-08": "ffe8d47ee5df999a8511d3a4e74d67fe2ada2eb32e06604216597a0d43b9e25c",
+    "M2022-09": "e8ba9a4c8e6ecc769e15ac66fde707554e0c96ccd797a705fccb19664dfc5391",
+    "M2022-10": "b9e2388afa3e6a38f63ffea6773d8b7d515e5b7f462a0922620da6664db467ba",
+    "M2022-11": "8d60bac6af4da82b1469a64bbdf01ae73882de5529b6fcdeb0d6ca6f100c1829",
+    "M2022-12": "0e1644b27560e62beedf8805e4f811d644e4846404eb246deea06d20e3e85711",
+    "A_design_maps": "1bdc33a4930a7adb1de899dd439c2461372848d650630689958339c9c9fd4750",
+    "B_wc2021": "08b86e6f4ca3b96fb94b91a2a37abf12507b32fc8237a96977057402ebb91412"
+   },
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "monitoring rows",
+   "expected": 1116,
+   "observed": 1116,
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "reportable block-months",
+   "expected": 822,
+   "observed": 822,
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "below the cohort threshold",
+   "expected": 180,
+   "observed": 180,
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "otherwise suppressed",
+   "expected": 114,
+   "observed": 114,
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "zero-cohort blocks",
+   "expected": [
+    "X04",
+    "X13",
+    "X14",
+    "X15"
+   ],
+   "observed": [
+    "X04",
+    "X13",
+    "X14",
+    "X15"
+   ],
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "X12 cohort pixels",
+   "expected": 9,
+   "observed": 9,
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "shortlist reportable / visible",
+   "expected": "160/180",
+   "observed": "160/180",
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "age fields: age 0 exactly when reportable; otherwise age = months since previous reportable",
+   "expected": [],
+   "observed": [],
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "gaps carry no values (non-reportable rows have no NDVI/anomaly)",
+   "expected": 0,
+   "observed": 0,
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "retrospective labels (separate stream): total and reported",
+   "expected": [
+    37,
+    10
+   ],
+   "observed": [
+    37,
+    10
+   ],
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "B03 June 2021: absent at M2021-05, present at M2021-06",
+   "expected": [
+    0,
+    1
+   ],
+   "observed": [
+    0,
+    1
+   ],
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "late arrival record visible only from M2021-06",
+   "expected": [
+    false,
+    true
+   ],
+   "observed": [
+    false,
+    true
+   ],
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "CSV (rank 5 -> 2021-only): is_selected marks rank 2 only",
+   "expected": [
+    "2"
+   ],
+   "observed": [
+    "2"
+   ],
+   "ok": true,
+   "source": "after_seq1_latest.csv"
+  },
+  {
+   "check": "CSV % export: 111 rows, exact worst cases equal the bundle",
+   "expected": [
+    111,
+    []
+   ],
+   "observed": [
+    111,
+    []
+   ],
+   "ok": true,
+   "source": "after_seq1_latest.csv"
+  },
+  {
+   "check": "CSV hectare export: every plan area = pixel sum \u00d7 0.09 ha from the evidence",
+   "expected": [],
+   "observed": [],
+   "ok": true,
+   "source": "after_seq3_hectares.csv"
+  },
+  {
+   "check": "CSV hectare export: unit line present; percentage columns are named *_regret_pct",
+   "expected": true,
+   "observed": true,
+   "ok": true,
+   "source": "after_seq3_hectares.csv"
+  }
+ ]
+}

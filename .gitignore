@@ -51,6 +51,8 @@ literature/pdfs/
 !data/processed/phase6/
 # Phase 7 application: audit summary versioned; the runnable distribution and test tooling are regenerated
 !data/processed/phase7/
+# Phase 8 hash snapshots and comparison (small JSON)
+!data/processed/phase8/
 dist/
 app/e2e/node_modules/
 reports/phase7/downloads_tmp/

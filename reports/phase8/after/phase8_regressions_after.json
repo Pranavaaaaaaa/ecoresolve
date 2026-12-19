@@ -1,0 +1,1153 @@
+{
+ "label": "after",
+ "base": "http://127.0.0.1:8795",
+ "date": "2026-12-19T16:47:23.678Z",
+ "passed": 95,
+ "total": 95,
+ "requests": 292,
+ "all_loopback": true,
+ "console_errors": [
+  "after error: Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+  "after error: Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+ ],
+ "results": [
+  {
+   "name": "[map] desktop: markers fit one similarity transform (≤0.5 px)",
+   "ok": true,
+   "detail": "0.000"
+  },
+  {
+   "name": "[map] desktop: graticule intersections (pyproj) at the browser-matrix position (≤0.5 px)",
+   "ok": true,
+   "detail": "max 0.00 px over 66; visible 66"
+  },
+  {
+   "name": "[map] desktop: district vertices at (w/2+(x−cx)k, hh/2+(cy−y)k) (≤0.5 px)",
+   "ok": true,
+   "detail": "max 0.0 px over 120; visible 106"
+  },
+  {
+   "name": "[map] desktop: drawn graticule intersections and district vertices fall inside the viewport",
+   "ok": true,
+   "detail": "66 intersections, 106 district vertices"
+  },
+  {
+   "name": "[map] desktop: context layer draws visible pixels in the label-free viewport",
+   "ok": true,
+   "detail": "diff 70292 (20.93%), dark strokes 14488"
+  },
+  {
+   "name": "[map] after pan: graticule and districts stay registered (≤0.5 px)",
+   "ok": true,
+   "detail": "0.00 / 0.00"
+  },
+  {
+   "name": "[map] after zoom: graticule and districts stay registered (≤0.5 px)",
+   "ok": true,
+   "detail": "0.00 / 0.00; k 2.675e-3"
+  },
+  {
+   "name": "[map] after resize: graticule and districts stay registered (≤0.5 px)",
+   "ok": true,
+   "detail": "0.00 / 0.00"
+  },
+  {
+   "name": "[map] print map: graticule intersections fit the independent projection (≤0.5 px)",
+   "ok": true,
+   "detail": "66 points, residual 0.001"
+  },
+  {
+   "name": "[map] laptop: markers fit one similarity transform (≤0.5 px)",
+   "ok": true,
+   "detail": "0.000"
+  },
+  {
+   "name": "[map] laptop: graticule intersections (pyproj) at the browser-matrix position (≤0.5 px)",
+   "ok": true,
+   "detail": "max 0.00 px over 66; visible 66"
+  },
+  {
+   "name": "[map] laptop: district vertices at (w/2+(x−cx)k, hh/2+(cy−y)k) (≤0.5 px)",
+   "ok": true,
+   "detail": "max 0.0 px over 120; visible 108"
+  },
+  {
+   "name": "[map] laptop: drawn graticule intersections and district vertices fall inside the viewport",
+   "ok": true,
+   "detail": "66 intersections, 108 district vertices"
+  },
+  {
+   "name": "[map] laptop: context layer draws visible pixels in the label-free viewport",
+   "ok": true,
+   "detail": "diff 42989 (18.13%), dark strokes 10814"
+  },
+  {
+   "name": "[map] tablet: markers fit one similarity transform (≤0.5 px)",
+   "ok": true,
+   "detail": "0.000"
+  },
+  {
+   "name": "[map] tablet: graticule intersections (pyproj) at the browser-matrix position (≤0.5 px)",
+   "ok": true,
+   "detail": "max 0.00 px over 66; visible 66"
+  },
+  {
+   "name": "[map] tablet: district vertices at (w/2+(x−cx)k, hh/2+(cy−y)k) (≤0.5 px)",
+   "ok": true,
+   "detail": "max 0.0 px over 120; visible 108"
+  },
+  {
+   "name": "[map] tablet: drawn graticule intersections and district vertices fall inside the viewport",
+   "ok": true,
+   "detail": "66 intersections, 108 district vertices"
+  },
+  {
+   "name": "[map] tablet: context layer draws visible pixels in the label-free viewport",
+   "ok": true,
+   "detail": "diff 35316 (14.51%), dark strokes 9698"
+  },
+  {
+   "name": "[map] phone: markers fit one similarity transform (≤0.5 px)",
+   "ok": true,
+   "detail": "0.000"
+  },
+  {
+   "name": "[map] phone: graticule intersections (pyproj) at the browser-matrix position (≤0.5 px)",
+   "ok": true,
+   "detail": "max 0.00 px over 66; visible 66"
+  },
+  {
+   "name": "[map] phone: district vertices at (w/2+(x−cx)k, hh/2+(cy−y)k) (≤0.5 px)",
+   "ok": true,
+   "detail": "max 0.0 px over 120; visible 108"
+  },
+  {
+   "name": "[map] phone: drawn graticule intersections and district vertices fall inside the viewport",
+   "ok": true,
+   "detail": "66 intersections, 108 district vertices"
+  },
+  {
+   "name": "[map] phone: context layer draws visible pixels in the label-free viewport",
+   "ok": true,
+   "detail": "diff 24452 (33.84%), dark strokes 7660"
+  },
+  {
+   "name": "[map] phone: no marker or label under a map control at fit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[map] phone: active overlay product, year and radius legible (not clipped)",
+   "ok": true,
+   "detail": "X05 · Chitradurga Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined) · Zoom to X05 (Block button) to  | selected-option text clipped: false"
+  },
+  {
+   "name": "[map] phone: Zoom to Block X05 fills about 60% (50–75%) of the shorter unobstructed side, inside and clear of controls",
+   "ok": true,
+   "detail": "side 160 px = 57% of 283 px (stage 390×392)"
+  },
+  {
+   "name": "[map] phone: X05 overlay drawn in the footprint at block zoom",
+   "ok": true,
+   "detail": "Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined) · Shown on X05. definite undetermined (label tie) "
+  },
+  {
+   "name": "[map] phone: Zoom to Block X13 fills about 60% (50–75%) of the shorter unobstructed side, inside and clear of controls",
+   "ok": true,
+   "detail": "side 160 px = 57% of 283 px (stage 390×392)"
+  },
+  {
+   "name": "[map] phone: X13 overlay drawn in the footprint at block zoom",
+   "ok": true,
+   "detail": "Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined) · Shown on X13. definite undetermined (label tie) "
+  },
+  {
+   "name": "[map] phone: footprint coordinates wrap; no internal clipping in the evidence panel",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[map] phone: the first decision is on the first screen",
+   "ok": true,
+   "detail": "242.578125"
+  },
+  {
+   "name": "[map] tablet: no marker or label under a map control at fit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[map] tablet: active overlay product, year and radius legible (not clipped)",
+   "ok": true,
+   "detail": "X05 · Chitradurga Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined) · Zoom to X05 (Block button) to  | selected-option text clipped: false"
+  },
+  {
+   "name": "[map] tablet: Zoom to Block X05 fills about 60% (50–75%) of the shorter unobstructed side, inside and clear of controls",
+   "ok": true,
+   "detail": "side 236 px = 56% of 423 px (stage 820×477)"
+  },
+  {
+   "name": "[map] tablet: X05 overlay drawn in the footprint at block zoom",
+   "ok": true,
+   "detail": "Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined) · Shown on X05. definite undetermined (label tie) "
+  },
+  {
+   "name": "[map] tablet: Zoom to Block X13 fills about 60% (50–75%) of the shorter unobstructed side, inside and clear of controls",
+   "ok": true,
+   "detail": "side 246 px = 58% of 423 px (stage 820×477)"
+  },
+  {
+   "name": "[map] tablet: X13 overlay drawn in the footprint at block zoom",
+   "ok": true,
+   "detail": "Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined) · Shown on X13. definite undetermined (label tie) "
+  },
+  {
+   "name": "[map] laptop: no marker or label under a map control at fit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[map] laptop: active overlay product, year and radius legible (not clipped)",
+   "ok": true,
+   "detail": "X05 · Chitradurga Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined) · Zoom to X05 (Block button) to  | selected-option text clipped: false"
+  },
+  {
+   "name": "[map] laptop: Zoom to Block X05 fills about 60% (50–75%) of the shorter unobstructed side, inside and clear of controls",
+   "ok": true,
+   "detail": "side 263 px = 58% of 450 px (stage 730×504)"
+  },
+  {
+   "name": "[map] laptop: X05 overlay drawn in the footprint at block zoom",
+   "ok": true,
+   "detail": "Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined) · Shown on X05. definite undetermined (label tie) "
+  },
+  {
+   "name": "[map] laptop: Zoom to Block X13 fills about 60% (50–75%) of the shorter unobstructed side, inside and clear of controls",
+   "ok": true,
+   "detail": "side 263 px = 58% of 450 px (stage 730×504)"
+  },
+  {
+   "name": "[map] laptop: X13 overlay drawn in the footprint at block zoom",
+   "ok": true,
+   "detail": "Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined) · Shown on X13. definite undetermined (label tie) "
+  },
+  {
+   "name": "[map] desktop: no marker or label under a map control at fit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[map] desktop: active overlay product, year and radius legible (not clipped)",
+   "ok": true,
+   "detail": "X05 · Chitradurga Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined) · Zoom to X05 (Block button) to  | selected-option text clipped: false"
+  },
+  {
+   "name": "[map] desktop: Zoom to Block X05 fills about 60% (50–75%) of the shorter unobstructed side, inside and clear of controls",
+   "ok": true,
+   "detail": "side 342 px = 59% of 582 px (stage 769×636)"
+  },
+  {
+   "name": "[map] desktop: X05 overlay drawn in the footprint at block zoom",
+   "ok": true,
+   "detail": "Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined) · Shown on X05. definite undetermined (label tie) "
+  },
+  {
+   "name": "[map] desktop: Zoom to Block X13 fills about 60% (50–75%) of the shorter unobstructed side, inside and clear of controls",
+   "ok": true,
+   "detail": "side 342 px = 59% of 582 px (stage 769×636)"
+  },
+  {
+   "name": "[map] desktop: X13 overlay drawn in the footprint at block zoom",
+   "ok": true,
+   "detail": "Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined) · Shown on X13. definite undetermined (label tie) "
+  },
+  {
+   "name": "[map] overlay: stale X05 image removed immediately on change; loading state shown",
+   "ok": true,
+   "detail": "true 0 Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined) · Loading for X13…"
+  },
+  {
+   "name": "[map] overlay: delayed layer arrives for the new block",
+   "ok": true,
+   "detail": "Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined) · Shown on X13. definite undetermined (label tie) "
+  },
+  {
+   "name": "[map] overlay: failed layer gives an explicit message and no blank image",
+   "ok": true,
+   "detail": "Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined) · Could not load this layer for X13: Could not load data/grids/B/X13.j"
+  },
+  {
+   "name": "[map] keyboard: a labelled block picker on the map lists all 31 blocks grouped by district",
+   "ok": true,
+   "detail": "{\"lab\":\"Go to blockChoose…X10 · BellaryX16 · BellaryB04 · ChikkaballapuraB05 · ChikkaballapuraB06 · ChikkaballapuraB07 · ChikkaballapuraB10 · ChikkaballapuraB11 · ChikkaballapuraX17 · ChikkaballapuraX01 · ChitradurgaX02 · ChitradurgaX04 · ChitradurgaX05 · ChitradurgaX08 · GulbargaX09 · GulbargaX13 · GulbargaX14 · GulbargaX15 · GulbargaB00 · KolarB01 · KolarB02 · KolarB03 · KolarB08 · KolarB09 · KolarX18 · KolarX11 · KoppalX12 · KoppalX00 · TumkurX03 · TumkurX06 · TumkurX07 · Tumkur\",\"n\":32,\"groups\":[\"Bellary\",\"Chikkaballapura\",\"Chitradurga\",\"Gulbarga\",\"Kolar\",\"Koppal\",\"Tumkur\"]}"
+  },
+  {
+   "name": "[map] keyboard: focus stays on a visible control after the panel re-renders",
+   "ok": true,
+   "detail": "{\"tag\":\"H1\",\"txt\":\"2021-only view: X13 would replace X05\",\"inPanel\":true,\"visible\":true}"
+  },
+  {
+   "name": "[sel] seq 1: rank 5 then 2021-only shows X05 → X13",
+   "ok": true,
+   "detail": "Keep all five vs X05 → X13 "
+  },
+  {
+   "name": "[sel] seq 1: highlighted row is the shown plan (rank 2)",
+   "ok": true,
+   "detail": "[\"2\"]"
+  },
+  {
+   "name": "[sel] seq 1: map marks X05 out and X13 in",
+   "ok": true,
+   "detail": "X05 / X13"
+  },
+  {
+   "name": "[sel] seq 1: downloaded CSV is_selected = the shown plan only",
+   "ok": true,
+   "detail": "[\"2:X05->X13\"]"
+  },
+  {
+   "name": "[sel] seq 1: printable brief compares the same plan",
+   "ok": true,
+   "detail": "[\"Scenario\",\"Keep all five\",\"X05 → X13\"]"
+  },
+  {
+   "name": "[sel] seq 2: decision view names X05 → X13 and the map proposes X13",
+   "ok": true,
+   "detail": "best single swap, X05 → X13 / X13"
+  },
+  {
+   "name": "[sel] seq 2: brief table comparator = comparator of its difference statement",
+   "ok": true,
+   "detail": "table X05→X13 vs statement X05→X13"
+  },
+  {
+   "name": "[sel] seq 2: brief from Decision never pairs the X13 statement with an X16 table",
+   "ok": true,
+   "detail": "X05 → X13 | Keeping is 3.09 pp better than the compared plan (X05 → X13) in the worst case."
+  },
+  {
+   "name": "[sel] seq 2: CSV from Decision marks the comparator shown on screen (rank 2)",
+   "ok": true,
+   "detail": "[\"2:X05->X13\"]"
+  },
+  {
+   "name": "[sel] seq 3: filter hiding the comparator says so explicitly",
+   "ok": true,
+   "detail": "Keep all five vs X05 → X10 "
+  },
+  {
+   "name": "[sel] seq 3: no unrelated row is marked when the comparator is hidden",
+   "ok": true,
+   "detail": " / "
+  },
+  {
+   "name": "[sel] seq 3: CSV exports exactly the visible rows",
+   "ok": true,
+   "detail": "22 vs 22"
+  },
+  {
+   "name": "[sel] seq 3: CSV header states the comparator and that it is hidden",
+   "ok": true,
+   "detail": "# ECORESOLVE 7.0.1 · data 7.0.0 · historical research prototype; field verification unknown | # export: comparison table, 22 of 111 plans visible (filters: out=X06, in=any; sort=rank asc); units: percent regret | # stage: B_wc2021 (Stage B: WorldCover 2021 v200 revealed) | # replay order: Replay ord"
+  },
+  {
+   "name": "[sel] seq 3: sorting keeps the comparator marked (rank 7) and CSV follows the visible order",
+   "ok": true,
+   "detail": "7 / first 111,110,109"
+  },
+  {
+   "name": "[sel] seq 3: hectares view exports hectare columns; any % columns are labelled as regret",
+   "ok": true,
+   "detail": "rank,blocks,out,in,is_kept_plan,is_selected,glcluc_60m_plan_area_ha,glcluc_60m_best_five_area_ha,glcluc_120m_plan_area_ha,glcluc_120m_best_five_area_ha,wc2020_60m_plan_area_ha,wc2020_60m_best_five_area_ha,wc2020_120m_plan_area_ha,wc2020_120m_best_five_area_ha,wc2021_60m_plan_area_min_ha,wc2021_60m_p"
+  },
+  {
+   "name": "[sel] seq 3: hectare chart visible on screen",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[sel] seq 3: simulation screen, CSV and print all say SIMULATED",
+   "ok": true,
+   "detail": "ecoresolve_B_wc2021_SIMULATED_x05_unavailable.csv"
+  },
+  {
+   "name": "[sel] seq 3: reset ends the simulation and restores the real view",
+   "ok": true,
+   "detail": "#v=compare&s=B_wc2021&alt=7&pref=latest&u=ha"
+  },
+  {
+   "name": "[print] S00_archive: no eligibility, decision or later-map legend before selection",
+   "ok": true,
+   "detail": "Map: block centres (symbols not to scale), generalised district outlines (geoBoundaries ADM2, ODbL; context only, not official boundaries), 0.5° graticule, grid"
+  },
+  {
+   "name": "[print] S00_archive: replay order stated as a convention",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[print] M2021-06: no eligibility, decision or later-map legend before selection",
+   "ok": true,
+   "detail": "Map: block centres (symbols not to scale), generalised district outlines (geoBoundaries ADM2, ODbL; context only, not official boundaries), 0.5° graticule, grid"
+  },
+  {
+   "name": "[print] M2021-06: replay order stated as a convention",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[print] Stage A: no later-map content",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[print] A_design_maps: replay order stated as a convention",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[print] B_wc2021: replay order stated as a convention",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[race] B→archive→A: final screen is Stage A in picker and panel",
+   "ok": true,
+   "detail": "{\"t\":4285.39999999851,\"pick\":\"A_design_maps\",\"panel\":\"A_design_maps\",\"busy\":false,\"laterText\":false,\"proposedOnMap\":false}"
+  },
+  {
+   "name": "[race] B→archive→A: no frame shows Stage-B decisions or 2021 content",
+   "ok": true,
+   "detail": "0 frames"
+  },
+  {
+   "name": "[race] B→archive→A: picker and panel never disagree outside a marked loading state",
+   "ok": true,
+   "detail": "\"\""
+  },
+  {
+   "name": "[race] B→archive→A: CSV after settling is for Stage A",
+   "ok": true,
+   "detail": "# stage: A_design_maps (Stage A: GLCLUC 2020 and WorldCover 2020 v100 in hand)"
+  },
+  {
+   "name": "[race] failed stage request: explicit message, previous stage kept in the controls",
+   "ok": true,
+   "detail": "M2020-01 | Could not load Stage A · design maps. Could not load data/stages/A_design_maps.json (HTTP 503). Rebuild the data or re-extract the distribution. Still showing e"
+  },
+  {
+   "name": "[race] failed stage request then success: Stage A loads on retry",
+   "ok": true,
+   "detail": "STAGE A · DESIGN MAPS IN HAND\n\nPlan: survey these five blocks\nB03\nX05\nX06\nX07\nX17\n\nFrom GLCLUC 2020 "
+  },
+  {
+   "name": "[race] backwards during playback: playback stops and the earlier stage stays",
+   "ok": true,
+   "detail": "{\"t\":6053.39999999851,\"pick\":\"M2022-09\",\"panel\":\"M2022-09\",\"busy\":false,\"laterText\":false,\"proposedOnMap\":false}"
+  },
+  {
+   "name": "[race] play from the last stage restarts at the archive without later content",
+   "ok": true,
+   "detail": "{\"pick\":\"S00_archive\",\"panel\":\"ARCHIVE · BEFORE THE REPLAY WINDOW\\n\\nNo survey plan exists yet at this stage\\n\\nIn \"}"
+  },
+  {
+   "name": "[race] print during playback pauses on a stable snapshot",
+   "ok": true,
+   "detail": "{\"s1\":{\"pick\":\"M2020-01\",\"playing\":false,\"brief\":\"M2020-01\"},\"s2\":\"M2020-01\"}"
+  },
+  {
+   "name": "[race] CSV and print are blocked while a stage is loading",
+   "ok": true,
+   "detail": "{\"csv\":true,\"brief\":true,\"pick\":\"B_wc2021\"}"
+  },
+  {
+   "name": "[race] late 2021 overlay response after returning to Stage A is discarded",
+   "ok": true,
+   "detail": "Go to block Choose… X10 · Bellary X16 · Bellary B04 · Chikkaballapura B05 · Chikkaballapura B06 · Chikkaballapura B07 · "
+  },
+  {
+   "name": "[race] invalid future deep link at the archive is sanitised and shows nothing later",
+   "ok": true,
+   "detail": "#v=compare&s=S00_archive"
+  },
+  {
+   "name": "[race] B03 June 2021: not yet observed at 2021-05, reported at 2021-06",
+   "ok": true,
+   "detail": "2021-06: not yet observed at this stage | 2021-06: reported, 470 of 638 valid"
+  },
+  {
+   "name": "[net] every request went to the loopback app",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[net] no console errors other than the deliberately injected failures",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "observations": {
+  "browser": "chrome.exe Chrome/158.0.8127.108",
+  "health": {
+   "status": "ok",
+   "app_version": "7.0.1",
+   "data_version": "7.0.0",
+   "problems": []
+  },
+  "geometry_fit_desktop": {
+   "W": 769.21875,
+   "H": 654.0625,
+   "k": 0.0010449810606060605,
+   "a": -387.49514204545443,
+   "b": 2063.4622727272726,
+   "markerResid": 3.595093471822542e-13,
+   "nGrat": 66,
+   "gratMaxErr": 0.0013065799343138563,
+   "gratVisible": 66,
+   "gratVisibleMaxErr": 0.0013065799343138563,
+   "nDist": 120,
+   "distMaxErr": 0.0003721808981110187,
+   "distVisible": 106,
+   "sampleGrat": [
+    {
+     "lon": 75.5,
+     "lat": 12.5,
+     "obs": [
+      191.76712418789225,
+      619.4075242497981
+     ],
+     "exp": [
+      191.7669098241775,
+      619.4082088625319
+     ],
+     "err": 0.0007173885957926483,
+     "visible": true
+    },
+    {
+     "lon": 75.5,
+     "lat": 13,
+     "obs": [
+      191.65580479940309,
+      561.6263735072505
+     ],
+     "exp": [
+      191.6556237472309,
+      561.6270465440994
+     ],
+     "err": 0.0006969637644728321,
+     "visible": true
+    },
+    {
+     "lon": 75.5,
+     "lat": 13.5,
+     "obs": [
+      191.53974080740943,
+      503.84313575267925
+     ],
+     "exp": [
+      191.54004567130409,
+      503.84368081569573
+     ],
+     "err": 0.0006245283710193854,
+     "visible": true
+    }
+   ],
+   "sampleDist": [
+    {
+     "obs": [
+      579.9484302401543,
+      304.85287784039974
+     ],
+     "exp": [
+      579.9483238636365,
+      304.8531960227274
+     ],
+     "err": 0.0003354936022742893,
+     "visible": true
+    },
+    {
+     "obs": [
+      558.0456246733665,
+      248.20444798469543
+     ],
+     "exp": [
+      558.0455208333333,
+      248.20477272727294
+     ],
+     "err": 0.0003409406020878008,
+     "visible": true
+    }
+   ],
+   "transform": "translate(-387.4951420454546 2063.4622727272726) scale(0.0010449810606060607)"
+  },
+  "pixels_fit_desktop": {
+   "w": 629,
+   "h": 534,
+   "diff": 70292,
+   "dark": 14488,
+   "frac": 0.2092733844220956
+  },
+  "print_geometry": {
+   "n": 66,
+   "k": 0.0007954542715441629,
+   "resid": 0.0005663333501765278
+  },
+  "brief_svg_paths": 90,
+  "geometry_fit_laptop": {
+   "W": 729.640625,
+   "H": 522.0625,
+   "k": 0.0007949810606060604,
+   "a": -223.20420454545427,
+   "b": 1576.0222727272724,
+   "markerResid": 2.799213746640164e-13,
+   "nGrat": 66,
+   "gratMaxErr": 0.0008072612281205846,
+   "gratVisible": 66,
+   "gratVisibleMaxErr": 0.0008072612281205846,
+   "nDist": 120,
+   "distMaxErr": 0.00004050640767226004,
+   "distVisible": 108,
+   "sampleGrat": [
+    {
+     "lon": 75.5,
+     "lat": 12.5,
+     "obs": [
+      217.47598980097837,
+      477.4416374221794
+     ],
+     "exp": [
+      217.47589744326882,
+      477.4419495605757
+     ],
+     "err": 0.00032551547579483806,
+     "visible": true
+    },
+    {
+     "lon": 75.5,
+     "lat": 13,
+     "obs": [
+      217.39130234149684,
+      433.48398612064557
+     ],
+     "exp": [
+      217.3912353122342,
+      433.48428235049505
+     ],
+     "err": 0.0003037186951373857,
+     "visible": true
+    },
+    {
+     "lon": 75.5,
+     "lat": 13.5,
+     "obs": [
+      217.30300537227492,
+      389.5247471015666
+     ],
+     "exp": [
+      217.30330799484358,
+      389.524938871569
+     ],
+     "err": 0.0003582682694296682,
+     "visible": true
+    }
+   ],
+   "sampleDist": [
+    {
+     "obs": [
+      512.7892238562927,
+      238.14070131327026
+     ],
+     "exp": [
+      512.7892613636363,
+      238.1406960227273
+     ],
+     "err": 0.00003787863084259075,
+     "visible": true
+    },
+    {
+     "obs": [
+      496.126421588473,
+      195.0447799898684
+     ],
+     "exp": [
+      496.12645833333335,
+      195.04477272727286
+     ],
+     "err": 0.000037455707900178465,
+     "visible": true
+    }
+   ],
+   "transform": "translate(-223.20420454545456 1576.0222727272726) scale(0.0007949810606060606)"
+  },
+  "pixels_fit_laptop": {
+   "w": 590,
+   "h": 402,
+   "diff": 42989,
+   "dark": 10814,
+   "frac": 0.1812505270258875
+  },
+  "geometry_fit_tablet": {
+   "W": 820,
+   "H": 478.15625,
+   "k": 0.0007118252840909089,
+   "a": -116.79525568181799,
+   "b": 1413.888465909091,
+   "markerResid": 6.075867510853627e-13,
+   "nGrat": 66,
+   "gratMaxErr": 0.0007997606800399766,
+   "gratVisible": 66,
+   "gratVisibleMaxErr": 0.0007997606800399766,
+   "nDist": 120,
+   "distMaxErr": 0.00012969440167933625,
+   "distVisible": 108,
+   "sampleGrat": [
+    {
+     "lon": 75.5,
+     "lat": 12.5,
+     "obs": [
+      277.78941378298947,
+      430.2203195218183
+     ],
+     "exp": [
+      277.789287693582,
+      430.22069143575425
+     ],
+     "err": 0.0003927066518846648,
+     "visible": true
+    },
+    {
+     "lon": 75.5,
+     "lat": 13,
+     "obs": [
+      277.7135847044298,
+      390.86067626118563
+     ],
+     "exp": [
+      277.7134813021322,
+      390.86103810522707
+     ],
+     "err": 0.0003763285073892632,
+     "visible": true
+    },
+    {
+     "lon": 75.5,
+     "lat": 13.5,
+     "obs": [
+      277.63452367394547,
+      351.49961135962553
+     ],
+     "exp": [
+      277.63475126593084,
+      351.4998838451734
+     ],
+     "err": 0.0003550302601043866,
+     "visible": true
+    }
+   ],
+   "sampleDist": [
+    {
+     "obs": [
+      542.212630183436,
+      215.95046664518304
+     ],
+     "exp": [
+      542.2125923295455,
+      215.9505770596595
+     ],
+     "err": 0.00011672306386758163,
+     "visible": true
+    },
+    {
+     "obs": [
+      527.292771329172,
+      177.36241566762328
+     ],
+     "exp": [
+      527.292734375,
+      177.3625284090915
+     ],
+     "err": 0.00011864337100156486,
+     "visible": true
+    }
+   ],
+   "transform": "translate(-116.79525568181828 1413.888465909091) scale(0.0007118252840909091)"
+  },
+  "pixels_fit_tablet": {
+   "w": 680,
+   "h": 358,
+   "diff": 35316,
+   "dark": 9698,
+   "frac": 0.14507065395990798
+  },
+  "geometry_fit_phone": {
+   "W": 390,
+   "H": 408.671875,
+   "k": 0.0005861150568181818,
+   "a": -239.04480113636362,
+   "b": 1168.7836931818183,
+   "markerResid": 2.2737367544323206e-13,
+   "nGrat": 66,
+   "gratMaxErr": 0.0006584417375392322,
+   "gratVisible": 66,
+   "gratVisibleMaxErr": 0.0006584417375392322,
+   "nDist": 120,
+   "distMaxErr": 0.00012970636729757307,
+   "distVisible": 108,
+   "sampleGrat": [
+    {
+     "lon": 75.5,
+     "lat": 12.5,
+     "obs": [
+      85.85518786375064,
+      358.83394061240665
+     ],
+     "exp": [
+      85.85506857732952,
+      358.8342485481227
+     ],
+     "err": 0.0003302327292493325,
+     "visible": true
+    },
+    {
+     "lon": 75.5,
+     "lat": 13,
+     "obs": [
+      85.79275039854309,
+      326.4253131656832
+     ],
+     "exp": [
+      85.79264979504569,
+      326.4256140646929
+     ],
+     "err": 0.000317271615109777,
+     "visible": true
+    },
+    {
+     "lon": 75.5,
+     "lat": 13.5,
+     "obs": [
+      85.72765175256313,
+      294.01551514353355
+     ],
+     "exp": [
+      85.72782369140367,
+      294.0157437198594
+     ],
+     "err": 0.0002860246521407964,
+     "visible": true
+    }
+   ],
+   "sampleDist": [
+    {
+     "obs": [
+      303.5805735294707,
+      182.40470346307848
+     ],
+     "exp": [
+      303.5805184659091,
+      182.40480291193205
+     ],
+     "err": 0.00011367528444616593,
+     "visible": true
+    },
+    {
+     "obs": [
+      291.29560072207823,
+      150.631403086707
+     ],
+     "exp": [
+      291.295546875,
+      150.63150568181834
+     ],
+     "err": 0.00011586744454082679,
+     "visible": true
+    }
+   ],
+   "transform": "translate(-239.04480113636362 1168.7836931818183) scale(0.0005861150568181818)"
+  },
+  "pixels_fit_phone": {
+   "w": 250,
+   "h": 289,
+   "diff": 24452,
+   "dark": 7660,
+   "frac": 0.33843598615916953
+  },
+  "usability_phone": {
+   "hits": [],
+   "layTxt": "X05 · Chitradurga Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined) · Zoom to X05 (Block button) to see the 30 m cells.\ndefinite\nundetermined (label tie)\noutside map support definite\nundetermined (label tie)\noutside map support",
+   "clipped": [],
+   "selClipped": false
+  },
+  "zoom_phone_X05": {
+   "side": 160.43438720703125,
+   "stageW": 390,
+   "stageH": 391.546875,
+   "uw": 283.390625,
+   "uh": 340.34375,
+   "image": true,
+   "inside": true,
+   "underControl": false,
+   "status": "Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined) · Shown on X05. definite undetermined (label tie) outside map support"
+  },
+  "zoom_phone_X13": {
+   "side": 160.43438720703125,
+   "stageW": 390,
+   "stageH": 391.546875,
+   "uw": 283.390625,
+   "uh": 340.34375,
+   "image": true,
+   "inside": true,
+   "underControl": false,
+   "status": "Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined) · Shown on X13. definite undetermined (label tie) outside map support"
+  },
+  "usability_tablet": {
+   "hits": [],
+   "layTxt": "X05 · Chitradurga Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined) · Zoom to X05 (Block button) to see the 30 m cells.\ndefinite\nundetermined (label tie)\noutside map support definite\nundetermined (label tie)\noutside map support",
+   "clipped": [],
+   "selClipped": false
+  },
+  "zoom_tablet_X05": {
+   "side": 236.42816162109375,
+   "stageW": 820,
+   "stageH": 476.890625,
+   "uw": 706.015625,
+   "uh": 422.578125,
+   "image": true,
+   "inside": true,
+   "underControl": false,
+   "status": "Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined) · Shown on X05. definite undetermined (label tie) outside map support"
+  },
+  "zoom_tablet_X13": {
+   "side": 246.34689331054688,
+   "stageW": 820,
+   "stageH": 476.890625,
+   "uw": 706.015625,
+   "uh": 422.578125,
+   "image": true,
+   "inside": true,
+   "underControl": false,
+   "status": "Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined) · Shown on X13. definite undetermined (label tie) outside map support"
+  },
+  "usability_laptop": {
+   "hits": [],
+   "layTxt": "X05 · Chitradurga Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined) · Zoom to X05 (Block button) to see the 30 m cells.\ndefinite\nundetermined (label tie)\noutside map support definite\nundetermined (label tie)\noutside map support",
+   "clipped": [],
+   "selClipped": false
+  },
+  "zoom_laptop_X05": {
+   "side": 262.7718505859375,
+   "stageW": 729.640625,
+   "stageH": 504.265625,
+   "uw": 615.65625,
+   "uh": 449.953125,
+   "image": true,
+   "inside": true,
+   "underControl": false,
+   "status": "Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined) · Shown on X05. definite undetermined (label tie) outside map support"
+  },
+  "zoom_laptop_X13": {
+   "side": 262.7718505859375,
+   "stageW": 729.640625,
+   "stageH": 504.265625,
+   "uw": 615.65625,
+   "uh": 449.953125,
+   "image": true,
+   "inside": true,
+   "underControl": false,
+   "status": "Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined) · Shown on X13. definite undetermined (label tie) outside map support"
+  },
+  "usability_desktop": {
+   "hits": [],
+   "layTxt": "X05 · Chitradurga Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined) · Zoom to X05 (Block button) to see the 30 m cells.\ndefinite\nundetermined (label tie)\noutside map support definite\nundetermined (label tie)\noutside map support",
+   "clipped": [],
+   "selClipped": false
+  },
+  "zoom_desktop_X05": {
+   "side": 341.9718933105469,
+   "stageW": 769.21875,
+   "stageH": 636.265625,
+   "uw": 655.234375,
+   "uh": 581.953125,
+   "image": true,
+   "inside": true,
+   "underControl": false,
+   "status": "Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined) · Shown on X05. definite undetermined (label tie) outside map support"
+  },
+  "zoom_desktop_X13": {
+   "side": 341.9718933105469,
+   "stageW": 769.21875,
+   "stageH": 636.265625,
+   "uw": 655.234375,
+   "uh": 581.953125,
+   "image": true,
+   "inside": true,
+   "underControl": false,
+   "status": "Crop–tree proximity, WorldCover 2021 · 60 m (definite + undetermined) · Shown on X13. definite undetermined (label tie) outside map support"
+  },
+  "seq1_rank5_then_2021only": {
+   "after_rank5": true,
+   "headline": "Keep all five vs X05 → X13 ",
+   "highlighted": [
+    "2"
+   ],
+   "map_out": [
+    "X05"
+   ],
+   "map_proposed": [
+    "X13"
+   ],
+   "csv_is_selected": [
+    "2:X05->X13"
+   ],
+   "brief_columns": [
+    "Scenario",
+    "Keep all five",
+    "X05 → X13"
+   ]
+  },
+  "seq2_rank5_then_decision": {
+   "decision_mentions": "best single swap, X05 → X13",
+   "map_proposed": [
+    "X13"
+   ],
+   "csv_is_selected": [
+    "2:X05->X13"
+   ],
+   "brief_columns": [
+    "Scenario",
+    "Keep all five",
+    "X05 → X13"
+   ],
+   "brief_difference": "Keeping is 3.09 pp better than the compared plan (X05 → X13) in the worst case."
+  },
+  "seq3_rank7_filter_out_X06": {
+   "comparator": "Keep all five vs X05 → X10 ",
+   "visible_rows": 22,
+   "highlighted": [],
+   "explicit_note": true,
+   "csv_rows": 22,
+   "csv_is_selected": [],
+   "csv_meta": [
+    "# ECORESOLVE 7.0.1 · data 7.0.0 · historical research prototype; field verification unknown",
+    "# export: comparison table, 22 of 111 plans visible (filters: out=X06, in=any; sort=rank asc); units: percent regret",
+    "# stage: B_wc2021 (Stage B: WorldCover 2021 v200 revealed)",
+    "# replay order: Replay order is a stated convention: explicit replay stage; release date not verified. Actual product availability dates are not known for every source and are not used to schedule the replay.",
+    "# scenario: six-scenario rule (default)",
+    "# state hash: 08b86e6f4ca3b96fb94b91a2a37abf12507b32fc8237a96977057402ebb91412",
+    "# recommended: Keep all five (six-scenario rule): B03 X05 X06 X07 X17 (rank 1)",
+    "# comparator: rank 7, X05 → X10 (Selected in Compare); NOT among the exported rows (hidden by the current filter); no row is marked",
+    "# units: percent regret. Regret is the share of mapped crop–tree proximity that a five-block plan misses, compared with the best five blocks for the same map and radius. Lower is better. It is not a probability and not a cost. 2021 values are conservative ranges over incomplete labels, not confidence intervals."
+   ]
+  },
+  "seq3_more": {
+   "latest_highlighted": [
+    "2"
+   ],
+   "after_reset_hash": "#v=compare&s=B_wc2021&alt=7&pref=latest&u=ha",
+   "hectare_columns": [
+    "rank",
+    "blocks",
+    "out",
+    "in",
+    "is_kept_plan",
+    "is_selected",
+    "glcluc_60m_plan_area_ha",
+    "glcluc_60m_best_five_area_ha",
+    "glcluc_120m_plan_area_ha",
+    "glcluc_120m_best_five_area_ha",
+    "wc2020_60m_plan_area_ha",
+    "wc2020_60m_best_five_area_ha",
+    "wc2020_120m_plan_area_ha",
+    "wc2020_120m_best_five_area_ha",
+    "wc2021_60m_plan_area_min_ha",
+    "wc2021_60m_plan_area_max_ha",
+    "wc2021_60m_best_five_area_min_ha",
+    "wc2021_60m_best_five_area_max_ha",
+    "wc2021_120m_plan_area_min_ha",
+    "wc2021_120m_plan_area_max_ha",
+    "wc2021_120m_best_five_area_min_ha",
+    "wc2021_120m_best_five_area_max_ha",
+    "worst_case_regret_pct",
+    "worst_case_regret_exact",
+    "mean_regret_pct",
+    "limiting_scenario"
+   ]
+  },
+  "brief_S00_archive": {
+   "future_terms": false,
+   "len": 2384
+  },
+  "brief_M2021-06": {
+   "future_terms": false,
+   "len": 2360
+  },
+  "brief_A_design_maps": {
+   "future_terms": true,
+   "len": 2861
+  },
+  "brief_B_wc2021": {
+   "future_terms": true,
+   "len": 3782
+  },
+  "race_B_archive_A": {
+   "frames": 168,
+   "final": {
+    "t": 4285.39999999851,
+    "pick": "A_design_maps",
+    "panel": "A_design_maps",
+    "busy": false,
+    "laterText": false,
+    "proposedOnMap": false
+   },
+   "leak_frames": 0,
+   "mismatch_frames": 0,
+   "first_mismatch": null,
+   "csv_stage": "# stage: A_design_maps (Stage A: GLCLUC 2020 and WorldCover 2020 v100 in hand)"
+  },
+  "race_fail_then_success": {
+   "after_fail": "Could not load Stage A · design maps. Could not load data/stages/A_design_maps.json (HTTP 503). Rebuild the data or re-extract the distribution. Still showing end of 2020-01; nothing was changed. Try ",
+   "pick_after_fail": "M2020-01",
+   "after_retry": "STAGE A · DESIGN MAPS IN HAND\n\nPlan: survey these five blocks\nB03\nX05\nX06\nX07\nX17\n\nFrom GLCLUC 2020 and WorldCover 2020 "
+  },
+  "race_backwards_playback": {
+   "final": {
+    "t": 6053.39999999851,
+    "pick": "M2022-09",
+    "panel": "M2022-09",
+    "busy": false,
+    "laterText": false,
+    "proposedOnMap": false
+   },
+   "playing": false,
+   "frames": 274
+  },
+  "print_during_playback": {
+   "s1": {
+    "pick": "M2020-01",
+    "playing": false,
+    "brief": "M2020-01"
+   },
+   "s2": "M2020-01"
+  },
+  "csv_while_loading": {
+   "state": {
+    "csv": true,
+    "brief": true,
+    "pick": "B_wc2021"
+   }
+  },
+  "late_overlay": {
+   "pick": "A_design_maps",
+   "layer": "Go to block Choose… X10 · Bellary X16 · Bellary B04 · Chikkaballapura B05 · Chikkaballapura B06 · Chikkaballapura B07 · Chikkaballapura B10 · Chikkaballapura B11 · Chikkaballapura X17 · Chikkaballapura X01 · Chitradurga X02 · Chitradurga X04 · Chitradurga X05 · Chitradurga X08 · Gulbarga X09 · Gulbarga X13 · Gulbarga X14 · Gulbarga X15 · Gulbarga B00 · Kolar B01 · Kolar B02 · Kolar B03 · Kolar B08 · Kolar B09 · Kolar X18 · Kolar X11 · Koppal X12 · Koppal X00 · Tumkur X03 · Tumkur X06 · Tumkur X07 · Tumkur Overlay Auto · Proximity · WorldCover 2020 · 60 m None Tall-tree cohort · GLCLUC 2015 Land cover · GLCLUC 2020 Land cover · WorldCover 2020 Proximity · WorldCover 2020 · 60 m Proximity · WorldCover 2020 · 120 m Proximity · GLCLUC 2020 · 60 m Crop–tree proximity, WorldCover 2020 · 60 m · Zoom to X05 (Block button) to see the 30 m cells. marked 30 m pixel outside map support",
+   "legend": "Kept survey block\nEligible, not in plan\nExcluded\nGraticule (0.5°)\nDistrict with blocks (context)\nSymbols mark block centres and are not to scale; zoom in to see the true 1.92 km footprints, with the chosen 30 m overlay on the selected block (black = marked pixel, amber = undetermined, grey = outside map support). Drag to pan, scroll or +/− to zoom. District outlines: geoBoundaries IND ADM2 (2021), simplified, ODbL 1.0 (© geoBoundaries contributors). Generalised context only; not an official boundary."
+  },
+  "deep_link_invalid": {
+   "hash": "#v=compare&s=S00_archive"
+  },
+  "b03_late_arrival": {
+   "before": "2021-06: not yet observed at this stage",
+   "after": "2021-06: reported, 470 of 638 valid"
+  }
+ }
+}
