@@ -297,9 +297,9 @@ The evidence:
 - `src/ecoresolve/recovery/endpoints.py`, `src/ecoresolve/recovery/trajectory.py`;
 - `scripts/phase2c_*.py`.
 
-**Progress files:** PROJECT_STATUS, TASKS, BLOCKERS (B-13, B-14), DECISIONS (D-027…D-032), CHANGELOG.
+**Progress files:** PROJECT_STATUS, TASKS, BLOCKERS (B-13, B-14), DECISIONS (D-027…D-033), CHANGELOG.
 
 **Git commits (local only, not pushed):**
 - **109b103**: protocol and manifest freeze, lock audit;
-- the results commit follows (its id is recorded in CHANGELOG once created);
+- **2cf2726**: Phase-2C results, reports, code and tests;
 - earlier: 75f9cee, 89f250d, 778d1f8 (Phase 2B).

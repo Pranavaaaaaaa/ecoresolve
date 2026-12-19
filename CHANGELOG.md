@@ -82,3 +82,5 @@
 - Taluk/zone mapping (`scripts/phase2c_taluk_mapping.py`; Revenue/KSNDMC Table 1; D-031).
 - Global Option A: 17 undetermined cells re-screened (native CHIRPS; ERA5 via Open-Meteo for boreal) plus a planning
   audit (`scripts/phase2c_global_rescreen.py`; D-032).
+
+- Phase-2C results committed as 2cf2726 (local only).
