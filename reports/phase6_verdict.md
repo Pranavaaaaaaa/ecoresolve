@@ -64,3 +64,7 @@ are preserved, and the scientific text is byte-identical to draft 2.1.
 
 **Boundary.** No push, publication, spending, accounts, contacts, field instructions or network acquisition. Phase 7 was
 not started.
+
+
+---
+**Dated addendum, 2026-12-19 (Phase 7).** Wording corrections to this document are recorded in `reports/phase7_errata_addendum.md` (P7-E1 shuffle count 8,202, not 8,209; P7-E2 four zero-cohort blocks plus X12 with an insufficient cohort, not five without a cohort; P7-E3 meaning of `months_since_last_reportable`; P7-E4 post-hoc separation statement; P7-E5 dates). The text above is kept unchanged.

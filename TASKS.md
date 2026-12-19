@@ -119,7 +119,17 @@ Legend: [x] done (artefact exists) · [~] partial · [ ] open · (B-n) blocked, 
 - [x] Streams: maps, monitoring 2020–2022 (real cached Landsat), decisions and corrections, retrospective labels, late arrival
 - [x] Replay demonstrations; Part C stage A reproduction; 111 alternatives; latest-map comparison; SYNTHETIC sandbox
 - [x] Validation design v2 (paper only); manuscript draft 2.2 (Appendix C); verdict, results, access audit, commands, test report, ZIP, handover
-- [ ] Strategist: accept the errata; choose the replanning criterion; Phase-7 authorisation and scope
+- [x] Strategist: errata accepted; six-loss criterion kept; Phase 7 authorised (2026-12-19)
 - [ ] (B-19) PI: field-validation design choice (ethics, permissions and costs first)
 - [ ] (B-18) PI: Appendix-C facts (OpenAI product and model versions, Phase 0–3 brief origin, authors' checks), authors, APC, submission
 - [ ] Optional: verified release dates for GLCLUC 2020, WorldCover 2020 and 2021 (map stages currently replay conventions)
+
+## Phase 7: decision-support application (2026-12-19)
+- [x] Input audit with hashes (all §1 checks; 39/39 order, 38/38 cutoff; separation; dates) and errata addendum P7-E1 to P7-E5
+- [x] App data build from the Phase-6 evidence through the state engine; overlay grids verified; manifest
+- [x] Loopback server, web app (Decision, Compare plans, Block evidence, Replay & sources), CSV, printable brief
+- [x] Windows launchers, setup command, distribution; launch tests (spaces, busy port, restart, corrupt data)
+- [x] Tests: pytest parity (14 new; 259 passed, 1 skipped), browser 64/64 offline, screenshots inspected and fixed
+- [x] Demo script, test report, UI parity values, diagnostics ZIP, verdict, handover, records (D-049 to D-051)
+- [ ] Strategist: accept errata P7-E1 to P7-E5 and the app scope; distribution form (Python launcher vs executable); Phase 8
+- [ ] (B-18, B-19) unchanged: PI decisions on Appendix C, authorship and APC; Design B review only if authorised

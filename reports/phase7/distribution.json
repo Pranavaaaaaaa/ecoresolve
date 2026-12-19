@@ -1,0 +1,9 @@
+{
+ "distribution": "ECORESOLVE-7.0.0",
+ "files": 153,
+ "bytes_unpacked": 8629854,
+ "zip": "dist/ECORESOLVE-7.0.0.zip",
+ "zip_bytes": 1441354,
+ "zip_sha256": "e24deaf8726552b5f47567c96c641eafce6cb28625fb0d7b1564e417566be402",
+ "runtime_dependencies": "Python >= 3.9 standard library only"
+}

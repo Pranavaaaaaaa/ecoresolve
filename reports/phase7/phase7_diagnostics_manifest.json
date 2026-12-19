@@ -1,0 +1,162 @@
+{
+ "zip": "reports/phase7/phase7_diagnostics.zip",
+ "members": 40,
+ "bytes": 2886255,
+ "sha256": "0a643bd328d6a745b56fcaf96a136fa423231b7b8e4a457da7ed35fabf1d32ca",
+ "checksum_failures": 0,
+ "broken_links": [],
+ "files": {
+  "reports/phase7_input_audit.md": {
+   "sha256": "b1b706a875e9129498e24d8103f2bd07b61c000d22231df29a4b654767ca23f8",
+   "bytes": 6006
+  },
+  "reports/phase7_errata_addendum.md": {
+   "sha256": "8c2dc0314b0f95ea764b879f5f7582bd85645ffdcc774eafc518c887e9d4c977",
+   "bytes": 3744
+  },
+  "reports/phase7_test_report.md": {
+   "sha256": "f83951e31047197385d52404dc4042538b732afca9100fa9392a7c403b21e5d5",
+   "bytes": 7520
+  },
+  "reports/phase7_ui_parity.md": {
+   "sha256": "33dfb122c78c7478260a31b6f1a5f35e38d3d05353416f5594f40d2c9e5ba1a3",
+   "bytes": 2910
+  },
+  "reports/phase7_demo_script.md": {
+   "sha256": "f10d422ab742bcb648de666c893dc8cb7a60701833bd78b467fa8967444f7df9",
+   "bytes": 2541
+  },
+  "reports/phase7_verdict.md": {
+   "sha256": "3df709ce14afdef7aaa9804cebe968eeff396629d8333c34f8030645cd0e745b",
+   "bytes": 3286
+  },
+  "app/README.md": {
+   "sha256": "0e3284b905cb2b484f15795b6fe2eae12b8e0061563fa5019a26a84a820f39cb",
+   "bytes": 4476
+  },
+  "data/processed/phase7/input_audit.json": {
+   "sha256": "af0e25bcb3e7226966913fadd0eb3160ab07cda41dde7f653b367f0d2594509f",
+   "bytes": 15223
+  },
+  "reports/phase7/e2e_results.json": {
+   "sha256": "ab546c6231fd66c7b09d61ceea72eff48b84721f2aee40d271eef767eb247279",
+   "bytes": 7909
+  },
+  "reports/phase7/launch_test.json": {
+   "sha256": "7928586d0fc1416cb4d47e5705d688f7e58a77ee21cb53f44d1f8e97c9fcff14",
+   "bytes": 1952
+  },
+  "reports/phase7/distribution.json": {
+   "sha256": "59cce0a88827e611c130233bba3f6eba4ca54c8e1d750b43a1a53550335e4807",
+   "bytes": 297
+  },
+  "reports/phase7/pytest_phase7.txt": {
+   "sha256": "430d0dfdb6d3fcb0d6d17b8a387ebf79969c5fb83f96255a79c266b088d77b85",
+   "bytes": 261
+  },
+  "reports/phase7/screenshots/01_decision_1440x900.png": {
+   "sha256": "04ecf8407b60ace1eaf06cbdc4c7a60de3e4d85ea182c2d899941c86158821e0",
+   "bytes": 144602
+  },
+  "reports/phase7/screenshots/02_map_detail_X05_overlay.png": {
+   "sha256": "17f99df59e93dfdb2338e88245d9b15d3a0fdb4449539cee30e385e7dd8a3601",
+   "bytes": 118221
+  },
+  "reports/phase7/screenshots/03_evidence_X13_missing_monitoring.png": {
+   "sha256": "48b899918a283b09876e10325facf822fcd09df3e8675fa17ed4a5f1daac1029",
+   "bytes": 143110
+  },
+  "reports/phase7/screenshots/04_evidence_X05_1440x900.png": {
+   "sha256": "761f7871ec54e44edb14ba09f131043fb292e49e7f8e3ffb8dfb4e7d72936aff",
+   "bytes": 144041
+  },
+  "reports/phase7/screenshots/05_monitoring_X05_gaps.png": {
+   "sha256": "246e73c96924308815c74686215fa1a0e8279d54db97f67b6485f0fd7a2f44f0",
+   "bytes": 161504
+  },
+  "reports/phase7/screenshots/06_compare_1366x768.png": {
+   "sha256": "8a3e48a281f480bd6c4bdcd24db27b5b7aaeb0774bc925a1a6abf55f1d624643",
+   "bytes": 129528
+  },
+  "reports/phase7/screenshots/07_compare_hectares.png": {
+   "sha256": "71dc02282d0ee7cc6bc80be8fb42f256d307b0b3af8855ca45400569ad45c398",
+   "bytes": 130721
+  },
+  "reports/phase7/screenshots/08_latest_map_only.png": {
+   "sha256": "7dd52bc957fe985e57bbe4751338709830332afd906c013f2ab6d9f94ca56d32",
+   "bytes": 132087
+  },
+  "reports/phase7/screenshots/09_simulated_x05_unavailable.png": {
+   "sha256": "440a026d7edf1783c23d22b8e1a722ac913079228cc13c466dff98e59203e929",
+   "bytes": 128280
+  },
+  "reports/phase7/screenshots/10_premap_stage_M2020-03_evidence.png": {
+   "sha256": "b8680ff7e3ff75cab118eef20a2f2219f79632e596fcdbc593ea9834f2c80184",
+   "bytes": 133047
+  },
+  "reports/phase7/screenshots/11_premap_stage_M2021-06_decision.png": {
+   "sha256": "b51196ec8cb6c756262437779b1bb0c0ba5284805703c17b5511c800ec5a4f2a",
+   "bytes": 103741
+  },
+  "reports/phase7/screenshots/12_replay_late_arrival_M2021-06.png": {
+   "sha256": "4be977169042259cf54c307ea1f005d72180e5b561d42d997842a7a629c72de3",
+   "bytes": 131738
+  },
+  "reports/phase7/screenshots/13_stage_A_decision.png": {
+   "sha256": "17e9d02256c89a2a90b495cc29e700ad810874c56624570b46cbe2cea6cc6e43",
+   "bytes": 115325
+  },
+  "reports/phase7/screenshots/14_replay_sources_B.png": {
+   "sha256": "d9eaa802b1f3a0e708aeb43748c72351ebcda1dbbec6236ca427c6b54d281111",
+   "bytes": 143600
+  },
+  "reports/phase7/screenshots/20_desktop_1440x900_decision.png": {
+   "sha256": "3cf4c7c4341a5e4593cc5d8355544f103c6580ad4f468f15db4b4a42890954ef",
+   "bytes": 145246
+  },
+  "reports/phase7/screenshots/20_laptop_1366x768_decision.png": {
+   "sha256": "bd0e8e99e6588792317601d41dc931e8d070c40b99af99875e8d373bc808ce32",
+   "bytes": 139843
+  },
+  "reports/phase7/screenshots/20_mobile_390x844_decision.png": {
+   "sha256": "02fc9704561315b770419473ed9f384e5d7247ce2ce5512fb5689a8c4c97bc71",
+   "bytes": 61390
+  },
+  "reports/phase7/screenshots/20_mobile_390x844_evidence.png": {
+   "sha256": "deae27ad54d5df6b6e2b1bea687e6076448a626eb5a9751252a0bdaee306b1aa",
+   "bytes": 58620
+  },
+  "reports/phase7/screenshots/20_tablet_820x1180_compare.png": {
+   "sha256": "33cfc44c46dc36cbabab5afa6259c692437e7689440313f643fc7f6d6b727e2a",
+   "bytes": 98574
+  },
+  "reports/phase7/screenshots/20_tablet_820x1180_decision.png": {
+   "sha256": "a7c3eb629df97de0cdeb1de408badfeb635d88d676ef0557a97457b16e95d532",
+   "bytes": 110549
+  },
+  "reports/phase7/screenshots/21_mobile_premap_M2020-06.png": {
+   "sha256": "5d384ecc6eb98cd3a52f5cbcaa387c2ca2fd1e0e3a45d1829d1520f5b435ae3a",
+   "bytes": 57535
+  },
+  "reports/phase7/exports/ecoresolve_B_wc2021_SIMULATED_x05_unavailable.csv": {
+   "sha256": "13df04b0753068dd6400154d7893abe10eb88e6e4764f6008f5a823a18fb8d4b",
+   "bytes": 1601
+  },
+  "reports/phase7/exports/example_brief_B_wc2021.pdf": {
+   "sha256": "013abf9d6b76a9498d7efe0d486eef2fbfa1908559c195dfbee2879c7ab5b95e",
+   "bytes": 219140
+  },
+  "reports/phase7/exports/example_brief_M2021-06.pdf": {
+   "sha256": "98f1d9d6c6e4389ab799aacab00a2b6ff5f4afb766db15d1861bc4a4644ba820",
+   "bytes": 194305
+  },
+  "reports/phase7/exports/example_comparison_B_wc2021.csv": {
+   "sha256": "be5857930d398110cc5f28e61f08c4cbd66590b8f8fdfb4e014333acfea279ea",
+   "bytes": 18486
+  },
+  "reports/phase7/exports/example_monitoring_M2021-06.csv": {
+   "sha256": "d5b788adede68d6706b043547a672d3859e0b4557145e13a41ac3127962b89c1",
+   "bytes": 34105
+  }
+ }
+}

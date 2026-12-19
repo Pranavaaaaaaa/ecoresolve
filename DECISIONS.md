@@ -368,3 +368,34 @@ Only P202010 has usable baselines (the 1999 and 2000 windows lack 8-year Landsat
   probability design are specified. Neither is authorised.
 - **Manuscript draft 2.2.** Appendix C only; scientific text unchanged.
 - **Phase 7.** Not started.
+
+**D-049 · 2026-12-19 · Phase 7 input audit and errata addendum (old files kept).**
+- **Audit.** Every brief §1 check passes in isolated temporary stores, and the 48 protected inputs are byte-identical
+  before and after (`reports/phase7_input_audit.md`).
+- **Errata P7-E1 to P7-E5** (`reports/phase7_errata_addendum.md`):
+  - 8,209 → 8,202 rows;
+  - four zero-cohort blocks plus X12 insufficient (180 = 144 + 36; 114 suppressed);
+  - `months_since_last_reportable` counts back to the previous reportable month; a derived inclusive age is added;
+  - post-hoc separation 649/4276 vs 259/2074 (2.6898 pp), comparator X05 → X16, distinct from the runner-up X05 → X13;
+  - the four kinds of date are kept separate.
+- **Pointers.** Dated pointers were appended to `reports/phase6_results.md`, `reports/phase6_verdict.md` and
+  `RESEARCH_HANDOVER_phase6.md`.
+
+**D-050 · 2026-12-19 · Brief §4 decisions recorded only.**
+- **Design B.** Preferred for any future feasibility, ethics and cost review: 5 shortlisted blocks + 6 comparators, 2
+  per stratum, targeting all 22 non-shortlisted eligible blocks. Design A stays a restricted alternative. Nothing is
+  authorised; no fieldwork, contacts, selection of points or participants, costs or administration.
+- **Appendix C.** May name OpenAI ChatGPT/Codex for the confirmed Phase 4–6 brief roles, review of results,
+  diagnostic recalculations, manuscript corrections and primary-source notes; the assistant also produced the Phase-7
+  brief. Phase-7 engineering stays outside the article unless incorporated. Model versions, the authors' checks and
+  Phase 0–3 provenance are not inferred. No manuscript rewrite this phase; authorship, fees and submission stay with
+  the PI.
+
+**D-051 · 2026-12-19 · Phase 7 boundary: application delivered.**
+- **Delivered.** A local, read-only, stage-gated decision-support app (`app/`; launchers `ECORESOLVE.cmd` and
+  `ECORESOLVE_setup.cmd`; distribution script). The data bundle is built from the Phase-6 evidence through the existing
+  state engine.
+- **Constraints.** Loopback only; strict CSP; integrity-checked; no runtime network; no new data.
+- **Verified.** In headless Chrome (64/64), by launch tests (7/7) and by pytest parity tests.
+- **Not built.** No stand-alone executable is built or claimed.
+- **Phase 8.** Not started.

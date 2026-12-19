@@ -189,3 +189,18 @@ seeded random sets and the taluk rerun. Frozen lists were hashed and committed b
 preserved as `RESEARCH_HANDOVER_phase5.md`); progress files (D-046–D-048, gate G6). 245 tests pass, 1 skipped.
 Nothing pushed.
 - Freeze commit `b9c1b01`; boundary commit `2fa7a82` (local only; not pushed).
+
+## 2026-12-19 — Phase 7 (decision-support application)
+- Input audit (`scripts/phase7_input_audit.py`, `reports/phase7_input_audit.md`): all §1 checks pass; order and cutoff
+  checks extended to all 39 stages; 48 protected inputs unchanged. Errata addendum P7-E1 to P7-E5, with dated pointers
+  on the Phase-6 documents.
+- App data build (`scripts/phase7_build_app_data.py` → `app/data/`, version 7.0.0): stage projections from an isolated
+  store, overlay grids verified against the Phase-5 counts and footprint origins, field-card PNGs, SHA-256 manifest.
+- App (`app/server.py`, `app/web/`): loopback stdlib server with an allowlist, Host check, CSP, integrity check and
+  token shutdown. Map, comparisons, evidence, replay, CSV, brief.
+- Launchers `ECORESOLVE.cmd` and `ECORESOLVE_setup.cmd`; distribution script; launch test 7/7.
+- Tests: `tests/test_phase7_app.py` (14); browser e2e `app/e2e/run_e2e.cjs` (64/64, pinned puppeteer-core 24.43.1).
+  Full pytest: 259 passed, 1 skipped.
+- Fixes found by testing: CSP-blocked inline styles (now CSSOM); a "WorldCover 2021" caveat visible at earlier stages
+  (caveats are now stage-dependent); map fit, legend placement, label collisions and focus-restore panning.
+- Diagnostics ZIP `reports/phase7/phase7_diagnostics.zip` (40 members, 0 checksum failures).

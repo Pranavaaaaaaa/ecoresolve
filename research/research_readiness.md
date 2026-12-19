@@ -117,3 +117,12 @@ Any field validation is a new PI decision. No Phase 6 started.
 
 **Recommendation.** The engine is a usable local data contract and replay tool for these development blocks. Any
 consumer (Phase 7), field validation or new data stream is a new strategist or PI decision.
+
+## Gate after Phase 7 (2026-12-19)
+- **G7 (application) PASSED for the authorised scope.**
+  - **Delivered:** a read-only, offline, stage-gated decision-support app reproducing the Phase-6 decision. Every
+    displayed number is traceable to the frozen evidence (`reports/phase7_ui_parity.md`).
+  - **Verified:** in a real browser (64/64); launch tests 7/7; parity tests.
+  - **Not claimed:** no new scientific claim. The separation statement is a post-hoc audit.
+  - **Unchanged:** field validation, causal benefit, current conditions and forecasting stay out of scope.
+- **Next gate (Phase 8):** strategist decision; not started.

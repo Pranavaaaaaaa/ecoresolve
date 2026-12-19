@@ -1,4 +1,22 @@
-# Project status: 2026-12-19 (end of Phase 6)
+# Project status: 2026-12-19 (end of Phase 7)
+
+**Phase 7 is complete and stopped at the phase boundary.** No Phase-8 work was started. Next step: strategist review
+of `RESEARCH_HANDOVER.md` and `reports/phase7_verdict.md`.
+
+## Phase 7 in brief (local decision-support application; historical replay; read-only)
+- **App.** ECORESOLVE, "Survey planning in Karnataka". Python standard-library server on 127.0.0.1 plus plain browser
+  code, with no runtime network. It opens on the decision: keep all five survey blocks, 12.49 % vs 15.58 % (X05 → X13),
+  3.09 pp. Views: Decision, Compare plans (111 choices), Block evidence (true footprints, 30 m overlays, monitoring with
+  gaps), Replay & sources (39 stages). CSV export and printable brief.
+- **Launch.** `ECORESOLVE.cmd` (double-click); distribution `dist/ECORESOLVE-7.0.0.zip`.
+- **Audit and errata.** All brief §1 checks pass; 48 protected inputs unchanged. Corrections: 8,209 → 8,202; four
+  zero-cohort blocks plus X12 insufficient; months-since semantics. Post-hoc separation ≥ 2.6898 pp. Addendum:
+  `reports/phase7_errata_addendum.md`.
+- **Tests.** pytest 259 passed, 1 skipped; browser 64/64 (all requests loopback, no console errors); launch 7/7.
+- **Locks.** All unchanged. No acquisition, no CHIRPS, no held-out data, nothing after 2022-12 in the app.
+
+---
+# Previous status: end of Phase 6 (kept for reference)
 
 **Phase 6 is complete and stopped at the phase boundary.** No Phase-7 work was started. Next step: strategist review
 of `RESEARCH_HANDOVER.md` and `reports/phase6_verdict.md`.

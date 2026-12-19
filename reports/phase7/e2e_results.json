@@ -1,0 +1,333 @@
+{
+ "base": "http://127.0.0.1:8770",
+ "browser": "chrome.exe",
+ "node": "v20.20.2",
+ "puppeteer": "24.43.1",
+ "total": 64,
+ "passed": 64,
+ "failed": 0,
+ "requests": 95,
+ "distinct_paths": 31,
+ "results": [
+  {
+   "name": "default view is Stage B decision",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "decision shows both worst cases and difference",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "status chips visible",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "map draws all 31 blocks",
+   "ok": true,
+   "detail": "31"
+  },
+  {
+   "name": "map: 5 kept, 4 excluded, 1 proposed (decision view)",
+   "ok": true,
+   "detail": "[\"B07, Chikkaballapura district: excluded (no crop–tree proximity in any design scenario)\",\"B11, Chikkaballapura district: excluded (valid map support below 90% of the block)\",\"X00, Tumkur district: excluded (valid map support below 90% of the block)\",\"X01, Chitradurga district: excluded (valid map support below 90% of the block)\",\"B03, Kolar district: kept survey block\",\"X05, Chitradurga district"
+  },
+  {
+   "name": "click on map marker selects block",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "keyboard: Tab to a marker and Enter selects it",
+   "ok": true,
+   "detail": "B07"
+  },
+  {
+   "name": "zoom to block shows the true footprint with a data overlay",
+   "ok": true,
+   "detail": "{\"z\":\"detail\",\"img\":true,\"side\":129.01704545454547}"
+  },
+  {
+   "name": "fit returns to overview",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "X13 missing-monitoring state (no cohort, not absence)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "X05 vs X13 contrast shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "keyboard block picker selects X12; insufficient cohort wording",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "X05 availability strip: 36 months, 29 reported, 7 suppressed",
+   "ok": true,
+   "detail": "[\"c-reported\",\"c-reported\",\"c-reported\",\"c-reported\",\"c-reported\",\"c-suppressed\",\"c-suppressed\",\"c-suppressed\",\"c-reported\",\"c-reported\",\"c-reported\",\"c-reported\",\"c-reported\",\"c-reported\",\"c-reported\",\"c-reported\",\"c-reported\",\"c-reported\",\"c-suppressed\",\"c-suppressed\",\"c-reported\",\"c-reported\",\"c-suppressed\",\"c-reported\",\"c-reported\",\"c-reported\",\"c-reported\",\"c-reported\",\"c-reported\",\"c-reporte"
+  },
+  {
+   "name": "monitoring chart breaks at gaps (several line runs, no interpolation)",
+   "ok": true,
+   "detail": "{\"paths\":20,\"dots\":88}"
+  },
+  {
+   "name": "shortlist and overall denominators shown separately",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "block evidence grids rendered (cohort + design + 2021 layers)",
+   "ok": true,
+   "detail": "9"
+  },
+  {
+   "name": "comparison table has 111 rows",
+   "ok": true,
+   "detail": "111"
+  },
+  {
+   "name": "filter Out = X05 leaves 22 rows",
+   "ok": true,
+   "detail": "22"
+  },
+  {
+   "name": "filter Out X05 + In X13 leaves rank 2 (frozen rank kept)",
+   "ok": true,
+   "detail": "[\"2\"]"
+  },
+  {
+   "name": "clear restores 111 rows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sort by worst case descending (aria-sort set); keep last",
+   "ok": true,
+   "detail": "[\"111\",\"1\",1]"
+  },
+  {
+   "name": "row click compares rank 5 (X05 → X16)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "keyboard Enter on a row compares rank 3",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "hectare view is separate from percent view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "2021-only preference: display only, X13 replaces X05, 15.58%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "simulation banner and 22 feasible replacements, X13/X14 tie with mean tiebreak",
+   "ok": true,
+   "detail": "22"
+  },
+  {
+   "name": "CSV export during simulation is labelled SIMULATED",
+   "ok": true,
+   "detail": "ecoresolve_B_wc2021_SIMULATED_x05_unavailable.csv"
+  },
+  {
+   "name": "one-action reset ends the simulation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "comparison CSV: header + 111 rows, stage and scenario stated",
+   "ok": true,
+   "detail": "112"
+  },
+  {
+   "name": "brief has IDs, six losses, sources, definition, caveats, scenario",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "print brief to PDF (A4)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Escape closes the brief",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "deep link to an earlier stage drops alt/sim/pref/units/later layer",
+   "ok": true,
+   "detail": "#v=compare&s=M2020-03&b=X13"
+  },
+  {
+   "name": "stage M2020-03 compare view: no later evidence in text, labels or tooltips",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "stage M2020-03 decision view: no later evidence in text, labels or tooltips",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "stage M2020-03 evidence view: no later evidence in text, labels or tooltips",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "stage M2020-03 replay view: no later evidence in text, labels or tooltips",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no later-stage data or grids requested at M2020-03",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "pre-map CSV exports only that stage's monitoring (no 2021 map, no plan)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "pre-map brief contains no later evidence",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "late-arrival demo absent before June 2021",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Next moves to M2021-06; late-arrival demo shows observed vs imported",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "play advances stages; pause stops",
+   "ok": true,
+   "detail": "#v=replay&s=M2021-08&b=X05 / #v=replay&s=M2021-08&b=X05"
+  },
+  {
+   "name": "Stage A: plan shown at 4.44%, no 2021 values",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Stage B replay lists the dated correction (superseded, not used)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "arrow keys move between tabs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "laptop 1366x768 decision: no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "laptop 1366x768 compare: no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "laptop 1366x768 evidence: no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "laptop 1366x768 replay: no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop 1440x900 decision: no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop 1440x900 compare: no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop 1440x900 evidence: no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop 1440x900 replay: no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tablet 820x1180 decision: no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tablet 820x1180 compare: no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tablet 820x1180 evidence: no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tablet 820x1180 replay: no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile 390x844 decision: no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile 390x844 compare: no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile 390x844 evidence: no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile 390x844 replay: no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no external network requests (all loopback)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no console errors or warnings",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

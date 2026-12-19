@@ -1,0 +1,349 @@
+{
+ "date": "2026-12-19",
+ "phase": "7",
+ "nature": "input audit; read-only; isolated temporary stores",
+ "protected_inputs": {
+  "configs/phase6_config.json": "11db904c06b2df6e9e80cf395507842139a740b10e6879dfa8be1bb32c7771c5",
+  "configs/phase6_evidence_schema.json": "a480f13e6773792447b851863a7d04a5258a81efe32cb5152a2fa07d6c5692c5",
+  "data/processed/phase5/acquisition_summary.json": "e5f674e7bd0141c23d967c1f2ad08f9fddff4afb437a610c572bcbaab10628f6",
+  "data/processed/phase5/footprints.csv": "80dff101976a7675364ed1611c472326c584387ca3f0afe0a1f4b1064c773181",
+  "data/processed/phase5/frozen_shortlists.json": "86ad8e90e8a8a36be3e5de3ef8cfce86d4d275a2d6e378a436c5666d5c139fee",
+  "data/processed/phase5/input_fingerprints.json": "c1edee055f8c1437936c9987aaa37ac3ffbafac5d9db6899de3907dd918749e6",
+  "data/processed/phase5/monitoring_context_k5.csv": "a2c5640b6bf79c3979c37ca6eb824d979253adb1e0fdd860d1aa269846d3e3ca",
+  "data/processed/phase5/per_block_design.csv": "8c7667349374918ff3af751952ef012601c753518f2e553ee5b6e8169878836c",
+  "data/processed/phase5/per_block_stress_wc2021.csv": "2c4f71f6225b2a4fdc88e8791edf2bb2290d4dc01a5245947bd1f61ed166e2bf",
+  "data/processed/phase5/per_scenario_design.csv": "8329f6cef74ee9a694347c8d76b4967a77515a9179788262b2410b03e2f291e3",
+  "data/processed/phase5/per_scenario_stress_wc2021.csv": "1f8b835d4e3a9657b4db55ba9cb87697c25a9566227fe506a29d3f8a9bb2552c",
+  "data/processed/phase5/phase5_cards_manifest.json": "3a5bc3bf7c19e1f1d68390ab7301fbd5a39acc0ea05fc613e9372e03dd95abfa",
+  "data/processed/phase5/phase5_design_manifest.json": "55a8da2eca3443b84cde886896e0377a69a46a90f8e81cb1cedc4293e787b6ed",
+  "data/processed/phase5/phase5_stress_manifest.json": "1fabeadd03656be719d72cb1e7efe5d2d6f081f7fc6e271137bad05a25509add",
+  "data/processed/phase5/planning_record_v1.json": "0c190417642fa20fd8a34917bbbfd531bd476701970cdbf5ca2dbd7fe44241b0",
+  "data/processed/phase5/preflight.json": "27bbbebebd3d35ac2327babb2dace8613a44b0f9e5604c765eb90809312b7b5a",
+  "data/processed/phase5/random_benchmark.json": "c27fb982ff4dc419718e2a0661d8354f92c9fd81e0f1f5cb6a8b43d572c2d384",
+  "data/processed/phase5/selection_summary.json": "712cb8206da3d6d4a829bf779b377c36bad5e1eb7e6de1b4d9bd3523dfecdc42",
+  "data/processed/phase5/stress_summary.json": "39efea32a8ed4fea29fc2dc55fb1ccddf10c631a6a3fa7ac4679f0f28ecc972e",
+  "data/processed/phase6/evidence/corrections.jsonl": "70d18f5e3874646cf3bf4ee01a60418a6a370e843bf1f38e2ad4003810252b3e",
+  "data/processed/phase6/evidence/decisions.jsonl": "b991283f9cdfe9dc264eb51644408ba6812fb6faab5ad1b739e390cd47cea13c",
+  "data/processed/phase6/evidence/late.jsonl": "c1f210b3ac3f9d5721124c0e9c008d3360b63b7ac4e325d05fbc6bd93f52585a",
+  "data/processed/phase6/evidence/map.jsonl": "997fd3cfc7400e612f6aafeb10ba3f3c9e04d9b15db8458d5f19b6b01335e9b8",
+  "data/processed/phase6/evidence/monitoring.jsonl": "32a5e19a0d5e454c404ff6286669e08837831e401b0c63bfc370c7ff7ed8cd15",
+  "data/processed/phase6/evidence/retrospective.jsonl": "d63997b0db70d3b1090cd49ca769e7724b385b993dc418a3a32c78d2465be202",
+  "data/processed/phase6/export/blocks_A_design_maps.geojson": "f44ecec1102471895265503038a7bfec52fa0701636716d36fd1f80a27ef1eaa",
+  "data/processed/phase6/export/blocks_B_wc2021.geojson": "a66001a7e8c85bb8cf4d6cd88da0be6a6e77a2365fa53b7369563b09c8b4d1bd",
+  "data/processed/phase6/export/evidence_record.schema.json": "a480f13e6773792447b851863a7d04a5258a81efe32cb5152a2fa07d6c5692c5",
+  "data/processed/phase6/export/state_A_design_maps.json": "bc5a1d59fb686a1c9645c4fc59c698dfdb3bb979e906aebb17c8375ab814d689",
+  "data/processed/phase6/export/state_B_wc2021.json": "ba1e975616773c8b7c0bcb4dc2b36081b05d56894521ea4011cfcb80c121eeb0",
+  "data/processed/phase6/input_fingerprints.json": "94d1359c3f2bf02dfb47c3cd39c9b20ef91cca19c88351cc8dcba6c52535b9b0",
+  "data/processed/phase6/monitoring_series_2020_2022.csv": "17960bb6d8eb072752853fa4bc94e079d3ab2cdf5d9d674bfc319bd4bf388680",
+  "data/processed/phase6/partA_crosscheck_audit.csv": "49527e2b80cc64a2983fdb5110628af294af0db79cb6e724c44e7499d2544123",
+  "data/processed/phase6/partA_dominance.csv": "9c8073aaa69bf216e1587d27d71ed97aaf2634339e644d1e7a66e28093dba229",
+  "data/processed/phase6/partA_enumeration.json": "0d2a14f9294667ca64d5bb2460629fa10f829d76bf4c537f0a32a44599034ca4",
+  "data/processed/phase6/partA_interval_regret.csv": "47cb400f6b46ca74843f281debd3eaea7146998e883d4a7b657ace66e5e70bfc",
+  "data/processed/phase6/partA_lineage.csv": "452cefe7692c36f20c2078612f2a8e3e7dbf488e6acec353b4ace6d7381a400f",
+  "data/processed/phase6/partA_manifest.json": "5d07065ccfe5d3754fc11b54ef148bbac2db8b5b24c9532843e279ebbbfe92e3",
+  "data/processed/phase6/partA_random_sets_wc2021.json": "9e37361581525592f1009d315e36765d6e9ef3b663cdc9d0a1fcb9db796f9e4d",
+  "data/processed/phase6/partA_summary.json": "d4f102e117f037924e47dba05252db7998fb8f5eefb63403d7bf236a3cc73494",
+  "data/processed/phase6/partA_topk_identification.csv": "78c6aab2f2ea2e53a6c4b44f9890bd488098c154999e8f0bb3c232b0af002955",
+  "data/processed/phase6/partC_111_alternatives.csv": "b4e19c0489e1f1b2542c1fb52bd36cfdfc57e8d9243f4e9ce9db78c83baadbf5",
+  "data/processed/phase6/planning_record_v2.json": "47d3445370ba63098335300f6c1cb4de690ca067227862cec26d8b7acbc716c0",
+  "data/processed/phase6/replay_manifest.json": "a8decb8cdfe51dca6e1840178494f77bb1448d1314b24400de758093ce302fd4",
+  "data/processed/phase6/replay_results.json": "5d32b5e327159e2fab674b994e44e7628845cf08de166854c08974a240fb9f20",
+  "data/processed/phase6/replay_timeline_B03.csv": "140b3fd2e2d19d450e61fd00daf86369c0e4773a4ffc45fe80b31ce5f88d45ee",
+  "reports/phase6/phase6_diagnostics.zip": "78942e4a079b44521e1696534adeaa26df25239b6d1d73945a23082069d4577e"
+ },
+ "phase6_zip": {
+  "manifest_entries": 64,
+  "sha256_match": 64,
+  "members": 66,
+  "evidence_files_match_repo": true
+ },
+ "evidence_rows": {
+  "by_file": {
+   "retrospective.jsonl": 111,
+   "monitoring.jsonl": 7805,
+   "map.jsonl": 248,
+   "decisions.jsonl": 29,
+   "corrections.jsonl": 2,
+   "late.jsonl": 7
+  },
+  "total": 8202,
+  "late_rows": 7
+ },
+ "reconciliation_8209": {
+  "phase6_results_text": "seeded shuffle of all 8,209 records (reports/phase6_results.md)",
+  "actual_records_shuffled": 8202,
+  "explanation": "phase6_replay.py shuffles the concatenation of the six evidence files (allrecs): 8,202 rows. 8,209 is a transcription error in the report; no code or result depends on it.",
+  "real_store_import_attempts": 8458,
+  "real_store_attempts_breakdown": {
+   "inserted": 8202,
+   "duplicate": 248,
+   "quarantined": 8
+  },
+  "stage_B_visible_evidence_rows": 8202,
+  "stage_B_active_facts": 8200,
+  "supersessions": 2
+ },
+ "stages": {
+  "n": 39,
+  "first": "S00_archive",
+  "last": "B_wc2021",
+  "months": 36,
+  "A_hash_matches_phase6": true,
+  "B_hash_matches_phase6": true,
+  "hashes": {
+   "S00_archive": "a010933fadf3042ebce7413cdb877403f5c8c545003910f08be99c662f9e40f5",
+   "M2020-01": "a1052a214d14d0525b9a0b700113f23f5aa86cacee190a6cd41230f416334f5d",
+   "M2020-02": "70766011c079cf46a3e9f5f11a37ddb22fdbe800131964ff72342697fe329c5c",
+   "M2020-03": "f8edc19ea72c328f352309979d2796b64e5118355ea638d1a5dbf78c58102984",
+   "M2020-04": "31bb23de1837c7f616cf80202c99b4ea8556ce71c1e3926d9afa097317c38606",
+   "M2020-05": "9183203e269c1dfefa2e8b379307839ed1a70c1176b6011c7c6e39b1fc6ce8ad",
+   "M2020-06": "87808c8845880d2d87562a0b0d9562ffbcbf96ccb5fbeff1d73c694bad0ae0ee",
+   "M2020-07": "43b53bd4cacf1789f0902c06a1c2bde030dbd718e84d9ba41ac2030ad034c2d3",
+   "M2020-08": "1bbc6d2e91c69a444e2a1baeadfebc838ca808872741505dd774dcf982871ccb",
+   "M2020-09": "65654383465cca3f5b50908c13b1afc8972f2e430f5c056f941ff32b36451074",
+   "M2020-10": "bed16ffe53a18534f30a04edb5f3d168c11a6313ecb86baa1e446aaadca01609",
+   "M2020-11": "66befb026be3353e77692efe306b0dcac7657a112596114024202ae3a61908cc",
+   "M2020-12": "dac47ab28ba4986e4f5c681e7e1869ce9e3e2a62a542c3151777d6a36f6e59e0",
+   "M2021-01": "82f47589729374e017d78328b34f94e3371b20f7fea484a488b57473bb90faec",
+   "M2021-02": "595c4c7a859e03bbb1142daa37fb0c1ad0fefed8bc0b3403f4dcf6270893dcf7",
+   "M2021-03": "572556394cd7249c78409125a89a750a07219376abeba600fb483e10df6fe553",
+   "M2021-04": "df5e0a52d43ad5f6b7b269d83f82f5d3de1ced3bb45dde11e98642c0caf21225",
+   "M2021-05": "c4aed856d48219896a96451d150aea87ba05f9e2192a7bdba77ab7b9d4a76c80",
+   "M2021-06": "6c60eef7d574ad08cfb06b4429c8aa4e7b42f0e8098cb0bf20737a4f0604a5fa",
+   "M2021-07": "20615d059b158cddae84665e131086d4becf3893e2a3989b39c9db324ccd5441",
+   "M2021-08": "1ba29cdefa822c43fa48d9ed388697af14cd17ee8840bec286e8646ecbf41b38",
+   "M2021-09": "c6f1e2d7b1837580e7ae7bc5bc28d6675ad19e52add31eac63bc766d8bb3ce11",
+   "M2021-10": "d7528f2a07eebc91d97c18218e21fb6382e6f15afa6c9c2c7a05053494ab5385",
+   "M2021-11": "df6126825c57f9ba2d938cb3b484bc80880d6652947d1f1fed6a53814c9be5cd",
+   "M2021-12": "b8a62ee998d0a93e521760519879d991fdf16928ec3da4281a2f217aecbf651d",
+   "M2022-01": "d2aadba4906ffbffb604d5eb79f55251dbb4eb363b05aa28ad5e7c81963d75c2",
+   "M2022-02": "489309c74d71238fcfbbe694734a373e76e4102f3cf223d14ec49e95aaf335fe",
+   "M2022-03": "24a609649679a4a8864dab9f3fd5a76e6784b9963b6150f6871fe0a4edfdea7b",
+   "M2022-04": "eabe53bd1f1b9b56bd32b7862eed605ff4e0ccca16295ddf206db35741861217",
+   "M2022-05": "65234f33f266b896997932174019bbea69a9a52aebef8932d8b2989c8371859b",
+   "M2022-06": "2094e7853b621be4a265a1beff1bec0beaeff325a8570ccdf348e3b46935c483",
+   "M2022-07": "714bddce7c09580fb7501e129cde4c041c4ef5f11318a0cd005579826cb02ec4",
+   "M2022-08": "ffe8d47ee5df999a8511d3a4e74d67fe2ada2eb32e06604216597a0d43b9e25c",
+   "M2022-09": "e8ba9a4c8e6ecc769e15ac66fde707554e0c96ccd797a705fccb19664dfc5391",
+   "M2022-10": "b9e2388afa3e6a38f63ffea6773d8b7d515e5b7f462a0922620da6664db467ba",
+   "M2022-11": "8d60bac6af4da82b1469a64bbdf01ae73882de5529b6fcdeb0d6ca6f100c1829",
+   "M2022-12": "0e1644b27560e62beedf8805e4f811d644e4846404eb246deea06d20e3e85711",
+   "A_design_maps": "1bdc33a4930a7adb1de899dd439c2461372848d650630689958339c9c9fd4750",
+   "B_wc2021": "08b86e6f4ca3b96fb94b91a2a37abf12507b32fc8237a96977057402ebb91412"
+  }
+ },
+ "order_invariance_all_stages": {
+  "stages_checked": 39,
+  "equal_per_seed": {
+   "20261219": 39,
+   "7": 39,
+   "99": 39
+  }
+ },
+ "cutoff_all_stages": {
+  "withheld_equal": 38,
+  "perturbed_equal": 38,
+  "checked": 38,
+  "note": "every stage except the last (B_wc2021 has no later inputs)"
+ },
+ "ids": {
+  "n_blocks": 31,
+  "blocks": [
+   "B00",
+   "B01",
+   "B02",
+   "B03",
+   "B04",
+   "B05",
+   "B06",
+   "B07",
+   "B08",
+   "B09",
+   "B10",
+   "B11",
+   "X00",
+   "X01",
+   "X02",
+   "X03",
+   "X04",
+   "X05",
+   "X06",
+   "X07",
+   "X08",
+   "X09",
+   "X10",
+   "X11",
+   "X12",
+   "X13",
+   "X14",
+   "X15",
+   "X16",
+   "X17",
+   "X18"
+  ],
+  "n_eligible": 27,
+  "exclusions": {
+   "B07": "X_ZERO_ALL_SCENARIOS",
+   "B11": "X_SUPPORT_LT_0.90",
+   "X00": "X_SUPPORT_LT_0.90",
+   "X01": "X_SUPPORT_LT_0.90"
+  },
+  "planned_k5": [
+   "B03",
+   "X05",
+   "X06",
+   "X07",
+   "X17"
+  ]
+ },
+ "alternatives": {
+  "n": 111,
+  "losses_per_set": 6,
+  "rows_matching_archive": 111
+ },
+ "separation": {
+  "definition": "lower = max(4 exact design regrets, 2 WorldCover-2021 box-minimum regrets); upper = max(4 exact design regrets, 2 WorldCover-2021 box-maximum regrets)",
+  "keep_upper": "259/2074",
+  "keep_upper_pct": 12.4879,
+  "keep_lower": "415/4276",
+  "keep_lower_pct": 9.7053,
+  "smallest_swap_lower": "649/4276",
+  "smallest_swap_lower_pct": 15.1777,
+  "smallest_swap_lower_set": "B03 X06 X07 X16 X17",
+  "smallest_swap_lower_move": "X05 -> X16",
+  "separation_pp": 2.6898,
+  "separation_exact": "119271/4434212",
+  "all_swaps_lower_exceed_keep_upper": true,
+  "best_conservative_swap": "X05 -> X13",
+  "best_conservative_upper": "31/199",
+  "best_conservative_upper_pct": 15.5779,
+  "ties_on_conservative_max": [
+   "X05 -> X13",
+   "X05 -> X14"
+  ],
+  "tie_means_pct": {
+   "X05 -> X13": 9.5754,
+   "X05 -> X14": 11.6805
+  },
+  "worst_case_difference_pp": 3.0899
+ },
+ "latest_map_only": {
+  "identified_60m": true,
+  "identified_120m": true,
+  "top5": [
+   "B03",
+   "X06",
+   "X07",
+   "X13",
+   "X17"
+  ],
+  "same_both_radii": true,
+  "original_map_max_regret_pct": 15.5779
+ },
+ "x05_unavailable": {
+  "n_feasible": 22,
+  "top3": [
+   [
+    "B03 X06 X07 X13 X17",
+    "31/199",
+    9.5754
+   ],
+   [
+    "B03 X06 X07 X14 X17",
+    "31/199",
+    11.6805
+   ],
+   [
+    "B03 X06 X07 X15 X17",
+    "101/644",
+    13.4777
+   ]
+  ],
+  "evidence_rows_unchanged": true
+ },
+ "corrected_comparisons": {
+  "rows": 48,
+  "crosscheck_rows": 48,
+  "crosscheck_agree": 48
+ },
+ "monitoring": {
+  "block_months": 1116,
+  "status_counts": {
+   "reported": 822,
+   "unavailable_cohort_lt_min_n": 180,
+   "suppressed_valid_lt_min_n": 114
+  },
+  "below_cohort_threshold": 180,
+  "below_threshold_zero_cohort": 144,
+  "below_threshold_X12": 36,
+  "zero_cohort_blocks": [
+   "X04",
+   "X13",
+   "X14",
+   "X15"
+  ],
+  "cohort_below_10_blocks": [
+   "X04",
+   "X12",
+   "X13",
+   "X14",
+   "X15"
+  ],
+  "X12_cohort": 9,
+  "shortlist_reported": 160,
+  "shortlist_block_months": 180,
+  "X05": {
+   "cohort": 17,
+   "reported": 29
+  },
+  "X13": {
+   "cohort": 0,
+   "rows": 36,
+   "reported": 0
+  }
+ },
+ "months_since_semantics": {
+  "rows_after_a_reportable_month_have_value_1": "799/799",
+  "reportable_rows_with_value_0": 0,
+  "reportable_rows_with_value_ge1": 822,
+  "never_reportable_rows_null": 180,
+  "interpretation": "archived field = months back to the previous reportable month, not counting the current month; inclusive age of the latest reportable value = 0 when the current month is reportable"
+ },
+ "retrospective": {
+  "rows": 37,
+  "status_counts": {
+   "suppressed_n_impacted_lt_10": 27,
+   "reported": 10
+  }
+ },
+ "source_dates": {
+  "WorldCover 2020 v100": {
+   "observation_period": "2020",
+   "publication": "2021-10-20 (Zenodo record 5571936)",
+   "publication_status": "strategist-supplied reference; not fetched offline",
+   "project_acquisition": "2026-12-19 (Phase 5 acquisition log)",
+   "replay_stage": "A_design_maps"
+  },
+  "WorldCover 2021 v200": {
+   "observation_period": "2021",
+   "publication": "2022-10-28 (Zenodo record 7254221)",
+   "publication_status": "strategist-supplied reference; not fetched offline",
+   "project_acquisition": "2026-12-19 (Phase 5 acquisition log)",
+   "replay_stage": "B_wc2021"
+  },
+  "GLAD GLCLUC 2000-2020 v2": {
+   "observation_period": "2020 map (cropland epoch 2016-2019); 2015 epoch for the cohort",
+   "publication": "unverified",
+   "replay_stage": "A_design_maps (2020); archive (2015 cohort)"
+  },
+  "note": "availability_known stays 0 for every record; frozen snapshots are not reordered; WorldCover year and algorithm changed together (v100 -> v200)"
+ },
+ "strategist_csv_crosscheck": {
+  "rows": 111,
+  "agree": 111,
+  "differ": [],
+  "used_by_application": false
+ },
+ "seconds": 207.6,
+ "protected_inputs_unchanged": true
+}

@@ -119,3 +119,7 @@ against 11.68 % for X14.
 
 42 tests in `tests/test_phase6_regret_bounds.py` and `tests/test_phase6_state.py`. Full suite: see
 `reports/phase6_test_report.md`.
+
+
+---
+**Dated addendum, 2026-12-19 (Phase 7).** Wording corrections to this document are recorded in `reports/phase7_errata_addendum.md` (P7-E1 shuffle count 8,202, not 8,209; P7-E2 four zero-cohort blocks plus X12 with an insufficient cohort, not five without a cohort; P7-E3 meaning of `months_since_last_reportable`; P7-E4 post-hoc separation statement; P7-E5 dates). The text above is kept unchanged.

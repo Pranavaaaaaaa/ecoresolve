@@ -49,3 +49,8 @@ literature/search_results/corpus.jsonl
 literature/pdfs/
 # Phase 6 small state/evidence tables (SQLite stores stay in data/intermediate/phase6/)
 !data/processed/phase6/
+# Phase 7 application: audit summary versioned; the runnable distribution and test tooling are regenerated
+!data/processed/phase7/
+dist/
+app/e2e/node_modules/
+reports/phase7/downloads_tmp/

@@ -1,0 +1,9 @@
+{
+  "name": "ecoresolve-e2e",
+  "private": true,
+  "description": "Browser tests for the ECORESOLVE local app (test-only; not needed to run the app). Uses the system Chrome.",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "puppeteer-core": "24.43.1"
+  }
+}

@@ -1,136 +1,171 @@
-# RESEARCH HANDOVER: Phase 6 (2026-12-19)
+# RESEARCH HANDOVER: Phase 7 (2026-12-19)
 
-**Phase.** Phase 6, the landscape-state engine, temporal replay, one bounded replanning demonstration, and the correction
-of the Phase-5 regret interpretation.
-- **Starting HEAD:** `ec1e3b8`. **Freeze commit:** `b9c1b01`.
-- **Status:** complete and stopped at the Phase-6 boundary. Phase 7 was not started.
-- **Previous handovers** are kept: `RESEARCH_HANDOVER_phase5.md`, `_phase4.md`, `_phase3.md`, `_phase2c.md`,
-  `_phase2b.md`, `_phase2.md`.
-- **Boundary kept.** Local commits only. No push, publication, spending, accounts, contacts, field instructions,
-  real visits or network acquisition.
+**Phase.** Phase 7: the geospatial decision-support application, plus the input audit and errata the brief asked
+for.
+- **Starting HEAD:** `51fb7c7` (Phase 6 accepted).
+- **Status:** complete and stopped at the Phase-7 boundary. Phase 8 was not started.
+- **Previous handovers** are kept: `RESEARCH_HANDOVER_phase6.md` (with a dated errata pointer), `_phase5.md`,
+  `_phase4.md`, `_phase3.md`, `_phase2c.md`, `_phase2b.md`, `_phase2.md`.
+- **Boundary kept.** Local commits only. No push, hosting, public URL, email, field contact, payment, token, telemetry
+  or submission. The app binds to 127.0.0.1 and makes no runtime network requests. No new data were acquired; CHIRPS
+  was not resumed; no held-out region or later outcome was read.
 
 ## 1. Verdict
 
-See `reports/phase6_verdict.md` (one page).
-1. **The Phase-5 regret correction is confirmed independently.** I recomputed everything from the original tables with
-   exact arithmetic, then compared with the strategist's audit CSV: 48 of 48 rows agree.
-   - The Phase-5 WorldCover-2021 "bounds" were all-low / all-high **scenarios**. They are relabelled, and exact
-     conservative box bounds are added. k = 5 minimax: 9.68–11.85 % (60 m) and 9.71–12.49 % (120 m).
-   - Every Phase-5 ordering claim survives a direct pairwise check in the main universe.
-   - The 2021 top five {B03, X06, X07, X13, X17} is identified for every completion at both radii, for WorldCover 2021
-     v200 only.
-   - The status stays INCOMPLETE; no cause of the change is identified.
-2. **The planning decision is reproducible from evidence alone.** Stage A (2020 maps only) re-derives B03 X05 X06 X07
-   X17 (65/1463), with no 2021 information visible.
-3. **With WorldCover 2021 revealed, the conservative criterion keeps the list unchanged.** Largest of six losses 12.49 %,
-   against 15.58 % for following the latest map (X05 → X13), which would cost that much against the original maps.
-   This is a planning preference, not a probability or cost.
-4. **A working local state engine exists.** SQLite, append-only, explicit replay stages, CLI, JSON/GeoJSON export and
-   schema. It passes idempotency, quarantine, order-invariance, earlier-view-protection, late-arrival and correction
-   checks. It is a historical replay tool and data contract for Phase 7, not an operational digital twin.
-5. **The monitoring stream is reconstructible for 73.7 % of block-months** (87.8 % where a tall-tree cohort exists).
-   - Monsoon months are the weakest.
-   - Five blocks, including the 2021 entrant X13, have no tall-tree cohort.
-   - Monitoring is context only.
+See `reports/phase7_verdict.md`.
+1. **The app works and was checked in a real browser.**
+   - **Name:** ECORESOLVE, "Survey planning in Karnataka".
+   - **Opening view:** the decision itself, *Keep all five survey blocks* (B03 X05 X06 X07 X17). Worst-case regret is
+     12.49 % for keeping against 15.58 % for the best swap X05 → X13, a 3.09 pp difference. The view is labelled
+     "Historical replay" and "Field verification unknown".
+2. **Inputs audited.** All brief §1 checks pass and the 48 protected inputs are unchanged. The two reporting
+   discrepancies are corrected in a dated addendum, with the old files kept.
+3. **The additional mathematical finding is verified independently.** Separation is ≥ 2.6898 pp: 649/4276 against
+   259/2074. It is labelled post hoc, and the separation comparator (X05 → X16) is kept distinct from the runner-up
+   (X05 → X13).
 
-## 2. Work completed (by brief part)
+## 2. Launch (actual commands)
+
+| What | Command |
+|---|---|
+| Offline launch (repository) | double-click `ECORESOLVE.cmd` in the project root, or run `ECORESOLVE.cmd [--port N] [--no-browser]` |
+| Offline launch (distribution) | extract `dist\ECORESOLVE-7.0.0.zip` anywhere, then double-click `Start ECORESOLVE.cmd` |
+| First-time data build (separate setup; needs `.venv` + caches) | `ECORESOLVE_setup.cmd` (= `.venv\Scripts\python.exe scripts\phase7_build_app_data.py`) |
+| Rebuild the distribution | `.venv\Scripts\python.exe scripts\phase7_package_app.py` |
+| Stop | Ctrl+C, or **Replay & sources → Stop the local server** (token-protected `POST /api/shutdown`) |
+
+- **Requirements:** Python ≥ 3.9 (standard library only); no admin rights.
+- **Address and port:** `http://127.0.0.1:8765/`, falling back to the next free port.
+- **Distribution:** `dist/ECORESOLVE-7.0.0.zip`, 1.44 MB, 153 files, SHA-256 in `reports/phase7/distribution.json`.
+- **Not committed:** `dist/` is regenerated by the script above.
+
+## 3. Work completed (by brief part)
 
 | Part | Deliverable | Location |
 |---|---|---|
-| A1 | ZIP integrity (42/42), frozen hash, independent enumeration (80,730 / 2,220,075 sets) | `data/processed/phase6/partA_enumeration.json`, `partA_summary.json` |
-| A2–A5 | Scenario relabelling; exact box bounds with proof sketch and brute-force tests; both universes, 4 rules, k = 3/5/8, both radii; random-set box quantiles; pairwise checks; top-k identification | `reports/phase6_errata.md` E2–E4; `partA_interval_regret.csv`, `partA_dominance.csv`, `partA_topk_identification.csv`, `partA_random_sets_wc2021.json`; `src/ecoresolve/planning/regret_bounds.py` |
-| A6 | Lineage (per-block items; GLCLUC registration reads), planning record v2, card-link fix, taluk-restriction note | E5–E7; `partA_lineage.csv`, `planning_record_v2.json` |
-| A (dated) | Amendment notes appended to `reports/phase5_results.md` and `reports/phase5_verdict.md` (original text kept) | — |
-| B freeze | Protocol, config, evidence schema, input fingerprints (87 files) | `research/phase6_protocol.md`, `configs/phase6_config.json`, `configs/phase6_evidence_schema.json`, `data/processed/phase6/input_fingerprints.json` |
-| B engine | Store, views, monitoring summariser, CLI | `src/ecoresolve/state/` |
-| B streams | Map, monitoring (real), decisions + corrections, retrospective labels, late arrival | `data/processed/phase6/evidence/*.jsonl`, `monitoring_series_2020_2022.csv` |
-| B demos | Snapshots before/after maps, late arrival, correction, quarantine, idempotency, order invariance, earlier-view protection, exports | `data/processed/phase6/replay_results.json`, `replay_timeline_B03.csv`, `export/` |
-| C | Stage-A reproduction; 111 alternatives; latest-map comparison; SYNTHETIC sandbox | `partC_111_alternatives.csv`, `reports/phase6_results.md` §4, `reports/phase6/fig_111_alternatives.png` |
-| D | Validation design v2 (paper only) with verified counts, two designs, optional disagreement note | `research/phase6_validation_design_v2.md` |
-| E | Manuscript draft 2.2 (Appendix C only); changelog | `manuscripts/landsat_recovery_limits_draft2_2.md`, `manuscripts/draft2_changelog.md` |
-| Return list | Verdict, errata, results, access audit, commands, test report, figures, ZIP | `reports/phase6_*.md`, `reports/phase6/` |
+| §1.1 | Phase-6 ZIP 64/64; 31 / 27 / 4; 39 stages; A/B hashes; 111 sets × 6 losses (111/111 equal the archive); 48/48 corrected comparisons | `reports/phase7_input_audit.md`, `data/processed/phase7/input_audit.json` |
+| §1.2 | 8,209 → 8,202 reconciled; order invariance 39/39 stages × 3 seeds; cutoff 38/38 withheld + 38/38 perturbed, all in isolated temporary stores | same; errata P7-E1 |
+| §1.3–1.4 | Monitoring wording: 4 zero-cohort blocks + X12 insufficient; 180 = 144 + 36; 114. Months-since semantics: 799/799 rows; renamed field plus a derived inclusive age; never-reportable stays unknown | errata P7-E2, P7-E3; app Block evidence |
+| §1.5 | Separation statement derived before the CSV was opened; CSV agrees 111/111; the app does not read the CSV | audit §4; errata P7-E4 |
+| §1.6 | Observation / publication / acquisition / replay dates kept separate; WorldCover dates marked strategist-supplied; GLCLUC release unverified; `availability_known` unchanged | audit §5; errata P7-E5; app Sources table |
+| §2 | Four views (Decision, Compare plans, Block evidence, Replay & sources); projected map with true footprints and 30 m overlays; deep links; CSV; printable brief | `app/web/` |
+| §3 | Offline data build through the existing state engine; manifest and integrity check; loopback server; Windows launchers; distribution; tests | `scripts/phase7_build_app_data.py`, `app/server.py`, `ECORESOLVE.cmd`, `ECORESOLVE_setup.cmd`, `scripts/phase7_package_app.py`, `tests/test_phase7_app.py`, `app/e2e/run_e2e.cjs`, `scripts/phase7_launch_test.py` |
+| §3 demo | 3-minute script | `reports/phase7_demo_script.md` |
+| §4 | Recorded only: Design B preferred for future feasibility, ethics and cost review; Appendix C facts as supplied | `DECISIONS.md` D-050 |
+| §5 | Screenshots (desktop, laptop, tablet, mobile; missing-data state; pre-map stages); example CSVs and PDFs; test report; UI parity values; diagnostics ZIP | `reports/phase7/`, `reports/phase7_test_report.md`, `reports/phase7_ui_parity.md` |
 
-## 3. Which streams used real, retrospective, missing or synthetic records
+## 4. Verified features (each exercised in the browser test, 64/64)
 
-| Stream | Status |
-|---|---|
-| Map evidence (31 blocks; GLCLUC 2020, WorldCover 2020, WorldCover 2021 intervals) | **Real** Phase-5 records, hash-verified. The 2021 unknowns are kept as intervals. |
-| Monitoring (31 blocks × 36 months) | **Real** cached Landsat, computed under frozen rules. 294 block-months are **missing** (no cohort or < 10 valid pixels), never imputed. |
-| Retrospective labels (37 archived rows) | **Retrospective** (computed in 2026). 27 rows are suppressed, with their reasons. |
-| Decisions | **Real** past decisions plus dated Phase-6 corrections. |
-| Field verification | **Missing** (unknown) for every block. |
-| Unavailability constraint, retraction, field observation | **SYNTHETIC**, in the sandbox store only. 0 synthetic rows in the real store; none exported. |
+**Map**
+- Projected UTM 43N map, with no tiles, fonts or scripts from outside.
+- All 31 blocks are separated into kept, eligible, excluded and proposed (or would-leave and simulated-unavailable).
+- Overview zoom shows centroid symbols with collision-aware labels. Detail zoom shows true 1.92 km squares, with the
+  selected 30 m layer drawn in place; the grids are registered to the footprint origin, checked for 31/31 blocks.
+- Context: legend, grid-north arrow with the convergence note, scale bar, Fit, zoom and pan (mouse, wheel, touch,
+  keyboard).
+- Selection: keyboard block picker grouped by district, focusable markers, and tooltips with text equivalents.
+- Context layers: generalised geoBoundaries district outlines (ODbL, already local) and a 0.5° graticule. Nothing was
+  invented.
 
-## 4. Holdouts and data access
+**Linked state**
+- Block, alternative, preference, simulation, units and overlay are restorable through the URL hash.
+- The hash is sanitised per stage, so earlier stages never carry later state.
 
-See `reports/phase6_access_audit.md`.
-- **No network.** The Phase-4 download was not resumed, and its cache was not read.
-- **Blocks.** Only the 31 development blocks. The international holdouts, the locked Karnataka districts,
-  Mysuru/Chamarajanagar and the Raichur buffer were not touched.
-- **Dates.** Scenes dated on or after 2023-01-01 are dropped before any computation. The latest evidence `obs_end` is
-  2022-12-31.
-- **Unchanged.** Every frozen Phase-5 file and hash.
+**Compare plans**
+- Keep against the selected alternative on one common scale; 2021 ranges are hatched and labelled "not a confidence
+  interval"; the limiting scenario is marked.
+- Hectares and percent are separate views.
+- Table of 111 choices with frozen rank, Out/In filters, clear, sortable headers (`aria-sort`), row compare by mouse or
+  keyboard.
+- Range strip of all 111 plans: lowest to highest possible worst case, with the kept plan's ceiling drawn as a line.
+- Six-scenario (default) against 2021-only preference: display only; nothing is saved.
+- "Why this holds" separation explanation.
+- Simulated X05-unavailable exercise: 22 feasible plans, X13/X14 tie broken by the mean, one-action reset, SIMULATED
+  label on exports.
+
+**Block evidence**
+- Eligibility and exclusion reason, support, sources and versions.
+- Crop–tree proximity in px and ha at both radii; 2021 lo–hi with undetermined pixels.
+- Field status "unknown"; corrected site-specific lineage.
+- Up to 9 grids with alt text; field-card PNGs from Stage A.
+- X05 vs X13 contrast.
+- Monitoring: 36-month strip that distinguishes no cohort, insufficient cohort, suppressed and not-yet-observed; NDVI,
+  NDMI and anomaly panels on separate labelled scales, with breaks at gaps; values table; denominators 160/180 and
+  822/1,116 shown separately.
+- Retrospective labels in their own table.
+
+**Replay & sources**
+- 39-stage timeline with previous, next, play/pause and jump; month stages are distinguished from the archive, A and B.
+- Observed-against-imported B03 June-2021 late arrival (arrival 8196–8202), shown only from M2021-06.
+- Dated correction table: superseded values marked "not used".
+- Sources filtered by stage, with four kinds of date; stage-dependent limitations.
+
+**Exports and server**
+- CSV of the visible comparison (or the stage's own evidence at earlier stages), with stage, scenario, filters and
+  hash in header lines.
+- Printable A4 brief: map, IDs, six losses, sources, definition, caveats, scenario.
+- Server: integrity check with actionable error pages; clean shutdown.
 
 ## 5. Tests
 
-**245 passed, 1 skipped.**
-- The skip is the Phase-4 cache test, as before.
-- 42 of these tests are new in Phase 6: brute-force regret extremes, engine behaviour, monitoring cut-off, replanning,
-  the CLI, and a replay of the committed real evidence.
-- See `reports/phase6_test_report.md`.
+| Suite | Result |
+|---|---|
+| pytest (whole repository) | **259 passed, 1 skipped**. Skip: `test_phase4_locks.py:38`, no Phase-4 cache, as before. 14 of these are the new Phase-7 tests. |
+| Browser (headless Chrome, packaged distribution, via its launcher) | **64/64**; 95 requests, all to 127.0.0.1; no console errors |
+| Launch (path with spaces, busy port, shutdown, restart, corrupt data) | **7/7**; the root launcher was also checked |
+| Protected research inputs | 48/48 unchanged (audit before/after and pytest) |
 
-## 6. ZIP
+Full annotated report: `reports/phase7_test_report.md`.
 
-`reports/phase6/phase6_diagnostics.zip`, with a checksum record in `reports/phase6/phase6_diagnostics_manifest.json`.
-- **Contents:** reports, research documents, configs, figures, Part-A tables, replay results, evidence JSONL, exports,
-  code and tests, manuscript draft 2.2 with its changelog, the brief and the audit CSV, and the Phase-5 site cards
-  (under `cards/`, so their map links resolve).
-- **Checks after extraction:** every SHA-256, and every relative link in the cards.
-- **Excluded:** raw imagery, SQLite stores, credentials, restricted inputs and personal data.
+## 6. ZIPs (kept separate)
 
-## 7. Limitations (honest list)
+- **Diagnostics:** `reports/phase7/phase7_diagnostics.zip`, 2.9 MB, 40 members.
+  - Contents: audit, errata, verdict, test report, parity values, demo script, README, e2e/launch/pytest results, 21
+    screenshots, example CSVs and PDFs.
+  - Checks: SHA-256 manifest with 0 failures; index links relative, with 0 broken.
+- **Runnable distribution:** `dist/ECORESOLVE-7.0.0.zip`, not committed and regenerable.
 
-- **The replay is a reconstruction, not history.**
-  - The release dates of GLCLUC 2020, WorldCover 2020 and WorldCover 2021 were not verified, so the map stages are
-    explicit replay stages.
-  - The Landsat release lag is unknown, so availability at month end is a convention (`availability_known = 0`
-    everywhere).
-- **The box bounds are conservative.** Real label completions share tie cells across pixels within a radius, so the
-  true range can be narrower. These are not confidence intervals.
-- **The six-loss rule is one conservative preference.** It weights the four design scenarios and two 2021 radii
-  equally, through a maximum. Another defensible rule (e.g. 2021 only) would choose X13. The comparison is shown in full,
-  and no rule was tuned.
-- **The positive monitoring anomalies (median z ≈ +0.8 to +1.3) are not interpreted.** Candidate explanations include
-  wetter years, the sensor mix (Landsat 9 from late 2021, Landsat 7 on a drifting orbit) and the lack of a trend term.
-  - The series is unsmoothed and QA-masked only; single-month dips such as X07 in 2022-08 are not screened.
-  - The GLCLUC-2015 tall-tree cohort is tiny for X05 (17 px) and absent for X13.
-- **Not a digital twin.** No process model, no forecast, no present-day condition and no farm-management evidence.
-- **Validation design v2 has very little power.** Both designs are descriptive, with about 1 degree of freedom per
-  stratum. A field visit after 2027 measures present-day survey usefulness, not historical map accuracy.
-- **Appendix C restates the brief's description** of the OpenAI assistant. Model versions, the origin of the Phase 0–3
-  briefs and the authors' own checks remain for the PI.
+## 7. Limitations
+
+- **Historical replay only.** Field status is unknown everywhere. The app makes no claim about current conditions,
+  agroforestry, suitability, attribution, causality or accuracy.
+- **No stand-alone executable.** The distribution needs an installed Python 3.9+, and the launcher says so plainly if
+  it is missing.
+- **Browser coverage.** Only headless Chrome was tested; Edge, Firefox and Safari were not run. No screen-reader
+  session was run, and printing was checked as PDF only.
+- **Context layers.** The district outlines are generalised context (geoBoundaries ADM2, simplified at 250 m), not
+  official boundaries. No roads or basemap were added.
+- **The map is in grid north (UTM 43N).** Convergence at the blocks is 0.27°–0.79° and is stated on the arrow.
+- **Simulation scope.** The X05-unavailable view is precomputed at build time with the existing `cli.simulate` on an
+  isolated copy. Other blocks are not offered as unavailable. The brief named X05, and offering others would add
+  untested scope.
+- **The separation statement is post hoc** and was not part of the Phase-6 freeze.
+- **Source dates.** WorldCover publication dates are strategist-supplied, not fetched offline. The GLCLUC release date
+  remains unverified.
+- **Committed data bundle.** `app/data/` (8.6 MB, derived and allowlisted) is committed so the app runs from a clone.
+  Rebuilding it needs the local caches, which are git-ignored.
 
 ## 8. Decisions needed (strategist / PI)
 
-1. **Accept the Phase-6 errata** as the record of the Phase-5 2021 interpretation (scenarios relabelled; box bounds
-   added; ordering claims re-checked; top five identified for v200 only).
-2. **Replanning criterion.** Accept the six-loss conservative criterion as the default demonstration rule, or name the
-   alternative (e.g. 2021-only, or weighted). The engine accepts either without changing any stored evidence.
-3. **Phase 7.** Whether to authorise it, and its scope: a data contract consumer such as a read-only viewer, or more
-   streams. Not started.
-4. **Field validation.** Whether either paper design should go to ethics, permission and cost review (design A
-   restricted; design B probability-based). Nothing will be prepared until the PI decides.
-5. **Appendix C.** Confirm the facts: OpenAI product and model versions; whether the Phase 0–3 briefs came from the same
-   assistant; which parts of the briefs were written by people; the authors' own checks. Authors, order, funding, the
-   US $1,800 publication charge and submission remain open.
-6. **Map release dates.** Whether to record verified release dates for GLCLUC 2020, WorldCover 2020 and WorldCover 2021,
-   so the map stages can carry `availability_known = 1`. This needs only documentation lookups, not data.
+1. **Accept the Phase-7 errata addendum** (P7-E1 to P7-E5) and the post-hoc separation statement.
+2. **App acceptance.** Is the read-only replay and decision-support scope right? Should other unavailable-block
+   exercises be added in a later phase, through the same precomputed and tested route?
+3. **Distribution form.** Is a Python-based launcher acceptable, or is a signed stand-alone executable wanted? The
+   latter would need tooling, testing and possibly signing costs.
+4. **Field validation (record only, unchanged).** Design B is preferred for any future feasibility, ethics and cost
+   review. Nothing is authorised or prepared.
+5. **Appendix C, authorship, APC and submission** remain with the PI. Appendix C may name OpenAI ChatGPT/Codex for the
+   confirmed Phase 4–6 brief roles and the Phase 7 brief. Phase-7 engineering stays outside the article unless the
+   authors incorporate it. Model versions, the authors' checks and Phase 0–3 provenance are not inferred.
+6. **Phase 8.** Not started. Its scope is the strategist's to define.
 
 ## 9. Files and commits
 
-- **Commits (local only):**
-  - `b9c1b01`: Phase-6 freeze (protocol, config, schema, fingerprints, libraries, SYNTHETIC tests).
-  - `2fa7a82`: Phase-6 boundary (all results, reports, ZIP, handover, records).
-- **Reproduce:** `reports/phase6_commands.md`.
-- **Progress records:** `PROJECT_STATUS.md`, `TASKS.md`, `BLOCKERS.md`, `DECISIONS.md` (D-046–D-048), `CHANGELOG.md`,
-  `research/research_readiness.md` (gate G6).
+- **Commits (local only):** see the record line below.
+- **Reports:** `reports/phase7_verdict.md`, `phase7_input_audit.md`, `phase7_errata_addendum.md`,
+  `phase7_test_report.md`, `phase7_ui_parity.md`, `phase7_demo_script.md`; `reports/phase7/`.
+- **Code:** `app/` (server, web, data, README, e2e), `scripts/phase7_*.py`, `tests/test_phase7_app.py`, the
+  `ECORESOLVE*.cmd` launchers.
+- **Strategist inputs:** `ECORESOLVE_Phase_7.md`, `ECORESOLVE_Phase_6_decision_audit.csv`, both committed unchanged.
+- **Progress records:** `PROJECT_STATUS.md`, `TASKS.md`, `BLOCKERS.md`, `DECISIONS.md` (D-049–D-051), `CHANGELOG.md`,
+  `research/research_readiness.md` (gate G7).
