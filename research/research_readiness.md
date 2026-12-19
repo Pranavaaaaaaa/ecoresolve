@@ -77,3 +77,16 @@ discordance statistics on real data, labelled as pilot.
 
 **Recommendation:** do not expand forecasting. The strategist chooses between a single frozen held-out confirmation and
 the monitoring-only fallback.
+
+## Gate after Phase 4 (2026-12-19)
+| Gate | Criterion | Evidence | Verdict |
+|---|---|---|---|
+| G4.1 Freeze before access | Protocol, guard, decision code and hashes committed before any held-out read | `9fe4866`; the guard passed every request | **PASS** |
+| G4.2 Coverage (frozen check 5) | ≥ 1 scored cell in each of 6 biomes | Both Mediterranean held-out cells have 0 GLCLUC tall-tree blocks (`d5da4b4`) | **FAIL (by design flaw)**: CCI planning vs GLCLUC frame |
+| G4.3 Geographic confirmation of M4 | Frozen five-check rule | Not run; 10 cells sealed (strategist Option 1) | **INCONCLUSIVE** |
+| G4.4 Locks | No held-out outcome read; nothing after 2022-12 | Access audit and lock test | **PASS** |
+| G4.5 Paper | Draft with verified definitions and access levels | Draft 2 and change log; authors unassigned | **DRAFT 2** (PI decisions pending) |
+
+**Recommendation:** forecasting is closed for this model version, and monitoring is recommended (observed flags, with
+coverage and uncertainty reported). Any future geographic test is a new strategist decision. Phase 5 has not been
+started.

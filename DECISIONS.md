@@ -243,3 +243,58 @@ Only P202010 has usable baselines (the 1999 and 2000 windows lack 8-year Landsat
   - boreal shows no gain.
 - **Recommendation:** no forecasting expansion. Either a single frozen held-out confirmation, with a worst-case-label
   criterion, or the monitoring-only fallback. The strategist decides (B-16).
+
+**D-038 · 2026-12-19 · Phase-3 reporting errata (Phase 4 §1; decision unchanged).**
+- **Reproduced exactly from row-level files:** M3 0.1508553, M4 0.1456981, worst case [−0.0156492, +0.0055255].
+- **Corrections** (`reports/phase4_errata_phase3.md`):
+  - calendar counts;
+  - the unresolved-share definitions;
+  - observation share 84% → 82.97%, with the causal reading withdrawn;
+  - OLI-only marked inconclusive;
+  - rainfall split by stratum;
+  - period labels vs issue months;
+  - era grouping.
+- **Added:** the decomposition, in which nearly fully observed rows carry −0.004737 of −0.005157.
+- **Commit:** `87d4a7a`.
+
+**D-039 · 2026-12-19 · Phase-4 confirmation frozen before any held-out access.**
+- **Frozen artefacts:** protocol, manifest (allowlist of 12 cells, sources, dates ≤ 2022-12-31, 25 forbidden boxes),
+  decision rule in library code, prediction hash ledger, and freeze hashes over code and data.
+- **Commit:** `9fe4866`.
+
+**D-040 · 2026-12-19 · Phase-4 verdict INCONCLUSIVE (pre-specified coverage failure); held-out cells kept sealed.**
+- **Finding.** The frozen block draw read only the GLCLUC 2000 frame. Both Mediterranean held-out cells have 0 eligible
+  tall-tree blocks (max block share 0.016 and 0.219, against the ≥ 0.25 rule). Check 5 (all 6 biomes) therefore cannot
+  pass. Recorded in `d5da4b4`, before any held-out Landsat request.
+- **Cause.** The planning screen used ESA CCI 300 m tree-cover classes; the frame uses GLCLUC 30 m trees ≥ 5 m. The two
+  agree for 33 of 36 cells; all 3 disagreements are Mediterranean (`research/phase4_eligibility_discrepancy.md`).
+- **Strategist decision: Option 1.**
+  - The 10 cells with drawn blocks stay **sealed**: no Landsat, fire, rainfall, label or score.
+  - No substitution, no relaxed criterion.
+  - Forecasting is not extended for this version; the recommendation is monitoring.
+- **Holdouts.** None consumed. Sealed list: `data/processed/phase4/sealed_holdouts.json`, enforced by
+  `tests/test_phase4_locks.py`.
+
+**D-041 · 2026-12-19 · Manuscript draft 2 (reporting corrections only).**
+- **Corrections:**
+  - A₂ is the **signed** π⁺ − π⁻ (draft 1 called it one-sided);
+  - −0.045 etc. are drought-minus-placebo contrasts;
+  - impact occurrence is **not** pair-matched;
+  - L = 1 + the last non-recovered month (zero width = adjacent observations);
+  - 18,440 vs 15,015 / 67 units;
+  - 3 sampling groups vs 5 official zones;
+  - taluk sensitivity for all methods (M2 +0.0177 → −0.0821), labelled post hoc;
+  - archive wording ("not untouched");
+  - "previously reported";
+  - literature access levels (Dou full text; Kahveci & Malkoçoğlu, SAVI + NDMI, abstract).
+- **Venue.** Provisional JSTARS. Authors and approval unassigned; Appendices B and C are for the PI.
+- **Files.** Draft 1 is preserved; the change log is `manuscripts/draft2_changelog.md`.
+
+**D-042 · 2026-12-19 · Development rainfall sensitivity stopped incomplete (no result).**
+- **What happened.** CHIRPS was available on the single bounded check. The download for the 7 ERA5-fallback
+  development cells reached 2,770 of 3,528 windows (through 2013-10) at about 3.6 months/min, server-bound.
+- **Decision.** Following the strategist's instruction, the run was stopped gracefully, because completion was not
+  expected within 30 minutes. The cache was validated (0 invalid parts) and preserved; nothing was restarted.
+- **No partial analysis.** The missing months span the whole 2014–2022 scoring period.
+- **What still stands.** The Phase-3 "fallback cells removed" sensitivity (−0.0065).
+- **Report:** `reports/phase4_rain_sensitivity.md`.

@@ -58,6 +58,6 @@ two cells.
 
 **Development data used in Phase 4.**
 - The Phase-3 international development records and caches (§1 audit; rainfall sensitivity).
-- Native CHIRPS v3 for the 7 development fallback cells, written to a separate cache,
-  `data/intermediate/phase4_rainsens/`. The originals are not modified.
+- Native CHIRPS v3 (1981-01 … 2013-10) for the 7 development fallback cells, in a separate cache,
+  `data/intermediate/phase4_rainsens/`. The download is incomplete; the original caches are not modified.
 - The Phase-2C Karnataka tables, for the manuscript corrections.

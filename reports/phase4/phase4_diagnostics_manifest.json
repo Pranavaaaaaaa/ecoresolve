@@ -1,0 +1,251 @@
+{
+  "artefact": "Phase-4 diagnostics ZIP",
+  "created_utc": "2026-12-19T12:54:40+00:00",
+  "sources": [
+    {
+      "name": "reports/phase3/predictions_primary.csv",
+      "identifier": "d960fd1f8ea1bd49f031796a51681c53a09373568355fb09bfa9ffc047195ca2",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase3/period_scores_primary.csv",
+      "identifier": "6c7cea04723200ac5d27d840b45c3b941cb04cdbb11264b8bd2bdcfe09aff852",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase3/sensitivity_table.csv",
+      "identifier": "490bc2c9cb451cc4ea8c2a7ce99c6277eb06002880db14333b23f3e83e7e0cb0",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase3/cluster_deletion.csv",
+      "identifier": "57aeabea58e15aac8b393520df2cbc4181af3c2f4cf655efb3c2a10b5fa09836",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase3/cell_deletion.csv",
+      "identifier": "ef400e2728265125345431b3586e29f82c28e282cef3236e68d7e49fa5297257",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase3/calibration_M4.csv",
+      "identifier": "38aa86f54d145d02c0a6e350d35af2c53d18db6f5574c6c38cc3fdcb26495149",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase3/cutoff_invariance.csv",
+      "identifier": "ee603b8b210eab02f3d692886597fe68df4c8801177cfc874b986fa3cc2e71c1",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase3/hindcast_summary.json",
+      "identifier": "b296bc30677f9456cca924a675b92b7779199a257b51d5e389dda1b35b8c0032",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase3/label_status_by_biome.csv",
+      "identifier": "4a4febcfa2aa8b7a699fcf124d6895cccf291244659ff31c357badd03e37c284",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase3/attrition_table.csv",
+      "identifier": "d770d14a85911dd37cc6b70c656e3f92a69c3985269f97f222d25d8e7f24a41b",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase3/descriptive_shrub_open.csv",
+      "identifier": "9415686be93e921022b838d8d38584d2eaf172319a1e55f4ba293d785117e3d8",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase4/rain_sensitivity_download_log.json",
+      "identifier": "38d6c4b87f30c06f4ff502fefcf922b32a9987e5fc0772b2d5dacf77d8f4f05d",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase4/chirps_availability_check.json",
+      "identifier": "bce2c5bd09c6b7661b1c52d70222e914b00041fdece94fedb3ffb5e91cbc8672",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase4/dev_audit.json",
+      "identifier": "d68fd5a4b2c1083ac63c240a15e73a94dc083f04ba6d07f1d0e3c8594b7a9728",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase4/dev_audit_coverage_scored_vs_test.csv",
+      "identifier": "6e24fdd4c0901f4650751f6be729623062114a9637e7072d4f7dcb0e029a1d30",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase4/dev_audit_period_issue_map.csv",
+      "identifier": "0472f55393e62399646e06176ed3036803e2cbadd2eb16b73fb51e2c8d28fc4c",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase4/dryrun_dev_pseudo_holdout.json",
+      "identifier": "2264373ffecf4aa4a6264818366619497888e64c964a8d58484a4c2bc4acf8b8",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase4_errata_phase3.md",
+      "identifier": "4583f6ce07a24d89f6aeb5f80539cb1e42ec339b5bd605b84a21a66af8ae0d18",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase4_access_audit.md",
+      "identifier": "3b98c9c6720ea23b06cd3649d37dd8236f1e12fb0dd4b59f589c4c4a9bcdab53",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase4_verdict.md",
+      "identifier": "daa6727f44f68e486ae7ebf632ea89dec4bfaed45e6895cacf4eea85b75fd966",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase4_rain_sensitivity.md",
+      "identifier": "4c741648cc3e7a2cb34606fea0e8fae836df571a5bac0e63bed53715a904a032",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase4/coverage_disposition_prelabel.json",
+      "identifier": "ba8b002683a34f612c61bdc94ddceeab19c753219522f6dccf2ae9cf0f36d771",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "reports/phase4/eligibility_cci_vs_glcluc.csv",
+      "identifier": "a29fc28a694f0bb22138d1132e7d7b66f79be08680c5dc2f20fbe03df36a877b",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "data/processed/phase4/frame_feasibility_phase4.csv",
+      "identifier": "707979f4316b7152a6065a2a9499a61a2c0e7f103813883067f8386969de4dc3",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "data/processed/phase4/sealed_holdouts.json",
+      "identifier": "a6a804336639524bac7238e97b31ae7c9320884a8847aaacab6b3dd0f8b0a19e",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "data/processed/phase4/extraction_log_phase4.jsonl",
+      "identifier": "05d180f2980a1dd1e697faec240df6e55a481b8c7db97830571b19354472a781",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "research/phase4_eligibility_discrepancy.md",
+      "identifier": "02c06c82fd7938f251cefcbd256526473e10e09797ddf20da75e81346e7e693b",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "research/phase4_protocol.md",
+      "identifier": "b6e067f954392acc2df2b4e183d0be04464f914fd41c33bf73c095b0716447d8",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "configs/phase4_manifest.json",
+      "identifier": "a9b8273ade73199eb40b870dda4f1b3231591f990adbbe4f2115d536cc405041",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    },
+    {
+      "name": "configs/phase4_freeze_hashes.json",
+      "identifier": "bc0435096a69fb2bac424593876bc01b83fb917f3f93b0ac8f24afe9ca67834e",
+      "native_resolution": "n/a (derived table)",
+      "licence": "project-internal; no raw third-party data",
+      "access_date": "2026-12-19"
+    }
+  ],
+  "parameters": {
+    "files": 30,
+    "groups": [
+      "development_predictions",
+      "development_scores_uncertainty_sensitivity",
+      "phase4_audits",
+      "eligibility_and_locks",
+      "freeze"
+    ]
+  },
+  "outputs": [
+    {
+      "path": "reports/phase4/phase4_diagnostics.zip",
+      "sha256": "17f0572bdc0a9b7dc9a9e9053f8a27450a4a751f22ac4d01289967d6fb0eb64e"
+    }
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows 11",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rasterio": "1.5.2",
+      "pystac-client": "0.9.1",
+      "planetary-computer": "1.0.0",
+      "lifelines": "0.30.3",
+      "scikit-survival": "0.28.0",
+      "xgboost": "3.4.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0"
+    }
+  },
+  "notes": "development only; held-out cells sealed (strategist Option 1); no imagery, caches or full texts"
+}

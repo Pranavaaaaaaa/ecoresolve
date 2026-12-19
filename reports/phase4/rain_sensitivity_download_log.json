@@ -1,0 +1,36 @@
+{
+ "stopped_utc": "2026-12-19T12:53:29+00:00",
+ "reason": "observed throughput ~3.6 months/min (all 7 cells) left ~111 months (~31 min) of download plus the records/evaluate stages: expected completion > 30 min, so the run was stopped per the strategist's instruction (no restart from scratch, no retry loop)",
+ "valid_cached_parts": 2770,
+ "invalid_parts_quarantined": [],
+ "required_parts": 3528,
+ "per_cell_valid_months": {
+  "+102.5_+25.5": 394,
+  "+103.5_+20.5": 396,
+  "+110.5_+30.5": 394,
+  "+81.5_+19.5": 396,
+  "-49.5_-26.5": 395,
+  "-56.5_-22.5": 398,
+  "-71.5_-44.5": 397
+ },
+ "first_missing_month_per_cell": {
+  "+102.5_+25.5": "201311",
+  "+103.5_+20.5": "201401",
+  "+110.5_+30.5": "201311",
+  "+81.5_+19.5": "201401",
+  "-49.5_-26.5": "201311",
+  "-56.5_-22.5": "201402",
+  "-71.5_-44.5": "201401"
+ },
+ "missing_months_per_cell": {
+  "+102.5_+25.5": 110,
+  "+103.5_+20.5": 108,
+  "+110.5_+30.5": 110,
+  "+81.5_+19.5": 108,
+  "-49.5_-26.5": 109,
+  "-56.5_-22.5": 106,
+  "-71.5_-44.5": 107
+ },
+ "cache": "data/intermediate/phase4_rainsens/chirps_parts/ (git-ignored; resumable: stage_download skips existing parts)",
+ "months_complete_all_cells": 394
+}

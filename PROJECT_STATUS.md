@@ -1,4 +1,39 @@
-# Project status: 2026-12-19 (end of Phase 3)
+# Project status: 2026-12-19 (end of Phase 4)
+
+**Phase 4 is complete and stopped at the phase boundary.** Phase 5 has not been started. The next step is the
+strategist's review of `RESEARCH_HANDOVER.md` and `reports/phase4_verdict.md`.
+
+## Phase 4 in brief
+**Confirmation verdict: INCONCLUSIVE (pre-specified coverage failure).**
+- The frozen block draw found no eligible GLCLUC tall-tree block in either Mediterranean held-out cell. The six-biome
+  coverage check therefore cannot pass.
+- This was recorded before any held-out Landsat request (`d5da4b4`).
+- Strategist Option 1: the other 10 held-out cells stay **sealed**. Nothing was substituted or relaxed.
+- Forecasting is closed for this version, and monitoring is recommended.
+
+**Cause.** The planning screen (ESA CCI 300 m tree classes) and the frozen frame (GLCLUC 30 m, trees ≥ 5 m) disagree
+for Mediterranean cells (`research/phase4_eligibility_discrepancy.md`).
+
+**Development audit.** The Phase-3 scores are reproduced exactly. The reporting errata do not change the Phase-3
+decision (`reports/phase4_errata_phase3.md`).
+
+**Rainfall sensitivity.** CHIRPS replaced the ERA5 fallback for 7 development cells; this is development only
+(`reports/phase4_rain_sensitivity.md`). The single bounded CHIRPS check succeeded, but the development sensitivity is **incomplete**. The download was stopped at 2,770 / 3,528 windows (through 2013-10) because completion was not expected within 30 minutes. No result exists; the cache is preserved and resumable.
+
+**Manuscript draft 2.** `manuscripts/landsat_recovery_limits_draft2.md`, with its change log. Corrections: the signed A₂,
+the unmatched impact comparison, the interval convention, the counts and the wording. Provisional venue JSTARS; authors
+unassigned.
+
+**Literature.** `research/phase4_literature_access.md`. Dou 2024 was read in full; the other five works remain blocked
+or abstract-only.
+
+**Locks.**
+- Consumed: none.
+- Read for the 12 held-out cells: only the GLCLUC 2000 screening frame.
+- Still locked: the Karnataka regions, outcomes from 2023-06 onward, and the quarantines.
+
+---
+# Previous status: end of Phase 3 (kept for reference)
 
 **Phase 3 is complete and stopped at the phase boundary** (a single run plus a paper draft). The next step is the
 strategist's review of `RESEARCH_HANDOVER.md` and `reports/phase3_decision_summary.md`.

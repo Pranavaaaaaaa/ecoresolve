@@ -50,39 +50,40 @@ def stage_download() -> None:
     from rasterio.windows import from_bounds
     OUT.mkdir(parents=True, exist_ok=True)
     log = []
-    for c in fallback_cells().itertuples():
-        f = stack_path(c.lon, c.lat)
-        if f.exists():
-            continue
-        parts = OUT / "chirps_parts" / f"{c.lon:+.1f}_{c.lat:+.1f}"
-        parts.mkdir(parents=True, exist_ok=True)
-        t0 = time.time()
+    cells = [c for c in fallback_cells().itertuples() if not stack_path(c.lon, c.lat).exists()]
+    parts = {c.cell_id: OUT / "chirps_parts" / f"{c.lon:+.1f}_{c.lat:+.1f}" for c in cells}
+    for p in parts.values():
+        p.mkdir(parents=True, exist_ok=True)
+    t0 = time.time()
 
-        def read(d, lon=c.lon, lat=c.lat, parts=parts):
-            pf = parts / f"{d:%Y%m}.npy"
-            if pf.exists():
-                return np.load(pf)
-            for attempt in range(12):
-                try:
-                    with rasterio.Env(**X.GENV), rasterio.open("/vsicurl/" + X.CHIRPS.format(y=d.year, m=d.month)) as s:
-                        w = from_bounds(lon - 1, lat - 1, lon + 1, lat + 1, s.transform).round_offsets().round_lengths()
+    def read_month(d):
+        """Open each monthly global COG once and read every cell's 2 x 2 deg window (same window rule as Phase 3)."""
+        todo = [c for c in cells if not (parts[c.cell_id] / f"{d:%Y%m}.npy").exists()]
+        if not todo:
+            return True
+        for attempt in range(12):
+            try:
+                with rasterio.Env(**X.GENV), rasterio.open("/vsicurl/" + X.CHIRPS.format(y=d.year, m=d.month)) as s:
+                    for c in todo:
+                        w = from_bounds(c.lon - 1, c.lat - 1, c.lon + 1, c.lat + 1, s.transform).round_offsets().round_lengths()
                         a = s.read(1, window=w, boundless=True, fill_value=-9999).astype("float32")
-                    np.save(pf, a)
-                    return a
-                except Exception:  # noqa: BLE001
-                    time.sleep(min(90, 10 * (attempt + 1)))
-            return None
+                        np.save(parts[c.cell_id] / f"{d:%Y%m}.npy", a)
+                return True
+            except Exception:  # noqa: BLE001
+                time.sleep(min(90, 10 * (attempt + 1)))
+        return False
 
-        with ThreadPoolExecutor(8) as ex:
-            got = list(ex.map(read, RMONTHS))
-        miss = sum(g is None for g in got)
+    with ThreadPoolExecutor(8) as ex:
+        ok = list(ex.map(read_month, RMONTHS))
+    print("months unreadable:", ok.count(False), round(time.time() - t0), "s", flush=True)
+    for c in cells:
+        fs = [parts[c.cell_id] / f"{d:%Y%m}.npy" for d in RMONTHS]
+        miss = sum(not f.exists() for f in fs)
         if miss:
             log.append({"cell_id": c.cell_id, "status": f"incomplete ({miss} months unreadable)"})
-            print(c.cell_id, "incomplete", miss, flush=True)
             continue
-        np.save(f, np.stack(got))
-        log.append({"cell_id": c.cell_id, "status": "ok", "seconds": round(time.time() - t0)})
-        print(c.cell_id, "ok", round(time.time() - t0), "s", flush=True)
+        np.save(stack_path(c.lon, c.lat), np.stack([np.load(f) for f in fs]))
+        log.append({"cell_id": c.cell_id, "status": "ok", "seconds_all_cells": round(time.time() - t0)})
     p = REP / "rain_sensitivity_download_log.json"
     old = json.loads(p.read_text()) if p.exists() else []
     p.write_text(json.dumps(old + log, indent=1))

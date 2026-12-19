@@ -83,7 +83,20 @@ Legend: [x] done (artefact exists) · [~] partial · [ ] open · (B-n) blocked, 
       invariance
 - [x] Methods manuscript draft with figures, tables and number provenance
 - [x] Phase-2C wording errata (rule-6 margin; TM non-recovery; C1)
-- [ ] Strategist: decide on the held-out confirmatory test or the monitoring-only fallback (handover §Decisions)
+- [x] Strategist: decided — held-out confirmation authorised (Phase 4)
 - [ ] Full texts for the manuscript's related work (B-3), author list, dataset citations
-- [ ] Re-run rainfall for the 7 fallback cells with CHIRPS once the server returns (sensitivity only; the frozen run
-      stands)
+- [~] Re-run rainfall for the 7 fallback cells with CHIRPS (Phase 4: download 78.5%, stopped; optional to finish)
+
+## Phase 4: one geographic confirmation + manuscript corrections (2026-12-19)
+- [x] §1 development audit reproduces Phase 3 exactly; errata; decomposition; label-semantics tests (`87d4a7a`)
+- [x] Freeze before any held-out access: protocol, manifest/allowlist guard, decision code, hash ledger (`9fe4866`)
+- [x] Held-out block draw (frame only): both Mediterranean cells have 0 eligible blocks, so coverage fails (`d5da4b4`)
+- [x] Strategist Option 1: 10 cells sealed; verdict INCONCLUSIVE (coverage failure); access audit; CCI vs GLCLUC note
+- [x] One bounded CHIRPS check (available)
+- [~] Development rainfall sensitivity: stopped at 78.5% download (>30 min remaining); cache preserved; no result (`reports/phase4_rain_sensitivity.md`)
+- [x] Manuscript draft 2 + change log; JSTARS framing; contribution checklist; AI-use statement draft
+- [x] Legal full-text attempts and access log (`research/phase4_literature_access.md`)
+- [x] Diagnostics ZIP (`reports/phase4/phase4_diagnostics.zip`); handover; progress files
+- [ ] (B-17) Strategist: any future geographic test requires a new protocol (not authorised; no Phase 5)
+- [ ] (B-18) PI: authorship, venue, APC, AI-use statement, submission approval
+- [ ] (B-3) PI: institutional full texts (Anwer, De Vos, Yan, Kahveci, Kladny)

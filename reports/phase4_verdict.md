@@ -54,8 +54,8 @@ The access audit is in `reports/phase4_access_audit.md`.
 
 **Completed regardless of the verdict.**
 - The §1 audit and errata.
-- The development rainfall sensitivity (CHIRPS was reachable on the single bounded check):
-  `reports/phase4_rain_sensitivity.md`.
+- The development rainfall sensitivity was attempted (CHIRPS was reachable on the single bounded check) but is
+  **incomplete**: it stopped at 78.5% of the download and has no result (`reports/phase4_rain_sensitivity.md`).
 - Manuscript draft 2 with its change log (`manuscripts/landsat_recovery_limits_draft2.md`,
   `manuscripts/draft2_changelog.md`).
 - The literature access log (`research/phase4_literature_access.md`).

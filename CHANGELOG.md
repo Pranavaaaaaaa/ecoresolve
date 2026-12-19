@@ -105,3 +105,32 @@ declaration; `fe4894c` extraction; `f2418bc` results.
 
 **Results.** The hindcast verdict is positive by the frozen rule but small (D-037). The methods-paper draft is written.
 Phase-2C errata are recorded (D-035).
+
+## 2026-12-19 — Phase 4 (one geographic confirmation + manuscript corrections)
+**§1 audit** (`87d4a7a`). The Phase-3 development scores are reproduced exactly. Reporting errata were issued, with the
+decision unchanged (D-038). A completeness decomposition and label-semantics tests were added.
+
+**Freeze** (`9fe4866`). Protocol, manifest and allowlist guard, decision rule in code, prediction hash ledger, and freeze
+hashes (D-039).
+
+**Held-out block draw** (`d5da4b4`). Only the frame was read. Both Mediterranean held-out cells have no GLCLUC tall-tree
+block, so the six-biome coverage check cannot pass.
+
+**Strategist Option 1.**
+- The 10 other cells stay sealed.
+- Verdict INCONCLUSIVE (coverage failure) (D-040).
+- New: the access audit, the CCI vs GLCLUC eligibility note, and a sealed-holdout lock test.
+
+**Rainfall sensitivity.** One bounded CHIRPS check succeeded. The development-only CHIRPS sensitivity for the 7
+ERA5-fallback cells was started; the reader was made month-major, one file open per month for all cells. It was
+**stopped at 78.5% of the download**, because completion was not expected within 30 min. There is no result; the cache
+is preserved (D-042).
+
+**Manuscript draft 2.**
+- Corrections: the signed A₂, the unmatched impact comparison, the interval convention, the counts, the zones and
+  taluks, and the wording (D-041).
+- Additions: JSTARS framing and abstract, the contribution checklist, and a draft AI-use statement.
+
+**Literature.** The access log was written; Dou 2024 was read in full; the novelty matrix access levels were updated.
+
+**Package.** The diagnostics ZIP, the handover (Phase-3 handover preserved) and the progress files.
