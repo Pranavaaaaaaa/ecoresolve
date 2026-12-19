@@ -136,8 +136,8 @@ puppeteer-core 24.43.1 (test-only).
   - the rainfall sensitivity is incomplete (`reports/phase8_final_project_summary.md`).
 
 ## 9. Files and commits
-- **Commits (local only):** the Phase-8 boundary commit and a follow-up recording its id. Ids in the follow-up
-  section below. Nothing pushed.
+- **Commits (local only):** `efa3834` Phase-8 boundary (app 7.0.1, scripts, tests, reports, manuscript draft 3, records,
+  strategist brief); a follow-up commit records this id. Nothing pushed.
 - **Reports:**
   - `reports/phase8_verdict.md`, `phase8_test_report.md`, `phase8_ui_parity.md`;
   - `phase8_engineering_report.md` (diagram `reports/phase8/architecture.svg`), `phase8_demo_script.md`;

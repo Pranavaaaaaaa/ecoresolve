@@ -221,3 +221,4 @@ Nothing pushed.
   project summary, PI checklist, contribution log, test report, UI parity, commands, verdict.
 - Diagnostics ZIP `reports/phase8/phase8_diagnostics.zip`, verified after extraction.
 - Handover (Phase-7 handover archived as `RESEARCH_HANDOVER_phase7.md`); records D-052 to D-054, gate G8.
+- Boundary commit `efa3834` (local only), recorded in RESEARCH_HANDOVER.md and PROJECT_STATUS.md.

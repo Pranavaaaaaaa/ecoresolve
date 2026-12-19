@@ -11,6 +11,7 @@
   46/46; demo 11/11; pytest 266 passed, 1 skipped. Protected inputs 47/47 unchanged.
 - **Manuscript.** Draft 3 review copy with changelog and evidence table; ready for PI review, not for submission.
 - **Locks.** All unchanged; no download, no rainfall work, no holdout, no selection rerun.
+- **Commit.** Boundary `efa3834` (local only; not pushed).
 
 ---
 # Previous status: end of Phase 7 (kept for reference)
