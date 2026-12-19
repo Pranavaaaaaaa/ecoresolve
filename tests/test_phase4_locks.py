@@ -48,3 +48,17 @@ def test_phase4_caches_end_by_2022():
         assert pd.to_datetime(pd.read_csv(f).month).max() <= END, f.name
     for f in C4.glob("fire_*.npz"):
         assert pd.to_datetime(np.load(f, allow_pickle=False)["months"]).max() <= END, f.name
+
+
+def test_heldout_cells_remain_sealed_after_option_1():
+    """Strategist Option 1 (2026-12-19): no held-out Landsat, fire, rainfall, record or prediction file may exist."""
+    s = json.loads((P4 / "sealed_holdouts.json").read_text(encoding="utf-8"))
+    assert {c["cell_id"] for c in s["cells"]} == set(ALLOW)
+    assert sum(c["blocks_drawn"] > 0 for c in s["cells"]) == 10
+    forbidden = ["block_H*.npz", "scenes_H*.csv", "rain_H*.csv", "fire_H*.npz", "features_phase4*.parquet", "labels_phase4*.parquet"]
+    for pat in forbidden:
+        assert not list((ROOT / "data").rglob(pat)), pat
+    rep = ROOT / "reports" / "phase4"
+    assert not (rep / "prediction_hash_ledger.json").exists() and not (rep / "confirmation_summary.json").exists()
+    log = [json.loads(x) for x in (P4 / "extraction_log_phase4.jsonl").read_text(encoding="utf-8").splitlines() if x.strip()]
+    assert {r["stage"] for r in log} <= {"select"}

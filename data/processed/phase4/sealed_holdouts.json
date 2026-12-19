@@ -1,0 +1,168 @@
+{
+ "_doc": "Phase-4 held-out cell status after the strategist's Option 1 (2026-12-19). These cells are NOT consumed: only the GLCLUC 2000 screening frame (no outcome) was read for the block draw. Any future use needs a new strategist-approved, frozen protocol; this phase authorises none.",
+ "decision": "strategist Option 1: keep the 10 cells with drawn blocks sealed; record INCONCLUSIVE (coverage failure)",
+ "inputs_read_for_heldout_cells": [
+  "GLCLUC 2000 v2 tree classes on the 8 x 8 block lattice (frame), 12 cells, select stage",
+  "the same GLCLUC frame recomputed for the 2 Mediterranean cells (verification)"
+ ],
+ "not_read": [
+  "Landsat C2 L2 (any scene)",
+  "GLCLUC 2005-2020 at block level",
+  "MODIS fire",
+  "CHIRPS / ERA5 for Phase 4",
+  "calendars",
+  "risk sets",
+  "features",
+  "labels",
+  "predictions",
+  "scores"
+ ],
+ "cells": [
+  {
+   "cell_id": "boreal|Nearctic|-75.5|+56.5",
+   "biome": "boreal",
+   "realm": "Nearctic",
+   "status": "SEALED (drawn block ids recorded; no Landsat, rainfall, fire, label or score read)",
+   "blocks_drawn": 4,
+   "block_ids": [
+    "H000",
+    "H001",
+    "H002",
+    "H003"
+   ]
+  },
+  {
+   "cell_id": "boreal|Nearctic|-66.5|+55.5",
+   "biome": "boreal",
+   "realm": "Nearctic",
+   "status": "SEALED (drawn block ids recorded; no Landsat, rainfall, fire, label or score read)",
+   "blocks_drawn": 4,
+   "block_ids": [
+    "H004",
+    "H005",
+    "H006",
+    "H007"
+   ]
+  },
+  {
+   "cell_id": "mediterranean|Australasia|+115.5|-27.5",
+   "biome": "mediterranean",
+   "realm": "Australasia",
+   "status": "NO ELIGIBLE TALL-TREE BLOCK under the frozen GLCLUC frame (no Landsat read)",
+   "blocks_drawn": 0,
+   "block_ids": []
+  },
+  {
+   "cell_id": "mediterranean|Australasia|+135.5|-33.5",
+   "biome": "mediterranean",
+   "realm": "Australasia",
+   "status": "NO ELIGIBLE TALL-TREE BLOCK under the frozen GLCLUC frame (no Landsat read)",
+   "blocks_drawn": 0,
+   "block_ids": []
+  },
+  {
+   "cell_id": "savanna|Australasia|+131.5|-13.5",
+   "biome": "savanna",
+   "realm": "Australasia",
+   "status": "SEALED (drawn block ids recorded; no Landsat, rainfall, fire, label or score read)",
+   "blocks_drawn": 4,
+   "block_ids": [
+    "H008",
+    "H009",
+    "H010",
+    "H011"
+   ]
+  },
+  {
+   "cell_id": "savanna|Australasia|+140.5|-8.5",
+   "biome": "savanna",
+   "realm": "Australasia",
+   "status": "SEALED (drawn block ids recorded; no Landsat, rainfall, fire, label or score read)",
+   "blocks_drawn": 4,
+   "block_ids": [
+    "H012",
+    "H013",
+    "H014",
+    "H015"
+   ]
+  },
+  {
+   "cell_id": "temperate_forest|Nearctic|-128.5|+54.5",
+   "biome": "temperate_forest",
+   "realm": "Nearctic",
+   "status": "SEALED (drawn block ids recorded; no Landsat, rainfall, fire, label or score read)",
+   "blocks_drawn": 4,
+   "block_ids": [
+    "H016",
+    "H017",
+    "H018",
+    "H019"
+   ]
+  },
+  {
+   "cell_id": "temperate_forest|Nearctic|-82.5|+37.5",
+   "biome": "temperate_forest",
+   "realm": "Nearctic",
+   "status": "SEALED (drawn block ids recorded; no Landsat, rainfall, fire, label or score read)",
+   "blocks_drawn": 4,
+   "block_ids": [
+    "H020",
+    "H021",
+    "H022",
+    "H023"
+   ]
+  },
+  {
+   "cell_id": "tropical_dry_forest|Neotropic|-64.5|-18.5",
+   "biome": "tropical_dry_forest",
+   "realm": "Neotropic",
+   "status": "SEALED (drawn block ids recorded; no Landsat, rainfall, fire, label or score read)",
+   "blocks_drawn": 4,
+   "block_ids": [
+    "H024",
+    "H025",
+    "H026",
+    "H027"
+   ]
+  },
+  {
+   "cell_id": "tropical_dry_forest|Neotropic|-36.5|-7.5",
+   "biome": "tropical_dry_forest",
+   "realm": "Neotropic",
+   "status": "SEALED (drawn block ids recorded; no Landsat, rainfall, fire, label or score read)",
+   "blocks_drawn": 4,
+   "block_ids": [
+    "H028",
+    "H029",
+    "H030",
+    "H031"
+   ]
+  },
+  {
+   "cell_id": "tropical_rainforest|Australasia|+137.5|-2.5",
+   "biome": "tropical_rainforest",
+   "realm": "Australasia",
+   "status": "SEALED (drawn block ids recorded; no Landsat, rainfall, fire, label or score read)",
+   "blocks_drawn": 4,
+   "block_ids": [
+    "H032",
+    "H033",
+    "H034",
+    "H035"
+   ]
+  },
+  {
+   "cell_id": "tropical_rainforest|Australasia|+143.5|-6.5",
+   "biome": "tropical_rainforest",
+   "realm": "Australasia",
+   "status": "SEALED (drawn block ids recorded; no Landsat, rainfall, fire, label or score read)",
+   "blocks_drawn": 4,
+   "block_ids": [
+    "H036",
+    "H037",
+    "H038",
+    "H039"
+   ]
+  }
+ ]
+}

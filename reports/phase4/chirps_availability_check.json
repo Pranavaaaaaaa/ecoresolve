@@ -1,0 +1,13 @@
+{
+ "purpose": "Phase-4 section 4: ONE bounded CHIRPS availability check for the 7 ERA5-fallback development cells (no waiting loop)",
+ "url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/global/cogs/chirps-v3.0.1981.01.cog",
+ "bound": "3 attempts, 45 s timeout, 60 s apart",
+ "attempts": [
+  {
+   "attempt": 1,
+   "utc": "2026-12-19T10:38:56+00:00",
+   "result": "ok"
+  }
+ ],
+ "available": true
+}
