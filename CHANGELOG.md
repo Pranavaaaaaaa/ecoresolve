@@ -87,7 +87,7 @@
 
 ## 2026-12-19: Phase 3 (methods manuscript + international development hindcast)
 **Commits:** `f31b140` freeze; `f44a752` sample, code and manuscript; `ce70ea1` technical check; `959dc72` fallback
-declaration; `fe4894c` extraction; plus the results commit (see `RESEARCH_HANDOVER.md`).
+declaration; `fe4894c` extraction; `f2418bc` results.
 
 **New code:**
 - `recovery/stress.py`: run rule, labels, calendar, issue records, cutoff-invariance tests;

@@ -102,5 +102,4 @@ are kept as `RESEARCH_HANDOVER_phase2c.md` (with an erratum) and `RESEARCH_HANDO
 
 **Commands:** listed in `reports/phase3_hindcast_results.md` §6 and in the manuscript §7.
 
-**Git (local only, never pushed):** `f31b140` → `f44a752` → `ce70ea1` → `959dc72` → `fe4894c` → results commit
-(recorded in the CHANGELOG once made).
+**Git (local only, never pushed):** `f31b140` → `f44a752` → `ce70ea1` → `959dc72` → `fe4894c` → `f2418bc` (results).
