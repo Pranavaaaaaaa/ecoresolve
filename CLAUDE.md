@@ -61,7 +61,7 @@ landscapes of Karnataka, India. The full original brief is in `docs/master_promp
   identifiable (SYNTHETIC validation).
 - Global scope: Karnataka is the development region. No 30 m extraction elsewhere until
   `research/global_benchmark_design.md` is approved.
-- Never push to a remote. Never use the gcloud credentials on this machine.
+- Never push to any remote other than the private GitHub repository `origin` (github.com/Pranavaaaaaaa/ecoresolve), which the user authorised on 2026-12-30 (D-055). Never make it public or publish anything else without PI approval. Never use the gcloud credentials on this machine.
 
 ## Engineering conventions
 - Python ≥3.11, package in `src/ecoresolve`, venv in `.venv` (`.venv/Scripts/python.exe` on Windows).

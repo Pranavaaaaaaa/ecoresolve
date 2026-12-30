@@ -8,6 +8,19 @@ See `PROJECT_STATUS.md`.
 > Satellite-index recovery is a *spectral proxy*. Nothing in this repository should be read
 > as evidence of ecological recovery or of restoration benefit.
 
+## Project team
+
+**Rohan, Pranav, Saurya and Mohammad** shared the planning and execution of ECORESOLVE. The team combined its ideas and implementation work across research, analysis and application development.
+
+The team worked across roles. The following proposed leads give each area a point of contact while the team reviews the division of responsibilities.
+
+| Team member | Planning responsibilities | Execution responsibilities |
+|---|---|---|
+| Rohan | Research questions, literature review and experimental design | Maintain the protocols, check references and trace manuscript claims to evidence |
+| Pranav | Geospatial sampling, data selection and quality controls | Prepare rainfall and satellite inputs, check map alignment and maintain data provenance |
+| Saurya | Recovery measures, evaluation criteria and survey optimisation | Run statistical comparisons, reproduce shortlist calculations and check sensitivity to missing data |
+| Mohammad | Application design, historical replay and release testing | Integrate the evidence store, maintain maps and exports, run regression tests and package releases |
+
 ## Quick start (Windows, PowerShell or Git Bash)
 ```bash
 python -m venv .venv

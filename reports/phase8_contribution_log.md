@@ -3,6 +3,21 @@
 *Records who or what produced each kind of work, as far as the repository and the phase briefs document it. Nothing
 here asserts a human action that is not documented. Model versions are not inferred.*
 
+## Project team
+
+**Rohan, Pranav, Saurya and Mohammad** shared the planning and execution of ECORESOLVE. The team combined its ideas and implementation work across research, analysis and application development.
+
+The team worked across roles. The following proposed leads give each area a point of contact while the team reviews the division of responsibilities.
+
+| Team member | Planning responsibilities | Execution responsibilities |
+|---|---|---|
+| Rohan | Research questions, literature review and experimental design | Maintain the protocols, check references and trace manuscript claims to evidence |
+| Pranav | Geospatial sampling, data selection and quality controls | Prepare rainfall and satellite inputs, check map alignment and maintain data provenance |
+| Saurya | Recovery measures, evaluation criteria and survey optimisation | Run statistical comparisons, reproduce shortlist calculations and check sensitivity to missing data |
+| Mohammad | Application design, historical replay and release testing | Integrate the evidence store, maintain maps and exports, run regression tests and package releases |
+
+The team supplied the names and confirmed shared work after Phase 8. Individual assignments remain proposals. Manuscript authorship and independent verification are still open.
+
 ## Systems and people
 | contributor | documented role | evidence |
 |---|---|---|

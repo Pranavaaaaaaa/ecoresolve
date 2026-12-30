@@ -425,3 +425,12 @@ Only P202010 has usable baselines (the 1999 and 2000 windows lack 8-year Landsat
 - Appendix C stays provisional; the OpenAI assistant's Phase-7 review and Phase-8 brief are recorded in
   `reports/phase8_contribution_log.md`, separately from article drafting.
 - Phase 8 is the final planned phase; no Phase 9 is started.
+
+**D-055 · 2026-12-30 · Repository pushed to a private GitHub remote (user instruction).**
+- The user asked for the whole repository to be pushed to their GitHub. A **private** repository
+  `github.com/Pranavaaaaaaa/ecoresolve` was created through the user's signed-in browser session and added as `origin`.
+- Visibility stays private: the repository holds unpublished manuscript drafts and IMD-derived summaries whose
+  publication terms are unconfirmed (B-7). Making it public, or adding collaborators, needs PI approval.
+- Git-ignored material (raw and intermediate data, `dist/`, `.venv`, `app/e2e/node_modules`, full-text PDFs) is not
+  pushed. The untracked `reports/phase3/karnataka_debug_summary.zip` is not pushed.
+- `CLAUDE.md` updated: pushes go only to this private `origin`.
