@@ -434,3 +434,14 @@ Only P202010 has usable baselines (the 1999 and 2000 windows lack 8-year Landsat
 - Git-ignored material (raw and intermediate data, `dist/`, `.venv`, `app/e2e/node_modules`, full-text PDFs) is not
   pushed. The untracked `reports/phase3/karnataka_debug_summary.zip` is not pushed.
 - `CLAUDE.md` updated: pushes go only to this private `origin`.
+
+**D-056 · 2026-12-30 · Commit history rewritten to remove the Claude co-author line (user instruction).**
+- At the user's request, the `Co-Authored-By: Claude …` line was removed from all 34 commit messages, and the history
+  was force-pushed to the private `origin`. Nothing else changed: each rewritten commit has the same file tree, author,
+  committer and dates as the original (checked pair by pair).
+- **Every commit ID changed.** Commit IDs cited in earlier documents (handovers, decisions, changelog, manuscript
+  evidence tables) are the *original* IDs and were deliberately left unedited. Translate them with
+  `docs/commit_id_map.csv` (old → new, full and short IDs).
+- A full backup of the original history is kept outside the repository as
+  `C:\Users\prana\ecoresolve_history_before_rewrite_2026-12-30.bundle`.
+- Future commits and PRs carry no Claude attribution line.
